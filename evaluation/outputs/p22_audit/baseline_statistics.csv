@@ -1,0 +1,23 @@
+metric,value
+n,8
+n_success,4
+n_failure,4
+success_rate,0.5
+planner_success_pct,0.875
+avg_hybrid_recall@5,0.2125
+avg_hybrid_mrr,0.375
+avg_ce_mrr_after,0.5007440476190477
+avg_ce_improvement,0.12574404761904762
+avg_llm_context_coverage,0.26875
+avg_first_relevant_rank,5.285714285714286
+avg_planner_latency_ms,554.2580125000143
+avg_hybrid_latency_ms,49079.543287499975
+avg_total_latency_ms,49637.91211249999
+failure_category_counts,"{""Hybrid retrieval miss"": 2, ""Planner routing error"": 1, ""CrossEncoder ranking error"": 1}"
+top_failing_domains,"[[""finance"", 3], [""exchange"", 1]]"
+top_failing_themes,"[[""avantages fiscaux"", 2], [""pme"", 1], [""nouvellement créées"", 1], [""exonération"", 1], [""investisseur"", 1], [""export"", 1], [""totally exportatrice"", 1], [""compte en devises"", 1], [""code des changes"", 1]]"
+most_frequent_missing_articles,"[[""2025-33"", 2], [""2024-33"", 2], [""2025-17"", 1], [""2017-389"", 1], [""2025-20"", 1], [""2024-20"", 1], [""art_15"", 1]]"
+most_frequent_wrong_articles,"[[""2021-19"", 2], [""2022-52"", 2], [""2020-29"", 2], [""2017-5"", 2], [""2026-22"", 1], [""2025-37"", 1], [""2024-31"", 1], [""2020-37"", 1], [""2026-46"", 1], [""2023-59"", 1], [""2023-34"", 1], [""2022-62"", 1], [""2026-83"", 1], [""2023-33"", 1], [""2024-23"", 1]]"
+latency_distribution_ms,"{""<10"": 0, ""[10,50)"": 0, ""[50,100)"": 0, ""[100,500)"": 0, ""[500,2000)"": 0, ""[2000,10000)"": 0, "">=10000"": 8}"
+recall5_distribution,"{""<0.0"": 0, ""[0.0,0.25)"": 4, ""[0.25,0.5)"": 3, ""[0.5,0.75)"": 1, ""[0.75,1.0)"": 0, "">=1.0"": 0}"
+ce_gain_distribution,"{""<-1.0"": 0, ""[-1.0,-0.25)"": 0, ""[-0.25,0.0)"": 1, ""[0.0,0.25)"": 5, ""[0.25,0.5)"": 0, ""[0.5,1.0)"": 2, "">=1.0"": 0}"

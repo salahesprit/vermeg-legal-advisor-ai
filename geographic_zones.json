@@ -1,0 +1,165 @@
+{
+  "Zone_A": {
+    "zone_id": "Zone_A",
+    "features": [
+      "mountain",
+      "mountainous",
+      "forest",
+      "development_region"
+    ],
+    "governorates": [
+      "Beja",
+      "Jendouba",
+      "Kasserine",
+      "Kef",
+      "Siliana",
+      "Zaghouan"
+    ],
+    "governorate_count": 6
+  },
+  "Zone_B": {
+    "zone_id": "Zone_B",
+    "features": [
+      "coastal"
+    ],
+    "governorates": [
+      "Ben Arous",
+      "Mahdia",
+      "Monastir",
+      "Sfax",
+      "Sousse",
+      "Tunis"
+    ],
+    "governorate_count": 6
+  },
+  "Zone_C": {
+    "zone_id": "Zone_C",
+    "features": [],
+    "governorates": [
+      "Ariana",
+      "Manouba"
+    ],
+    "governorate_count": 2
+  },
+  "Zone_D": {
+    "zone_id": "Zone_D",
+    "features": [
+      "development_region"
+    ],
+    "governorates": [
+      "Kairouan",
+      "Sidi Bouzid"
+    ],
+    "governorate_count": 2
+  },
+  "Zone_E": {
+    "zone_id": "Zone_E",
+    "features": [
+      "desert",
+      "oasis",
+      "development_region"
+    ],
+    "governorates": [
+      "Kebili",
+      "Tozeur"
+    ],
+    "governorate_count": 2
+  },
+  "Zone_F": {
+    "zone_id": "Zone_F",
+    "features": [
+      "coastal",
+      "mountainous",
+      "forest"
+    ],
+    "governorates": [
+      "Bizerte"
+    ],
+    "governorate_count": 1
+  },
+  "Zone_G": {
+    "zone_id": "Zone_G",
+    "features": [
+      "coastal",
+      "oasis",
+      "development_region"
+    ],
+    "governorates": [
+      "Gabès"
+    ],
+    "governorate_count": 1
+  },
+  "Zone_H": {
+    "zone_id": "Zone_H",
+    "features": [
+      "mountain",
+      "mountainous",
+      "oasis",
+      "development_region"
+    ],
+    "governorates": [
+      "Gafsa"
+    ],
+    "governorate_count": 1
+  },
+  "Zone_I": {
+    "zone_id": "Zone_I",
+    "features": [
+      "coastal",
+      "desert",
+      "development_region"
+    ],
+    "governorates": [
+      "Medenine"
+    ],
+    "governorate_count": 1
+  },
+  "Zone_J": {
+    "zone_id": "Zone_J",
+    "features": [
+      "coastal",
+      "mountainous"
+    ],
+    "governorates": [
+      "Nabeul"
+    ],
+    "governorate_count": 1
+  },
+  "Zone_K": {
+    "zone_id": "Zone_K",
+    "features": [
+      "desert",
+      "development_region"
+    ],
+    "governorates": [
+      "Tataouine"
+    ],
+    "governorate_count": 1
+  },
+  "_governorate_index": {
+    "Beja": "Zone_A",
+    "Jendouba": "Zone_A",
+    "Kasserine": "Zone_A",
+    "Kef": "Zone_A",
+    "Siliana": "Zone_A",
+    "Zaghouan": "Zone_A",
+    "Ben Arous": "Zone_B",
+    "Mahdia": "Zone_B",
+    "Monastir": "Zone_B",
+    "Sfax": "Zone_B",
+    "Sousse": "Zone_B",
+    "Tunis": "Zone_B",
+    "Ariana": "Zone_C",
+    "Manouba": "Zone_C",
+    "Kairouan": "Zone_D",
+    "Sidi Bouzid": "Zone_D",
+    "Kebili": "Zone_E",
+    "Tozeur": "Zone_E",
+    "Bizerte": "Zone_F",
+    "Gabès": "Zone_G",
+    "Gafsa": "Zone_H",
+    "Medenine": "Zone_I",
+    "Nabeul": "Zone_J",
+    "Tataouine": "Zone_K"
+  }
+}

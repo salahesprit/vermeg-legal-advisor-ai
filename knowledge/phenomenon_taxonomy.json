@@ -1,0 +1,125 @@
+{
+  "categories": {
+    "environnement": {
+      "label": "Environnement naturel",
+      "phenomena": {
+        "desert": {
+          "label": "désert",
+          "keywords": ["désert", "desert", "zone désertique", "zones désertiques", "région aride", "climat aride", "steppe", "saharien"]
+        },
+        "oasis": {
+          "label": "oasis",
+          "keywords": ["oasis", "palmeraie", "palmeraies"]
+        },
+        "forest": {
+          "label": "forêt",
+          "keywords": ["forêt", "foret", "forêts", "forets", "couvert forestier", "massif forestier"]
+        },
+        "mountain": {
+          "label": "montagne",
+          "keywords": ["montagne", "montagnes", "montagneux", "relief montagneux", "hautes terres"]
+        },
+        "coastal": {
+          "label": "zone côtière",
+          "keywords": ["côte", "cote", "littoral", "zone côtière", "zone cotiere", "bord de mer", "maritime", "côtière"]
+        },
+        "humid_climate": {
+          "label": "climat humide",
+          "keywords": ["climat humide", "humidité élevée", "humidite elevee", "pluviosité", "pluviosite"]
+        },
+        "arid_climate": {
+          "label": "climat aride",
+          "keywords": ["climat aride", "sécheresse", "secheresse", "faible pluviométrie", "faible pluviometrie"]
+        }
+      }
+    },
+    "eau": {
+      "label": "Ressources hydriques",
+      "phenomena": {
+        "water": {
+          "label": "eau",
+          "keywords": ["eau", "ressources en eau", "ressources hydriques", "ressources hydrauliques", "hydrique", "nappes phréatiques", "nappe phreatique"]
+        },
+        "dam": {
+          "label": "barrage",
+          "keywords": ["barrage", "barrages", "retenue d'eau", "retenue deau"]
+        },
+        "desalination": {
+          "label": "dessalement",
+          "keywords": ["dessalement", "dessalinisation", "eau dessalée", "eau desalee"]
+        },
+        "agriculture_water": {
+          "label": "irrigation agricole",
+          "keywords": ["irrigation", "hydro-agricole", "hydroagricole", "aménagement hydro-agricole"]
+        }
+      }
+    },
+    "energie": {
+      "label": "Énergie",
+      "phenomena": {
+        "solar": {
+          "label": "ensoleillement",
+          "keywords": ["ensoleillement", "rayonnement solaire", "énergie solaire", "energie solaire", "photovoltaïque", "photovoltaique", "photovoltaïques", "photovoltaiques", "panneaux photovoltaiques", "panneau photovoltaique", "solaire"]
+        },
+        "wind": {
+          "label": "vent",
+          "keywords": ["éolien", "eolien", "énergie éolienne", "energie eolienne", "vent", "parcs éoliens", "parcs eoliens"]
+        },
+        "renewable": {
+          "label": "énergies renouvelables",
+          "keywords": ["énergies renouvelables", "energies renouvelables", "renouvelable", "ENR"]
+        }
+      }
+    },
+    "territoire": {
+      "label": "Aménagement du territoire",
+      "phenomena": {
+        "development_region": {
+          "label": "zone de développement",
+          "keywords": ["zone de développement", "zone de developpement", "développement régional", "developpement regional", "région en développement"]
+        },
+        "industrial_zone": {
+          "label": "zone industrielle",
+          "keywords": ["zone industrielle", "zones industrielles", "parc industriel", "site industriel"]
+        },
+        "agriculture": {
+          "label": "agriculture",
+          "keywords": ["agriculture", "agricole", "exploitation agricole", "terres agricoles", "cultures"]
+        },
+        "tourism": {
+          "label": "tourisme",
+          "keywords": ["tourisme", "touristique", "hôtellerie", "hotellerie", "activités touristiques"]
+        },
+        "large_land": {
+          "label": "grands terrains",
+          "keywords": ["grands terrains", "vaste superficie", "étendue", "etendue", "espaces disponibles"]
+        }
+      }
+    },
+    "infrastructure": {
+      "label": "Infrastructure",
+      "phenomena": {
+        "port": {
+          "label": "port",
+          "keywords": ["port", "ports", "portuaire", "zone portuaire"]
+        },
+        "airport": {
+          "label": "aéroport",
+          "keywords": ["aéroport", "aeroport", "aéroports", "aeroports", "infrastructure aérienne"]
+        },
+        "railway": {
+          "label": "rail",
+          "keywords": ["chemin de fer", "ferroviaire", "rail", "ligne ferroviaire"]
+        },
+        "highway": {
+          "label": "autoroute",
+          "keywords": ["autoroute", "autoroutes", "route nationale", "infrastructure routière", "infrastructure routiere"]
+        },
+        "border": {
+          "label": "frontière",
+          "keywords": ["frontière", "frontiere", "frontalière", "frontaliere", "zone frontalière"]
+        }
+      }
+    }
+  }
+}

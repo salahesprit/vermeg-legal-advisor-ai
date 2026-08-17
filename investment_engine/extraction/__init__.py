@@ -1,0 +1,1 @@
+"""Extraction de phénomènes géographiques."""

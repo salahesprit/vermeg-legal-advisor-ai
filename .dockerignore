@@ -1,0 +1,25 @@
+# Environnements virtuels et dépendances
+.venv/
+venv/
+env/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Frontend (possède son propre conteneur Docker séparé)
+frontend/
+
+# Données volumineuses ou locales temporaires
+.git/
+.gitignore
+.idea/
+.vscode/
+.gemini/
+*.log
+scratch/
+
+# Stockage Qdrant local (géré par volume Docker)
+qdrant_data/
+qdrant_db/

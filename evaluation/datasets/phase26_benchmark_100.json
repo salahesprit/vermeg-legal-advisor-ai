@@ -1,0 +1,617 @@
+{
+  "metadata": {
+    "phase": 26,
+    "description": "Benchmark élargi 100+ questions pour validation indépendante Phase 24",
+    "total_questions": 100,
+    "breakdown": {
+      "fiscal": 25,
+      "vehicle": 25,
+      "ambiguous": 20,
+      "general": 15,
+      "adversarial": 15
+    },
+    "note": "Questions différentes du benchmark Phase 25, formulations variées"
+  },
+  "questions": [
+    {
+      "id": "F01",
+      "question": "Quel est le taux d'imposition des bénéfices industriels et commerciaux?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F02",
+      "question": "montant minimum avance impot societe",
+      "expected_type": "fiscal",
+      "category": "short"
+    },
+    {
+      "id": "F03",
+      "question": "Pouvez-vous m'expliquer en détail les conditions et modalités d'application de la taxe sur la valeur ajoutée pour les entreprises de services informatiques installées en Tunisie?",
+      "expected_type": "fiscal",
+      "category": "long"
+    },
+    {
+      "id": "F04",
+      "question": "exoneration fiscale exportation",
+      "expected_type": "fiscal",
+      "category": "short"
+    },
+    {
+      "id": "F05",
+      "question": "Comment calculer l'impôt sur le revenu des personnes physiques?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F06",
+      "question": "taux tva restauration rapide",
+      "expected_type": "fiscal",
+      "category": "short"
+    },
+    {
+      "id": "F07",
+      "question": "Quelles sont les déductions fiscales autorisées pour les investissements dans le développement régional prioritaire?",
+      "expected_type": "fiscal",
+      "category": "long"
+    },
+    {
+      "id": "F08",
+      "question": "declaration annuelle benefices industriels",
+      "expected_type": "fiscal",
+      "category": "no_accent"
+    },
+    {
+      "id": "F09",
+      "question": "Quel est le régime fiscal applicable aux sociétés holdings?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F10",
+      "question": "avantages fiscaux zone franche",
+      "expected_type": "fiscal",
+      "category": "short"
+    },
+    {
+      "id": "F11",
+      "question": "Comment sont imposées les plus-values immobilières?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F12",
+      "question": "taxe professionnelle activite commerciale",
+      "expected_type": "fiscal",
+      "category": "no_accent"
+    },
+    {
+      "id": "F13",
+      "question": "Quels sont les avantages fiscaux accordés aux sociétés d'investissement à capital risque?",
+      "expected_type": "fiscal",
+      "category": "long"
+    },
+    {
+      "id": "F14",
+      "question": "retenue source dividendes non residents",
+      "expected_type": "fiscal",
+      "category": "no_accent"
+    },
+    {
+      "id": "F15",
+      "question": "Quel est le traitement fiscal des provisions pour risques et charges?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F16",
+      "question": "amortissement accelere equipements industriels",
+      "expected_type": "fiscal",
+      "category": "no_accent"
+    },
+    {
+      "id": "F17",
+      "question": "Comment fonctionne le système du forfait fiscal pour les petites entreprises?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F18",
+      "question": "reduction impot embauche jeunes diplomes",
+      "expected_type": "fiscal",
+      "category": "no_accent"
+    },
+    {
+      "id": "F19",
+      "question": "Quelles sont les obligations fiscales des entreprises prestataires de services offshore?",
+      "expected_type": "fiscal",
+      "category": "long"
+    },
+    {
+      "id": "F20",
+      "question": "delai paiement tva trimestrielle",
+      "expected_type": "fiscal",
+      "category": "short"
+    },
+    {
+      "id": "F21",
+      "question": "Comment est calculée la taxe sur les établissements à caractère industriel?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "F22",
+      "question": "exoneration impot societe agricole",
+      "expected_type": "fiscal",
+      "category": "short"
+    },
+    {
+      "id": "F23",
+      "question": "Quels sont les critères d'éligibilité aux avantages fiscaux du code d'incitation aux investissements?",
+      "expected_type": "fiscal",
+      "category": "long"
+    },
+    {
+      "id": "F24",
+      "question": "credit tva immobilisations importees",
+      "expected_type": "fiscal",
+      "category": "no_accent"
+    },
+    {
+      "id": "F25",
+      "question": "Quel est le régime fiscal des revenus fonciers?",
+      "expected_type": "fiscal",
+      "category": "direct"
+    },
+    {
+      "id": "V01",
+      "question": "Quelle est la procédure d'importation d'une voiture d'occasion?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V02",
+      "question": "droits douane vehicule electrique",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V03",
+      "question": "Pouvez-vous m'expliquer en détail toutes les taxes et redevances applicables lors de l'importation d'un véhicule touristique neuf de cylindrée supérieure à 2000 cm3?",
+      "expected_type": "vehicle",
+      "category": "long"
+    },
+    {
+      "id": "V04",
+      "question": "conditions importation automobile tunisien etranger",
+      "expected_type": "vehicle",
+      "category": "no_accent"
+    },
+    {
+      "id": "V05",
+      "question": "Comment importer une voiture hybride?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V06",
+      "question": "montant trc vehicule utilitaire",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V07",
+      "question": "Quels sont les documents requis pour l'importation temporaire d'un véhicule de tourisme?",
+      "expected_type": "vehicle",
+      "category": "long"
+    },
+    {
+      "id": "V08",
+      "question": "exoneration trc voiture handicape",
+      "expected_type": "vehicle",
+      "category": "no_accent"
+    },
+    {
+      "id": "V09",
+      "question": "Quelle est la différence entre TRC et vignette automobile?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V10",
+      "question": "importation auto tunisien resident france",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V11",
+      "question": "Comment calculer la TRC pour une voiture importée?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V12",
+      "question": "droit douane importation moto",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V13",
+      "question": "Quelles sont les conditions d'éligibilité à l'exonération de la TRC pour les Tunisiens résidents à l'étranger?",
+      "expected_type": "vehicle",
+      "category": "long"
+    },
+    {
+      "id": "V14",
+      "question": "redevance pollution vehicule diesel",
+      "expected_type": "vehicle",
+      "category": "no_accent"
+    },
+    {
+      "id": "V15",
+      "question": "Quel est le montant de la consommation fiscale pour les véhicules de luxe?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V16",
+      "question": "franchise douaniere automobile tunisien",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V17",
+      "question": "Comment procéder à l'importation d'un véhicule utilitaire destiné à une activité professionnelle?",
+      "expected_type": "vehicle",
+      "category": "long"
+    },
+    {
+      "id": "V18",
+      "question": "reduction trc vehicule propre",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V19",
+      "question": "Quels sont les avantages fiscaux pour l'importation de véhicules électriques?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V20",
+      "question": "delai validite autorisation importation vehicule",
+      "expected_type": "vehicle",
+      "category": "no_accent"
+    },
+    {
+      "id": "V21",
+      "question": "Comment importer une voiture pour un handicapé?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "V22",
+      "question": "montant vignette automobile camionnette",
+      "expected_type": "vehicle",
+      "category": "short"
+    },
+    {
+      "id": "V23",
+      "question": "Quelles sont les différentes catégories de véhicules selon la législation douanière tunisienne?",
+      "expected_type": "vehicle",
+      "category": "long"
+    },
+    {
+      "id": "V24",
+      "question": "taxe circulation routiere auto ancienne",
+      "expected_type": "vehicle",
+      "category": "no_accent"
+    },
+    {
+      "id": "V25",
+      "question": "Quel est le barème de la TRC selon la puissance fiscale?",
+      "expected_type": "vehicle",
+      "category": "direct"
+    },
+    {
+      "id": "A01",
+      "question": "Quelles sont les taxes applicables à l'importation d'un véhicule par une entreprise?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A02",
+      "question": "Peut-on déduire la TVA sur l'achat d'une voiture de fonction?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A03",
+      "question": "Comment traiter fiscalement l'importation d'un véhicule professionnel?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A04",
+      "question": "Quel est le régime fiscal des véhicules destinés au transport de marchandises?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A05",
+      "question": "Les véhicules importés sont-ils soumis à la TVA?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A06",
+      "question": "Comment déduire fiscalement l'amortissement d'une voiture importée?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A07",
+      "question": "Quelles sont les charges fiscales d'un véhicule de société?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A08",
+      "question": "Une entreprise peut-elle récupérer la TVA sur l'importation d'un véhicule?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A09",
+      "question": "Comment est imposée une voiture de tourisme utilisée à des fins professionnelles?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A10",
+      "question": "Quels sont les avantages fiscaux pour l'achat d'un véhicule utilitaire?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A11",
+      "question": "Quel est le traitement douanier et fiscal d'un véhicule électrique importé par une société?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A12",
+      "question": "La TRC est-elle déductible fiscalement pour les entreprises?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A13",
+      "question": "Comment comptabiliser fiscalement l'importation d'un véhicule de service?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A14",
+      "question": "Quelles taxes payer lors de l'immatriculation d'un véhicule importé?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A15",
+      "question": "Le droit de consommation sur les véhicules est-il déductible?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A16",
+      "question": "Comment calculer le coût fiscal total d'une voiture importée?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A17",
+      "question": "Quelles sont les obligations fiscales liées à l'utilisation d'un véhicule professionnel?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A18",
+      "question": "Une entreprise d'export peut-elle importer un véhicule en franchise?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A19",
+      "question": "Comment sont taxés les véhicules hybrides pour les sociétés?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "A20",
+      "question": "Quel est l'impact de la TRC sur la rentabilité fiscale d'un véhicule commercial?",
+      "expected_type": "ambiguous",
+      "category": "fiscal_vehicle"
+    },
+    {
+      "id": "G01",
+      "question": "Quelles sont les mesures fiscales de la loi de finances 2024?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G02",
+      "question": "modifications loi finances 2025",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G03",
+      "question": "Comment fonctionne le système fiscal tunisien?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G04",
+      "question": "principales reformes fiscales recentes",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G05",
+      "question": "Quels sont les objectifs de la politique fiscale actuelle?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G06",
+      "question": "evolution legislation fiscale tunisie",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G07",
+      "question": "Quelles sont les différences entre la loi de finances 2023 et 2024?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G08",
+      "question": "nouvelles dispositions fiscales 2025",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G09",
+      "question": "Comment est structurée la fiscalité en Tunisie?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G10",
+      "question": "principaux impots taxes tunisie",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G11",
+      "question": "Quels sont les changements majeurs de la législation fiscale récente?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G12",
+      "question": "reforme systeme fiscal tunisien",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G13",
+      "question": "Comment s'articulent les différents codes fiscaux?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G14",
+      "question": "objectifs loi finances actuelle",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "G15",
+      "question": "Quelle est la philosophie de la politique fiscale tunisienne?",
+      "expected_type": "general",
+      "category": "general_tre"
+    },
+    {
+      "id": "ADV01",
+      "question": "Quels sont les droits de douane pour importer un imprimé fiscal?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV02",
+      "question": "Comment taxer les bénéfices d'une société de location de voitures?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV03",
+      "question": "La TVA s'applique-t-elle à l'importation d'un moteur de véhicule?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV04",
+      "question": "Quel est le régime fiscal d'une entreprise d'importation automobile?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV05",
+      "question": "Comment déclarer l'impôt sur les plus-values de vente de véhicules?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV06",
+      "question": "vehicule fiscal definition comptable",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV07",
+      "question": "Quelles sont les conditions d'exonération pour un concessionnaire automobile?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV08",
+      "question": "Comment fonctionne le credit impot acquisition materiel roulant",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV09",
+      "question": "La voiture de fonction est-elle un avantage en nature imposable?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV10",
+      "question": "Quel traitement fiscal pour les pièces détachées importées?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV11",
+      "question": "taxe unique compensatoire vehicules definition exacte",
+      "expected_type": "adversarial",
+      "category": "typo_variant"
+    },
+    {
+      "id": "ADV12",
+      "question": "automobileimportation sans espace question",
+      "expected_type": "adversarial",
+      "category": "typo_variant"
+    },
+    {
+      "id": "ADV13",
+      "question": "Peut-on bénéficier d'une réduction d'impôt en investissant dans le transport?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV14",
+      "question": "Les frais d'immatriculation sont-ils déductibles fiscalement?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    },
+    {
+      "id": "ADV15",
+      "question": "Comment est calculée la taxe professionnelle pour un garage automobile?",
+      "expected_type": "adversarial",
+      "category": "keyword_trap"
+    }
+  ]
+}

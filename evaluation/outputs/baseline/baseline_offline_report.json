@@ -1,0 +1,883 @@
+{
+  "meta": {
+    "generated_at": "2026-08-06T19:58:13.683044+00:00",
+    "mode": "offline",
+    "dataset": "C:\\Users\\Mega-PC\\Desktop\\ajout_de_la_loi de_finance\\evaluation\\datasets\\benchmark_questions.json",
+    "n_samples": 8,
+    "framework": "evaluation/P18",
+    "frozen_baseline": true
+  },
+  "statistics": {
+    "n": 8,
+    "n_success": 8,
+    "n_failure": 0,
+    "success_rate": 1.0,
+    "planner_success_pct": 1.0,
+    "avg_hybrid_recall@5": 0.6791666666666667,
+    "avg_hybrid_mrr": 1.0,
+    "avg_ce_mrr_after": 1.0,
+    "avg_ce_improvement": 0.0,
+    "avg_llm_context_coverage": 0.975,
+    "avg_first_relevant_rank": 1.0,
+    "avg_planner_latency_ms": 1.0,
+    "avg_hybrid_latency_ms": 2.0,
+    "avg_total_latency_ms": 3.5,
+    "failure_category_counts": {},
+    "top_failing_domains": [],
+    "top_failing_themes": [],
+    "most_frequent_missing_articles": [],
+    "most_frequent_wrong_articles": [
+      [
+        "2099-999",
+        8
+      ]
+    ],
+    "latency_distribution_ms": {
+      "<10": 8,
+      "[10,50)": 0,
+      "[50,100)": 0,
+      "[100,500)": 0,
+      "[500,2000)": 0,
+      "[2000,10000)": 0,
+      ">=10000": 0
+    },
+    "recall5_distribution": {
+      "<0.0": 0,
+      "[0.0,0.25)": 0,
+      "[0.25,0.5)": 0,
+      "[0.5,0.75)": 7,
+      "[0.75,1.0)": 0,
+      ">=1.0": 1
+    },
+    "ce_gain_distribution": {
+      "<-1.0": 0,
+      "[-1.0,-0.25)": 0,
+      "[-0.25,0.0)": 0,
+      "[0.0,0.25)": 8,
+      "[0.25,0.5)": 0,
+      "[0.5,1.0)": 0,
+      ">=1.0": 0
+    }
+  },
+  "aggregates": {
+    "planner": {
+      "n": 8,
+      "domain_match_rate": 1.0,
+      "cadre_match_rate": 1.0,
+      "avg_tag_coverage": 1.0,
+      "avg_derived_len": 93.625,
+      "avg_planner_latency_ms": 1.0,
+      "primary_preserved_rate": 1.0
+    },
+    "hybrid": {
+      "n": 8,
+      "recall@1": 0.32708333333333334,
+      "recall@3": 0.6791666666666667,
+      "recall@5": 0.6791666666666667,
+      "recall@10": 0.6791666666666667,
+      "precision@5": 0.6770833333333333,
+      "mrr": 1.0,
+      "hit_rate@5": 1.0,
+      "hit_rate@10": 1.0,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "avg_rrf_score": 0.0446875,
+      "avg_retrieval_score": 0.0446875,
+      "hybrid_latency_ms": 2.0,
+      "n_retrieved": 3.125,
+      "collection_match_rate": 1.0
+    },
+    "rerank": {
+      "n": 8,
+      "mrr_before": 1.0,
+      "mrr_after": 1.0,
+      "mrr_improvement": 0.0,
+      "top1_before": 1.0,
+      "top1_after": 1.0,
+      "top3_before": 1.0,
+      "top3_after": 1.0,
+      "avg_rerank_score": 0.7937500000000001,
+      "after_recall@5": 0.6791666666666667,
+      "after_precision@5": 0.6770833333333333,
+      "hybrid_latency_ms": 2.0
+    },
+    "llm": {
+      "n": 8,
+      "expected_article_used_rate": 1.0,
+      "avg_context_coverage": 0.975,
+      "avg_lexical_coverage": 1.0,
+      "avg_answer_length": 0.0,
+      "hallucination_rate": 0.0,
+      "avg_citation_coverage": null,
+      "avg_llm_latency_ms": 0.5,
+      "answer_present_rate": 0.0
+    },
+    "latency": {
+      "avg_planner_ms": 1.0,
+      "avg_hybrid_ms": 2.0,
+      "avg_total_ms": 3.5,
+      "n": 8
+    }
+  },
+  "records": [
+    {
+      "id": "pme_fiscal_advantages",
+      "question": "Quels sont les avantages fiscaux pour les PME ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Gold PME fiscal; CE should prefer fiscal PME over BFPME financing when ranking is correct.",
+      "expected_domain": "finance",
+      "expected_cadre": "business_fiscal",
+      "expected_collection": "lois_finances_tn",
+      "expected_tags": [
+        "pme",
+        "avantages fiscaux",
+        "exonération"
+      ],
+      "expected_articles": [
+        "2025-33",
+        "2025-37",
+        "2024-33"
+      ],
+      "planner_output": {
+        "primary_query": "Quels sont les avantages fiscaux pour les PME ?",
+        "derived_search_query": "Quels sont les avantages fiscaux pour les PME ? pme avantages fiscaux exonération",
+        "domains": [
+          "finance"
+        ],
+        "cadre_key": "business_fiscal",
+        "intention_phrases": [
+          "pme",
+          "avantages fiscaux",
+          "exonération"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Quels sont les avantages fiscaux pour les PME ? pme avantages fiscaux exonération",
+      "detected_domain": "finance",
+      "detected_cadre": "business_fiscal",
+      "collections_queried": [
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn"
+      ],
+      "retrieved_before_rerank": [
+        "2025-37",
+        "2025-33",
+        "2024-33",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-33",
+        "2025-37",
+        "2024-33",
+        "2099-999"
+      ],
+      "recall@5": 0.6,
+      "recall@10": 0.6,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-33",
+        "2025-37"
+      ],
+      "llm_context_coverage": 0.8,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-33",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article 2025-33"
+        },
+        {
+          "article_id": "2025-37",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2025-37"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "pme_newly_created",
+      "question": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Newly created PME fiscal incentives.",
+      "expected_domain": "finance",
+      "expected_cadre": "business_fiscal",
+      "expected_collection": "lois_finances_tn",
+      "expected_tags": [
+        "pme",
+        "nouvellement créées",
+        "exonération"
+      ],
+      "expected_articles": [
+        "2025-33",
+        "2024-33"
+      ],
+      "planner_output": {
+        "primary_query": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+        "derived_search_query": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? pme nouvellement créées exonération",
+        "domains": [
+          "finance"
+        ],
+        "cadre_key": "business_fiscal",
+        "intention_phrases": [
+          "pme",
+          "nouvellement créées",
+          "exonération"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? pme nouvellement créées exonération",
+      "detected_domain": "finance",
+      "detected_cadre": "business_fiscal",
+      "collections_queried": [
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn"
+      ],
+      "retrieved_before_rerank": [
+        "2024-33",
+        "2025-33",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-33",
+        "2024-33",
+        "2099-999"
+      ],
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-33",
+        "2024-33"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-33",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article 2025-33"
+        },
+        {
+          "article_id": "2024-33",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2024-33"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "tva_taux_reduit",
+      "question": "Quel est le taux réduit de TVA applicable ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "TVA reduced rate retrieval.",
+      "expected_domain": "finance",
+      "expected_cadre": "vat",
+      "expected_collection": "lois_finances_tn",
+      "expected_tags": [
+        "tva",
+        "taux réduit"
+      ],
+      "expected_articles": [
+        "2024-63",
+        "2025-63"
+      ],
+      "planner_output": {
+        "primary_query": "Quel est le taux réduit de TVA applicable ?",
+        "derived_search_query": "Quel est le taux réduit de TVA applicable ? tva taux réduit",
+        "domains": [
+          "finance"
+        ],
+        "cadre_key": "vat",
+        "intention_phrases": [
+          "tva",
+          "taux réduit"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Quel est le taux réduit de TVA applicable ? tva taux réduit",
+      "detected_domain": "finance",
+      "detected_cadre": "vat",
+      "collections_queried": [
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn"
+      ],
+      "retrieved_before_rerank": [
+        "2025-63",
+        "2024-63",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2024-63",
+        "2025-63",
+        "2099-999"
+      ],
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2024-63",
+        "2025-63"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2024-63",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article 2024-63"
+        },
+        {
+          "article_id": "2025-63",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2025-63"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "investor_foreign_fiscal",
+      "question": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Investor path; cadre guidance may force business_fiscal.",
+      "expected_domain": "finance",
+      "expected_cadre": "business_fiscal",
+      "expected_collection": "lois_finances_tn",
+      "expected_tags": [
+        "investisseur",
+        "avantages fiscaux"
+      ],
+      "expected_articles": [
+        "2025-17",
+        "2025-18"
+      ],
+      "planner_output": {
+        "primary_query": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+        "derived_search_query": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? investisseur avantages fiscaux",
+        "domains": [
+          "finance"
+        ],
+        "cadre_key": "business_fiscal",
+        "intention_phrases": [
+          "investisseur",
+          "avantages fiscaux"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? investisseur avantages fiscaux",
+      "detected_domain": "finance",
+      "detected_cadre": "business_fiscal",
+      "collections_queried": [
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn"
+      ],
+      "retrieved_before_rerank": [
+        "2025-18",
+        "2025-17",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-17",
+        "2025-18",
+        "2099-999"
+      ],
+      "recall@5": 0.5,
+      "recall@10": 0.5,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-17",
+        "2025-18"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-17",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article 2025-17"
+        },
+        {
+          "article_id": "2025-18",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2025-18"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "zdr_regional_prime",
+      "question": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Regional development incentives (investment law / decree).",
+      "expected_domain": "investment",
+      "expected_cadre": "investment",
+      "expected_collection": "investment",
+      "expected_tags": [
+        "développement régional",
+        "prime",
+        "ZDR"
+      ],
+      "expected_articles": [
+        "art_3",
+        "2017-389"
+      ],
+      "planner_output": {
+        "primary_query": "Quelles sont les primes de développement régional pour un projet industriel ?",
+        "derived_search_query": "Quelles sont les primes de développement régional pour un projet industriel ? développement régional prime ZDR",
+        "domains": [
+          "investment"
+        ],
+        "cadre_key": "investment",
+        "intention_phrases": [
+          "développement régional",
+          "prime",
+          "ZDR"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Quelles sont les primes de développement régional pour un projet industriel ? développement régional prime ZDR",
+      "detected_domain": "investment",
+      "detected_cadre": "investment",
+      "collections_queried": [
+        "investment",
+        "investment",
+        "investment"
+      ],
+      "retrieved_before_rerank": [
+        "2017-389",
+        "2025-3",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-3",
+        "2017-389",
+        "2099-999"
+      ],
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-3",
+        "2017-389"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-3",
+          "collection": "investment",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article art_3"
+        },
+        {
+          "article_id": "2017-389",
+          "collection": "investment",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2017-389"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "export_incentives",
+      "question": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Export incentives fiscal path.",
+      "expected_domain": "finance",
+      "expected_cadre": "",
+      "expected_collection": "lois_finances_tn",
+      "expected_tags": [
+        "export",
+        "totally exportatrice",
+        "avantages fiscaux"
+      ],
+      "expected_articles": [
+        "2025-20",
+        "2024-20"
+      ],
+      "planner_output": {
+        "primary_query": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+        "derived_search_query": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? export totally exportatrice avantages fiscaux",
+        "domains": [
+          "finance"
+        ],
+        "cadre_key": "business_fiscal",
+        "intention_phrases": [
+          "export",
+          "totally exportatrice",
+          "avantages fiscaux"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? export totally exportatrice avantages fiscaux",
+      "detected_domain": "finance",
+      "detected_cadre": "business_fiscal",
+      "collections_queried": [
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn"
+      ],
+      "retrieved_before_rerank": [
+        "2024-20",
+        "2025-20",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-20",
+        "2024-20",
+        "2099-999"
+      ],
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-20",
+        "2024-20"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-20",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article 2025-20"
+        },
+        {
+          "article_id": "2024-20",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2024-20"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "exchange_compte_devises",
+      "question": "Puis-je ouvrir un compte en devises en Tunisie ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Exchange domain routing / compte devises.",
+      "expected_domain": "exchange",
+      "expected_cadre": "exchange",
+      "expected_collection": "exchange",
+      "expected_tags": [
+        "compte en devises",
+        "code des changes"
+      ],
+      "expected_articles": [
+        "art_1",
+        "art_15"
+      ],
+      "planner_output": {
+        "primary_query": "Puis-je ouvrir un compte en devises en Tunisie ?",
+        "derived_search_query": "Puis-je ouvrir un compte en devises en Tunisie ? compte en devises code des changes",
+        "domains": [
+          "exchange"
+        ],
+        "cadre_key": "exchange",
+        "intention_phrases": [
+          "compte en devises",
+          "code des changes"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Puis-je ouvrir un compte en devises en Tunisie ? compte en devises code des changes",
+      "detected_domain": "exchange",
+      "detected_cadre": "exchange",
+      "collections_queried": [
+        "exchange",
+        "exchange",
+        "exchange"
+      ],
+      "retrieved_before_rerank": [
+        "2025-15",
+        "2025-1",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-1",
+        "2025-15",
+        "2099-999"
+      ],
+      "recall@5": 1.0,
+      "recall@10": 1.0,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-1",
+        "2025-15"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-1",
+          "collection": "exchange",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article art_1"
+        },
+        {
+          "article_id": "2025-15",
+          "collection": "exchange",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article art_15"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    },
+    {
+      "id": "is_corporate_tax",
+      "question": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "success": true,
+      "failure_category": "",
+      "failure_reason": "",
+      "notes": "Corporate tax (IS) articles.",
+      "expected_domain": "finance",
+      "expected_cadre": "business_fiscal",
+      "expected_collection": "lois_finances_tn",
+      "expected_tags": [
+        "impôt sur les sociétés",
+        "IS"
+      ],
+      "expected_articles": [
+        "2025-37",
+        "2024-37"
+      ],
+      "planner_output": {
+        "primary_query": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+        "derived_search_query": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ? impôt sur les sociétés IS",
+        "domains": [
+          "finance"
+        ],
+        "cadre_key": "business_fiscal",
+        "intention_phrases": [
+          "impôt sur les sociétés",
+          "IS"
+        ],
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0
+      },
+      "derived_search_query": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ? impôt sur les sociétés IS",
+      "detected_domain": "finance",
+      "detected_cadre": "business_fiscal",
+      "collections_queried": [
+        "lois_finances_tn",
+        "lois_finances_tn",
+        "lois_finances_tn"
+      ],
+      "retrieved_before_rerank": [
+        "2024-37",
+        "2025-37",
+        "2099-999"
+      ],
+      "retrieved_after_rerank": [
+        "2025-37",
+        "2024-37",
+        "2099-999"
+      ],
+      "recall@5": 0.6666666666666666,
+      "recall@10": 0.6666666666666666,
+      "mrr_hybrid": 1.0,
+      "mrr_after_ce": 1.0,
+      "hit@5": 1.0,
+      "ce_improvement": 0.0,
+      "first_relevant_rank_before": 1,
+      "first_relevant_rank_after": 1,
+      "llm_context_articles": [
+        "2025-37",
+        "2024-37"
+      ],
+      "llm_context_coverage": 1.0,
+      "llm_expected_article_used": true,
+      "context_sent_to_llm_preview": [
+        {
+          "article_id": "2025-37",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.9,
+          "rrf_score": 0.05,
+          "theme": "Article 2025-37"
+        },
+        {
+          "article_id": "2024-37",
+          "collection": "lois_finances_tn",
+          "rerank_score": 0.8,
+          "rrf_score": 0.045,
+          "theme": "Article 2024-37"
+        }
+      ],
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": "",
+      "offline": true,
+      "debug_keys": [
+        "_all_reranked",
+        "_all_reranked_top5",
+        "top5_before_rerank"
+      ]
+    }
+  ],
+  "failure_categories": [
+    "Planner routing error",
+    "Planner expansion missing",
+    "Wrong collection",
+    "Hybrid retrieval miss",
+    "CrossEncoder ranking error",
+    "Expected article retrieved too low",
+    "Context trimming",
+    "Dataset annotation issue",
+    "Unknown"
+  ]
+}

@@ -1,0 +1,85 @@
+[
+  {
+    "id": "pme_fiscal_advantages",
+    "question": "Quels sont les avantages fiscaux pour les PME ?",
+    "expected_articles": ["2025-33", "2025-37", "2024-33"],
+    "expected_collection": "lois_finances_tn",
+    "expected_domain": "finance",
+    "expected_cadre": "business_fiscal",
+    "expected_tags": ["pme", "avantages fiscaux", "exonération"],
+    "guidance_answers": {},
+    "notes": "Gold PME fiscal; CE should prefer fiscal PME over BFPME financing when ranking is correct."
+  },
+  {
+    "id": "pme_newly_created",
+    "question": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+    "expected_articles": ["2025-33", "2024-33"],
+    "expected_collection": "lois_finances_tn",
+    "expected_domain": "finance",
+    "expected_cadre": "business_fiscal",
+    "expected_tags": ["pme", "nouvellement créées", "exonération"],
+    "notes": "Newly created PME fiscal incentives."
+  },
+  {
+    "id": "tva_taux_reduit",
+    "question": "Quel est le taux réduit de TVA applicable ?",
+    "expected_articles": ["2024-63", "2025-63"],
+    "expected_collection": "lois_finances_tn",
+    "expected_domain": "finance",
+    "expected_cadre": "vat",
+    "expected_tags": ["tva", "taux réduit"],
+    "notes": "TVA reduced rate retrieval."
+  },
+  {
+    "id": "investor_foreign_fiscal",
+    "question": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+    "expected_articles": ["2025-17", "2025-18"],
+    "expected_collection": "lois_finances_tn",
+    "expected_domain": "finance",
+    "expected_cadre": "business_fiscal",
+    "expected_tags": ["investisseur", "avantages fiscaux"],
+    "guidance_answers": {
+      "cadre": "fiscalité des entreprises"
+    },
+    "notes": "Investor path; cadre guidance may force business_fiscal."
+  },
+  {
+    "id": "zdr_regional_prime",
+    "question": "Quelles sont les primes de développement régional pour un projet industriel ?",
+    "expected_articles": ["art_3", "2017-389"],
+    "expected_collection": "investment",
+    "expected_domain": "investment",
+    "expected_cadre": "investment",
+    "expected_tags": ["développement régional", "prime", "ZDR"],
+    "notes": "Regional development incentives (investment law / decree)."
+  },
+  {
+    "id": "export_incentives",
+    "question": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+    "expected_articles": ["2025-20", "2024-20"],
+    "expected_collection": "lois_finances_tn",
+    "expected_domain": "finance",
+    "expected_tags": ["export", "totally exportatrice", "avantages fiscaux"],
+    "notes": "Export incentives fiscal path."
+  },
+  {
+    "id": "exchange_compte_devises",
+    "question": "Puis-je ouvrir un compte en devises en Tunisie ?",
+    "expected_articles": ["art_1", "art_15"],
+    "expected_collection": "exchange",
+    "expected_domain": "exchange",
+    "expected_cadre": "exchange",
+    "expected_tags": ["compte en devises", "code des changes"],
+    "notes": "Exchange domain routing / compte devises."
+  },
+  {
+    "id": "is_corporate_tax",
+    "question": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+    "expected_articles": ["2025-37", "2024-37"],
+    "expected_collection": "lois_finances_tn",
+    "expected_domain": "finance",
+    "expected_cadre": "business_fiscal",
+    "expected_tags": ["impôt sur les sociétés", "IS"],
+    "notes": "Corporate tax (IS) articles."
+  }
+]

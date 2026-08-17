@@ -1,0 +1,1636 @@
+{
+  "metadata": {
+    "phase": "27M",
+    "description": "Benchmark indépendant multi-domaines + extraction de tags par domaine (finance, investissement, echange, entreprise)",
+    "total_questions": 100,
+    "scope_breakdown": {
+      "single_domain": 60,
+      "multi_domain": 40
+    },
+    "domain_breakdown": {
+      "finance_single": 15,
+      "investissement_single": 15,
+      "echange_single": 15,
+      "entreprise_single": 15,
+      "finance_investissement": 10,
+      "investissement_echange": 10,
+      "finance_entreprise": 10,
+      "echange_entreprise": 5,
+      "three_plus_domains": 5
+    }
+  },
+  "questions": [
+    {
+      "id": "FIN_001",
+      "question": "Quel est le taux normal de la taxe sur la valeur ajoutée (TVA) en Tunisie selon la loi de finances ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "vat"
+        ]
+      }
+    },
+    {
+      "id": "FIN_002",
+      "question": "Quel est le barème progressif de l'impôt sur le revenu des personnes physiques (IRPP) ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax"
+        ]
+      }
+    },
+    {
+      "id": "FIN_003",
+      "question": "Comment calculer le montant de l'acompte provisionnel pour une personne morale soumise à l'impôt sur les sociétés ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax"
+        ]
+      }
+    },
+    {
+      "id": "FIN_004",
+      "question": "Quelles sont les conditions de déductibilité de la taxe sur la valeur ajoutée sur les achats de services ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "vat",
+          "tax_credit"
+        ]
+      }
+    },
+    {
+      "id": "FIN_005",
+      "question": "Quel est le taux de la retenue à la source applicable sur les honoraires payés aux professions libérales ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax"
+        ]
+      }
+    },
+    {
+      "id": "FIN_006",
+      "question": "Quelle est la date limite pour le dépôt de la déclaration annuelle des revenus des personnes physiques ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax"
+        ]
+      }
+    },
+    {
+      "id": "FIN_007",
+      "question": "Comment s'applique le droit de timbre fiscal sur les factures commerciales en Tunisie ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "customs"
+        ]
+      }
+    },
+    {
+      "id": "FIN_008",
+      "question": "Quel est le taux d'imposition réduit de l'impôt sur les sociétés pour les entreprises artisanales ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax",
+          "reduction"
+        ]
+      }
+    },
+    {
+      "id": "FIN_009",
+      "question": "Quelles sont les pénalités de retard applicables en cas de dépôt tardif d'une déclaration fiscale mensuelle ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "penalties"
+        ]
+      }
+    },
+    {
+      "id": "FIN_010",
+      "question": "Comment fonctionne le régime de la taxe sur les établissements à caractère industriel, commercial ou professionnel (TCL) ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "customs"
+        ]
+      }
+    },
+    {
+      "id": "FIN_011",
+      "question": "Quelles sont les règles de report déficitaire pour les déficits d'exploitation en matière d'impôt sur les sociétés ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax",
+          "tax_credit"
+        ]
+      }
+    },
+    {
+      "id": "FIN_012",
+      "question": "Quel est le traitement fiscal des amortissements linéaires des immobilisations corporelles ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "tax_credit"
+        ]
+      }
+    },
+    {
+      "id": "FIN_013",
+      "question": "Comment s'applique le droit de consommation sur les boissons et tabacs selon le code des taxes sur le chiffre d'affaires ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "customs"
+        ]
+      }
+    },
+    {
+      "id": "FIN_014",
+      "question": "Quel est le délai de prescription du droit de reprise de l'administration fiscale en cas de contrôle fiscal ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "penalties"
+        ]
+      }
+    },
+    {
+      "id": "FIN_015",
+      "question": "Quelles sont les conditions pour bénéficier du remboursement du crédit de TVA cumulé ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "finance"
+      ],
+      "expected_tags": {
+        "finance": [
+          "vat",
+          "tax_credit"
+        ]
+      }
+    },
+    {
+      "id": "INV_001",
+      "question": "Quels sont les critères d'éligibilité aux primes de développement régional selon la loi sur l'investissement 2016-71 ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law",
+          "investment_prime",
+          "regional_development"
+        ]
+      }
+    },
+    {
+      "id": "INV_002",
+      "question": "Comment déposer une déclaration d'investissement auprès de l'Instance Tunisienne de l'Investissement (TIA) ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law"
+        ]
+      }
+    },
+    {
+      "id": "INV_003",
+      "question": "Quelles sont les primes financières accordées pour les projets d'intérêt national prévues par le décret 2017-389 ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law",
+          "investment_prime"
+        ]
+      }
+    },
+    {
+      "id": "INV_004",
+      "question": "Quel est le pourcentage de prise en charge par l'État des travaux d'infrastructure pour les projets dans les ZDR ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "regional_development",
+          "subsidy"
+        ]
+      }
+    },
+    {
+      "id": "INV_005",
+      "question": "Comment obtenir la prime de montée en chaîne de valeur et de développement technologique pour un projet agricole ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_prime",
+          "agriculture"
+        ]
+      }
+    },
+    {
+      "id": "INV_006",
+      "question": "Quelles sont les activités éligibles aux primes d'investissement dans le secteur des énergies renouvelables ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_prime",
+          "energy"
+        ]
+      }
+    },
+    {
+      "id": "INV_007",
+      "question": "Quelle est la liste des gouvernorats classés en premier et deuxième groupe des zones de développement régional ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "regional_development"
+        ]
+      }
+    },
+    {
+      "id": "INV_008",
+      "question": "Quelles sont les conditions d'octroi de la prime de développement durable et de protection de l'environnement ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_prime",
+          "energy"
+        ]
+      }
+    },
+    {
+      "id": "INV_009",
+      "question": "Comment l'APII instruit-elle les demandes d'octroi d'avantages financiers pour les nouveaux promoteurs ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "apii",
+          "subsidy"
+        ]
+      }
+    },
+    {
+      "id": "INV_010",
+      "question": "Quelle est la procédure d'obtention de l'accord de principe de la TIA pour un grand projet industriel ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law",
+          "industry"
+        ]
+      }
+    },
+    {
+      "id": "INV_011",
+      "question": "Quel est le plafond des primes accordées au titre de la première transformation des produits agricoles ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_prime",
+          "agriculture"
+        ]
+      }
+    },
+    {
+      "id": "INV_012",
+      "question": "Quelles sont les conditions de prise en charge de la contribution patronale à la sécurité sociale pour les projets d'investissement ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "subsidy"
+        ]
+      }
+    },
+    {
+      "id": "INV_013",
+      "question": "Comment fonctionne le fonds de soutien des PME innovantes géré dans le cadre de la loi de l'investissement ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law",
+          "pme"
+        ]
+      }
+    },
+    {
+      "id": "INV_014",
+      "question": "Quels sont les seuils de création d'emplois pour qualifier un investissement de projet d'importance nationale ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law"
+        ]
+      }
+    },
+    {
+      "id": "INV_015",
+      "question": "Quelles sont les obligations de réalisation effective des investissements pour le déblocage des tranches de primes ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "investissement"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_prime"
+        ]
+      }
+    },
+    {
+      "id": "ECH_001",
+      "question": "Quelles sont les conditions d'ouverture d'un compte professionnel en devises auprès d'une banque intermédiaire agréée ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "foreign_currency_account",
+          "authorized_intermediary"
+        ]
+      }
+    },
+    {
+      "id": "ECH_002",
+      "question": "Quel est le montant maximal de l'allocation touristique annuelle accordée aux résidents tunisiens par la Banque Centrale ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "tourist_allowance",
+          "bct",
+          "resident"
+        ]
+      }
+    },
+    {
+      "id": "ECH_003",
+      "question": "Comment s'effectue le rapatriement des recettes d'exportation de marchandises selon la réglementation des changes ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exchange_code",
+          "export",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "ECH_004",
+      "question": "Quelles sont les règles régissant les comptes convertibles en dinars pour les personnes physiques non-résidentes ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "convertible_account",
+          "non_resident"
+        ]
+      }
+    },
+    {
+      "id": "ECH_005",
+      "question": "Quelle est la procédure d'autorisation préalable de la BCT pour un transfert de capitaux vers l'étranger ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "bct",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "ECH_006",
+      "question": "Quelles sont les formalités de domiciliation bancaire d'un titre de commerce extérieur pour une importation ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "bank_domiciliation",
+          "import"
+        ]
+      }
+    },
+    {
+      "id": "ECH_007",
+      "question": "Comment fonctionne le compte spécial en devises pour les Tunisiens résidant à l'étranger lors d'un séjour en Tunisie ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "foreign_currency_account",
+          "tre"
+        ]
+      }
+    },
+    {
+      "id": "ECH_008",
+      "question": "Quel est le délai légal imparti aux exportateurs de services pour rapatrier et céder leurs devises sur le marché des changes ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exporter",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "ECH_009",
+      "question": "Quelles sont les conditions de délivrance de l'allocation pour voyages d'affaires (AVA) aux opérateurs économiques ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "tourist_allowance"
+        ]
+      }
+    },
+    {
+      "id": "ECH_010",
+      "question": "Comment est définie la notion de résidence au sens de la réglementation des changes tunisienne ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exchange_code",
+          "resident",
+          "non_resident"
+        ]
+      }
+    },
+    {
+      "id": "ECH_011",
+      "question": "Quelles sont les sanctions prévues par le code des changes en cas de non-rapatriement des devises d'exportation ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exchange_code",
+          "penalties",
+          "export"
+        ]
+      }
+    },
+    {
+      "id": "ECH_012",
+      "question": "Quelles sont les conditions de recours aux instruments de couverture contre le risque de change à terme auprès des banques ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exchange_code",
+          "bank"
+        ]
+      }
+    },
+    {
+      "id": "ECH_013",
+      "question": "Comment déclarer à la douane l'importation de devises en billets de banque lors de l'entrée sur le territoire tunisien ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exchange_code",
+          "import"
+        ]
+      }
+    },
+    {
+      "id": "ECH_014",
+      "question": "Quelle est la réglementation applicable aux transferts pour frais de scolarité et d'études universitaires à l'étranger ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "transfer",
+          "study_abroad"
+        ]
+      }
+    },
+    {
+      "id": "ECH_015",
+      "question": "Quelles sont les conditions d'octroi de crédits documentaires pour le règlement des importations de matières premières ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "echange"
+      ],
+      "expected_tags": {
+        "echange": [
+          "documentary_credit",
+          "import"
+        ]
+      }
+    },
+    {
+      "id": "ENT_001",
+      "question": "Quel est le nombre minimal et maximal d'associés exigé pour la constitution d'une SARL selon le code des sociétés ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "company_code",
+          "sarl",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "ENT_002",
+      "question": "Quelles sont les formalités d'immatriculation d'une société au Registre National des Entreprises (RNE) ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "company_registration",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "ENT_003",
+      "question": "Quel est le montant minimum du capital social requis pour la constitution d'une Société Anonyme (SA) faisant appel public à l'épargne ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "sa",
+          "share_capital",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "ENT_004",
+      "question": "Comment se déroule la nomination et la révocation du gérant dans une société à responsabilité limitée ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "sarl",
+          "management"
+        ]
+      }
+    },
+    {
+      "id": "ENT_005",
+      "question": "Quelles sont les mentions obligatoires devant figurer dans les statuts d'une société unipersonnelle à responsabilité limitée (SUARL) ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "suarl",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "ENT_006",
+      "question": "Dans quelles conditions la désignation d'un commissaire aux comptes est-elle obligatoire pour une SARL ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "sarl",
+          "auditor"
+        ]
+      }
+    },
+    {
+      "id": "ENT_007",
+      "question": "Quelles sont les règles de quorum et de majorité pour la tenue d'une Assemblée Générale Extraordinaire d'une SA ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "sa",
+          "general_meeting"
+        ]
+      }
+    },
+    {
+      "id": "ENT_008",
+      "question": "Comment s'effectue la cession de parts sociales entre associés ou au profit d'un tiers dans une SARL ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "sarl",
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "ENT_009",
+      "question": "Quelle est la procédure légale à suivre pour procéder à une augmentation de capital par incorporation de réserves ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "ENT_010",
+      "question": "Quelles sont les étapes juridiques de dissolution anticipée et de liquidation amiable d'une société commerciale ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "liquidation"
+        ]
+      }
+    },
+    {
+      "id": "ENT_011",
+      "question": "Quelle est l'étendue de la responsabilité personnelle des dirigeants en cas de faillite ou de règlement judiciaire de l'entreprise ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "management",
+          "liquidation"
+        ]
+      }
+    },
+    {
+      "id": "ENT_012",
+      "question": "Comment rédiger le procès-verbal de l'Assemblée Générale Ordinaire statuant sur les comptes de l'exercice écoulé ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "general_meeting"
+        ]
+      }
+    },
+    {
+      "id": "ENT_013",
+      "question": "Quelles sont les conditions légales pour transformer une SUARL en SARL pluripersonnelle suite à l'entrée d'un nouvel associé ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "suarl",
+          "sarl"
+        ]
+      }
+    },
+    {
+      "id": "ENT_014",
+      "question": "Quelles sont les règles d'attribution des pouvoirs entre le Conseil d'Administration et le Directeur Général dans une SA ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "sa",
+          "management"
+        ]
+      }
+    },
+    {
+      "id": "ENT_015",
+      "question": "Comment s'applique la clause d'agrément lors de la transmission des actions dans une société non cotée ?",
+      "expected_scope": "single_domain",
+      "expected_domains": [
+        "entreprise"
+      ],
+      "expected_tags": {
+        "entreprise": [
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_001",
+      "question": "Quelles sont les exonérations fiscales totales d'impôt sur les sociétés accordées aux projets d'investissement en zone de développement régional (ZDR) ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax",
+          "exoneration",
+          "tax_incentive"
+        ],
+        "investissement": [
+          "regional_development"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_002",
+      "question": "Comment bénéficier du dégrèvement fiscal pour réinvestissement financier de bénéfices dans la souscription au capital d'une PME éligible à la loi sur l'investissement ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "reduction",
+          "tax_incentive"
+        ],
+        "investissement": [
+          "investment_law",
+          "pme"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_003",
+      "question": "Quels sont les avantages fiscaux et les primes financières cumulables pour la création d'un projet d'énergie solaire photovoltaïque ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "tax_incentive"
+        ],
+        "investissement": [
+          "investment_prime",
+          "photovoltaic",
+          "energy"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_004",
+      "question": "Quel est le régime d'abattement fiscal sur l'IRPP pour les revenus réinvestis dans des projets agricoles prioritaires agréés par la TIA ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax",
+          "reduction"
+        ],
+        "investissement": [
+          "investment_law",
+          "agriculture"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_005",
+      "question": "Quelles sont les conditions de suspension de TVA sur les équipements importés prévues dans le cadre du code d'incitation aux investissements ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "vat",
+          "exoneration"
+        ],
+        "investissement": [
+          "investment_law"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_006",
+      "question": "Comment cumuler la prime d'investissement de l'APII avec l'exonération décennale d'impôt sur les sociétés dans les zones prioritaires ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax",
+          "exoneration"
+        ],
+        "investissement": [
+          "apii",
+          "investment_prime",
+          "regional_development"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_007",
+      "question": "Quel est le traitement fiscal des primes d'investissement reçues de l'État : sont-elles imposables au titre de l'impôt sur les sociétés ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax"
+        ],
+        "investissement": [
+          "investment_prime"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_008",
+      "question": "Quelles sont les déductions fiscales pour investissement dans les technologies de l'information et les startups labellisées ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "tax_credit",
+          "tax_incentive"
+        ],
+        "investissement": [
+          "startup",
+          "digital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_009",
+      "question": "Comment s'articulent les avantages de la loi de finances 2025 avec les incitations financières de la loi de l'investissement pour les projets écologiques ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "tax_incentive"
+        ],
+        "investissement": [
+          "investment_law",
+          "energy"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FI_010",
+      "question": "Quelles sont les conditions d'exonération de la taxe sur les immeubles pour les terrains affectés à des projets d'investissement déclarés ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement"
+      ],
+      "expected_tags": {
+        "finance": [
+          "exoneration",
+          "customs"
+        ],
+        "investissement": [
+          "investment_law"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_001",
+      "question": "Quelle est la garantie de transfert des bénéfices et du produit de liquidation des investissements directs étrangers (IDE) selon le code des changes et la loi sur l'investissement ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law",
+          "foreign_investor"
+        ],
+        "echange": [
+          "exchange_code",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_002",
+      "question": "Comment un investisseur non-résident peut-il financer un projet industriel en Tunisie par apport en devises sur un compte d'investissement ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "foreign_investor",
+          "industry"
+        ],
+        "echange": [
+          "foreign_currency_account",
+          "non_resident"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_003",
+      "question": "Quelles sont les modalités de rapatriement du capital investi par un promoteur étranger lors de la cession de son projet agréé par la TIA ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law",
+          "foreign_investor"
+        ],
+        "echange": [
+          "transfer",
+          "currency_transfer"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_004",
+      "question": "Comment ouvrir un compte étranger en devises pour acquérir des équipements de production dans le cadre d'un investissement de modernisation ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law"
+        ],
+        "echange": [
+          "foreign_currency_account",
+          "import"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_005",
+      "question": "Quelles sont les facilités de change accordées aux Tunisiens résidant à l'étranger (TRE) pour la réalisation de projets d'investissement productifs ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law"
+        ],
+        "echange": [
+          "exchange_code",
+          "tre"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_006",
+      "question": "Quelle est la procédure BCT pour autoriser l'emprunt extérieur en devises destiné au financement d'un grand projet d'investissement industriel ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "industry"
+        ],
+        "echange": [
+          "bct",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_007",
+      "question": "Comment déclarer les flux financiers en devises pour l'obtention des primes de transport et d'exportation liées à un projet d'investissement ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_prime"
+        ],
+        "echange": [
+          "export",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_008",
+      "question": "Quelles sont les règles de change pour le paiement en devises de prestations d'assistance technique étrangère nécessaires à la réalisation d'un projet d'investissement ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law"
+        ],
+        "echange": [
+          "exchange_code",
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_009",
+      "question": "Un investisseur étranger peut-il souscrire à une augmentation de capital en devises dans une société industrielle bénéficiant d'une prime de la TIA ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "foreign_investor",
+          "investment_law",
+          "investment_prime"
+        ],
+        "echange": [
+          "transfer"
+        ]
+      }
+    },
+    {
+      "id": "MUL_IE_010",
+      "question": "Quelles sont les conditions de conversion des dinars en devises pour les jetons de présence versés aux administrateurs étrangers d'une société d'investissement ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "investissement",
+        "echange"
+      ],
+      "expected_tags": {
+        "investissement": [
+          "investment_law"
+        ],
+        "echange": [
+          "transfer",
+          "non_resident"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_001",
+      "question": "Quel est le traitement fiscal des plus-values de cession de parts sociales lors du rachat d'une SARL par un nouvel associé ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax",
+          "corporate_tax"
+        ],
+        "entreprise": [
+          "sarl",
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_002",
+      "question": "Quelles sont les obligations déclaratives fiscales et les formalités au RNE lors de la dissolution et liquidation d'une société commerciale ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax"
+        ],
+        "entreprise": [
+          "company_registration",
+          "liquidation"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_003",
+      "question": "Comment s'applique la retenue à la source sur les dividendes distribués par une SA aux associés personnes physiques lors de l'assemblée générale ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax"
+        ],
+        "entreprise": [
+          "sa",
+          "general_meeting"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_004",
+      "question": "Quels sont les droits d'enregistrement exigibles lors de la rédaction des statuts pour l'augmentation du capital social d'une société ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "customs"
+        ],
+        "entreprise": [
+          "constitution",
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_005",
+      "question": "Quel est le régime fiscal de la rémunération du gérant majoritaire de SARL : traitement à l'IRPP et déductibilité au niveau de l'impôt sur les sociétés ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax",
+          "corporate_tax",
+          "tax_credit"
+        ],
+        "entreprise": [
+          "sarl",
+          "management"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_006",
+      "question": "Quelles sont les conséquences fiscales et formalités sociétaires lors de la transformation d'une SUARL en société anonyme ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax"
+        ],
+        "entreprise": [
+          "suarl",
+          "sa"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_007",
+      "question": "Comment comptabiliser et déduire fiscalement les jetons de présence alloués aux membres du conseil d'administration d'une société commerciale ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax",
+          "tax_credit"
+        ],
+        "entreprise": [
+          "management"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_008",
+      "question": "Quel est le régime des droits d'enregistrement lors d'une opération de fusion-absorption entre deux sociétés à responsabilité limitée ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "customs"
+        ],
+        "entreprise": [
+          "sarl",
+          "merger"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_009",
+      "question": "Quelles sont les formalités fiscales d'obtention de la patente et d'immatriculation au registre du commerce lors de la constitution d'une entreprise ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "customs"
+        ],
+        "entreprise": [
+          "company_registration",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "MUL_FE_010",
+      "question": "Comment sont imposées les réserves distribuées aux actionnaires lors d'une réduction de capital non motivée par des pertes ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax",
+          "corporate_tax"
+        ],
+        "entreprise": [
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_EE_001",
+      "question": "Quelles sont les formalités statutaires et les autorisations de change BCT pour l'entrée d'un actionnaire non-résident au capital d'une SARL tunisienne ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "echange": [
+          "bct",
+          "non_resident"
+        ],
+        "entreprise": [
+          "sarl",
+          "constitution",
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_EE_002",
+      "question": "Comment une société commerciale tunisienne peut-elle ouvrir un compte professionnel en devises et justifier ses statuts auprès de la banque ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "echange": [
+          "foreign_currency_account",
+          "bank"
+        ],
+        "entreprise": [
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "MUL_EE_003",
+      "question": "Quelle est la procédure légale et de change pour transférer le produit de la vente des parts sociales détenues par un associé étranger non-résident ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exchange_code",
+          "transfer",
+          "non_resident"
+        ],
+        "entreprise": [
+          "share_capital"
+        ]
+      }
+    },
+    {
+      "id": "MUL_EE_004",
+      "question": "Quelles sont les mentions statutaires requises pour une société totalement exportatrice souhaitant détenir des comptes en devises sans limitation ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "echange": [
+          "exporter",
+          "foreign_currency_account"
+        ],
+        "entreprise": [
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "MUL_EE_005",
+      "question": "Comment enregistrer au RNE et régler par transfert bancaire international l'acquisition d'une marque commerciale étrangère par une SA tunisienne ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "echange": [
+          "transfer",
+          "import"
+        ],
+        "entreprise": [
+          "sa",
+          "company_registration"
+        ]
+      }
+    },
+    {
+      "id": "MUL_TRI_001",
+      "question": "Quelles sont les formalités au RNE, le régime fiscal d'exonération en ZDR et les règles de compte en devises pour créer une SA industrielle par un étranger ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement",
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "exoneration",
+          "tax_incentive"
+        ],
+        "investissement": [
+          "regional_development",
+          "industry"
+        ],
+        "echange": [
+          "foreign_currency_account",
+          "non_resident"
+        ],
+        "entreprise": [
+          "sa",
+          "company_registration",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "MUL_TRI_002",
+      "question": "Comment constituer une société totalement exportatrice éligible aux primes de l'APII avec apport de capital en devises et dégrèvement fiscal ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement",
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "reduction",
+          "tax_incentive"
+        ],
+        "investissement": [
+          "apii",
+          "investment_prime"
+        ],
+        "echange": [
+          "exporter",
+          "transfer"
+        ],
+        "entreprise": [
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "MUL_TRI_003",
+      "question": "Quelles sont les obligations fiscales, les primes de développement régional et la réglementation de transfert en devises pour une SARL industrielle créée par un TRE ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement",
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "corporate_tax"
+        ],
+        "investissement": [
+          "regional_development",
+          "industry"
+        ],
+        "echange": [
+          "tre",
+          "transfer"
+        ],
+        "entreprise": [
+          "sarl",
+          "constitution"
+        ]
+      }
+    },
+    {
+      "id": "MUL_TRI_004",
+      "question": "Quel est le traitement fiscal des dividendes, les conditions de rapatriement en devises et les primes TIA pour les actionnaires non-résidents d'une SA ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement",
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "income_tax"
+        ],
+        "investissement": [
+          "investment_law",
+          "investment_prime"
+        ],
+        "echange": [
+          "transfer",
+          "non_resident"
+        ],
+        "entreprise": [
+          "sa"
+        ]
+      }
+    },
+    {
+      "id": "MUL_TRI_005",
+      "question": "Comment bénéficier du régime fiscal privilégié, des primes d'investissement écologique et des autorisations d'emprunt en devises pour une entreprise de recyclage ?",
+      "expected_scope": "multi_domain",
+      "expected_domains": [
+        "finance",
+        "investissement",
+        "echange",
+        "entreprise"
+      ],
+      "expected_tags": {
+        "finance": [
+          "tax_incentive"
+        ],
+        "investissement": [
+          "investment_prime",
+          "energy"
+        ],
+        "echange": [
+          "transfer"
+        ],
+        "entreprise": [
+          "constitution"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,487 @@
+{
+  "aggregates": {
+    "baseline": {
+      "n": 8,
+      "success_rate": 0.5,
+      "cadre_match_rate": 0.875,
+      "avg_hit5": 0.625,
+      "avg_R5": 0.2125,
+      "avg_mrr_ce": 0.5007440476190477,
+      "avg_llm_n": 5.5,
+      "avg_llm_cov": 0.24375,
+      "errors": []
+    },
+    "B_no_cadre_routing": {
+      "n": 8,
+      "success_rate": 0.0,
+      "cadre_match_rate": 0.125,
+      "avg_hit5": 0.5,
+      "avg_R5": 0.15,
+      "avg_mrr_ce": 0.4322916666666667,
+      "avg_llm_n": 7.875,
+      "avg_llm_cov": 0.2833333333333333,
+      "errors": []
+    },
+    "E_no_strict_cadre_filter": {
+      "n": 8,
+      "success_rate": 0.5,
+      "cadre_match_rate": 0.875,
+      "avg_hit5": 0.625,
+      "avg_R5": 0.2125,
+      "avg_mrr_ce": 0.5007440476190477,
+      "avg_llm_n": 7.625,
+      "avg_llm_cov": 0.28541666666666665,
+      "errors": []
+    }
+  },
+  "rows": [
+    {
+      "cadre": "business_fiscal",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quels sont les avantages fiscaux pour les PME ? avantages fiscaux PME impôt sur les sociétés régime fiscal entreprise création d'entreprise avantages fiscaux loi de finances sociétés",
+      "hit5": 1.0,
+      "R5": 0.2,
+      "mrr_h": 0.5,
+      "mrr_ce": 1.0,
+      "llm_n": 9,
+      "llm_cov": 0.2,
+      "success": true,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "pme_fiscal_advantages",
+      "elapsed_s": 44.8429385999998
+    },
+    {
+      "cadre": "business_fiscal",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? avantages fiscaux PME impôt sur les sociétés régime fiscal entreprise création d'entreprise avantages fiscaux loi de finances sociétés",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.047619047619047616,
+      "llm_n": 9,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "pme_newly_created",
+      "elapsed_s": 26.331912300000113
+    },
+    {
+      "cadre": "vat",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quel est le taux réduit de TVA applicable ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 1.0,
+      "mrr_ce": 1.0,
+      "llm_n": 0,
+      "llm_cov": 0.0,
+      "success": true,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "tva_taux_reduit",
+      "elapsed_s": 24.642960899999707
+    },
+    {
+      "cadre": "investment",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "V2": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? loi de l'investissement avantages investissement primes d'investissement incitations fiscales investissement décret d'application investissement Tunisien résidant à l'étranger",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.125,
+      "llm_n": 7,
+      "llm_cov": 0.25,
+      "success": false,
+      "cadre_match": false,
+      "condition": "baseline",
+      "id": "investor_foreign_fiscal",
+      "elapsed_s": 38.932348600000296
+    },
+    {
+      "cadre": "investment",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "V2": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 0.5,
+      "mrr_ce": 0.5,
+      "llm_n": 10,
+      "llm_cov": 0.3333333333333333,
+      "success": true,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "zdr_regional_prime",
+      "elapsed_s": 34.52589119999993
+    },
+    {
+      "cadre": "export",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "V2": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? entreprise exportatrice avantages export",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.0,
+      "llm_n": 1,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "export_incentives",
+      "elapsed_s": 38.64325860000008
+    },
+    {
+      "cadre": "exchange",
+      "domains": [
+        "exchange",
+        "finance"
+      ],
+      "V2": "Puis-je ouvrir un compte en devises en Tunisie ? code des changes transfert de devises rapatriement de fonds autorisation de change Tunisien résidant à l'étranger opérations de change",
+      "hit5": 1.0,
+      "R5": 0.5,
+      "mrr_h": 0.5,
+      "mrr_ce": 0.3333333333333333,
+      "llm_n": 3,
+      "llm_cov": 0.5,
+      "success": false,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "exchange_compte_devises",
+      "elapsed_s": 9.543867700000192
+    },
+    {
+      "cadre": "business_fiscal",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 0.5,
+      "mrr_ce": 1.0,
+      "llm_n": 5,
+      "llm_cov": 0.6666666666666666,
+      "success": true,
+      "cadre_match": true,
+      "condition": "baseline",
+      "id": "is_corporate_tax",
+      "elapsed_s": 20.128493000000162
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Quels sont les avantages fiscaux pour les PME ? dispositions applicables",
+      "hit5": 1.0,
+      "R5": 0.2,
+      "mrr_h": 0.5,
+      "mrr_ce": 0.5,
+      "llm_n": 8,
+      "llm_cov": 0.6,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "pme_fiscal_advantages",
+      "elapsed_s": 24.69925139999941
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? dispositions applicables",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.3333333333333333,
+      "llm_n": 9,
+      "llm_cov": 0.3333333333333333,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "pme_newly_created",
+      "elapsed_s": 24.889831800000138
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Quel est le taux réduit de TVA applicable ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 1.0,
+      "mrr_ce": 1.0,
+      "llm_n": 9,
+      "llm_cov": 0.3333333333333333,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "tva_taux_reduit",
+      "elapsed_s": 24.56215710000015
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? dispositions applicables Tunisien résidant à l'étranger",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.0,
+      "llm_n": 9,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "investor_foreign_fiscal",
+      "elapsed_s": 28.208893300000454
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 0.5,
+      "mrr_ce": 0.5,
+      "llm_n": 10,
+      "llm_cov": 0.3333333333333333,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "zdr_regional_prime",
+      "elapsed_s": 34.41320739999992
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? dispositions applicables",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.0,
+      "llm_n": 9,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": true,
+      "condition": "B_no_cadre_routing",
+      "id": "export_incentives",
+      "elapsed_s": 38.51701689999936
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Puis-je ouvrir un compte en devises en Tunisie ?",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.125,
+      "llm_n": 4,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "exchange_compte_devises",
+      "elapsed_s": 29.43619949999993
+    },
+    {
+      "cadre": "unknown",
+      "domains": [
+        "finance",
+        "exchange"
+      ],
+      "V2": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 0.5,
+      "mrr_ce": 1.0,
+      "llm_n": 5,
+      "llm_cov": 0.6666666666666666,
+      "success": false,
+      "cadre_match": false,
+      "condition": "B_no_cadre_routing",
+      "id": "is_corporate_tax",
+      "elapsed_s": 21.152248899999904
+    },
+    {
+      "cadre": "business_fiscal",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quels sont les avantages fiscaux pour les PME ? avantages fiscaux PME impôt sur les sociétés régime fiscal entreprise création d'entreprise avantages fiscaux loi de finances sociétés",
+      "hit5": 1.0,
+      "R5": 0.2,
+      "mrr_h": 0.5,
+      "mrr_ce": 1.0,
+      "llm_n": 9,
+      "llm_cov": 0.2,
+      "success": true,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "pme_fiscal_advantages",
+      "elapsed_s": 27.346222500000295
+    },
+    {
+      "cadre": "business_fiscal",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? avantages fiscaux PME impôt sur les sociétés régime fiscal entreprise création d'entreprise avantages fiscaux loi de finances sociétés",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.047619047619047616,
+      "llm_n": 9,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "pme_newly_created",
+      "elapsed_s": 27.56678699999975
+    },
+    {
+      "cadre": "vat",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quel est le taux réduit de TVA applicable ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 1.0,
+      "mrr_ce": 1.0,
+      "llm_n": 9,
+      "llm_cov": 0.3333333333333333,
+      "success": true,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "tva_taux_reduit",
+      "elapsed_s": 25.82123000000047
+    },
+    {
+      "cadre": "investment",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "V2": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? loi de l'investissement avantages investissement primes d'investissement incitations fiscales investissement décret d'application investissement Tunisien résidant à l'étranger",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.125,
+      "llm_n": 8,
+      "llm_cov": 0.25,
+      "success": false,
+      "cadre_match": false,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "investor_foreign_fiscal",
+      "elapsed_s": 41.90791100000024
+    },
+    {
+      "cadre": "investment",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "V2": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 0.5,
+      "mrr_ce": 0.5,
+      "llm_n": 10,
+      "llm_cov": 0.3333333333333333,
+      "success": true,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "zdr_regional_prime",
+      "elapsed_s": 37.281690300000264
+    },
+    {
+      "cadre": "export",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "V2": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? entreprise exportatrice avantages export",
+      "hit5": 0.0,
+      "R5": 0.0,
+      "mrr_h": 0.0,
+      "mrr_ce": 0.0,
+      "llm_n": 8,
+      "llm_cov": 0.0,
+      "success": false,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "export_incentives",
+      "elapsed_s": 41.167281099999855
+    },
+    {
+      "cadre": "exchange",
+      "domains": [
+        "exchange",
+        "finance"
+      ],
+      "V2": "Puis-je ouvrir un compte en devises en Tunisie ? code des changes transfert de devises rapatriement de fonds autorisation de change Tunisien résidant à l'étranger opérations de change",
+      "hit5": 1.0,
+      "R5": 0.5,
+      "mrr_h": 0.5,
+      "mrr_ce": 0.3333333333333333,
+      "llm_n": 3,
+      "llm_cov": 0.5,
+      "success": false,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "exchange_compte_devises",
+      "elapsed_s": 10.970431200000348
+    },
+    {
+      "cadre": "business_fiscal",
+      "domains": [
+        "finance"
+      ],
+      "V2": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "hit5": 1.0,
+      "R5": 0.3333333333333333,
+      "mrr_h": 0.5,
+      "mrr_ce": 1.0,
+      "llm_n": 5,
+      "llm_cov": 0.6666666666666666,
+      "success": true,
+      "cadre_match": true,
+      "condition": "E_no_strict_cadre_filter",
+      "id": "is_corporate_tax",
+      "elapsed_s": 21.068742499999644
+    }
+  ]
+}

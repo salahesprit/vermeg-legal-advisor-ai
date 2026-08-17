@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <title>P17 Retrieval Evaluation</title>
+  <style>
+    body { font-family: Georgia, serif; margin: 2rem; background: #f7f4ef; color: #1c1917; }
+    h1 { letter-spacing: 0.02em; }
+    table { border-collapse: collapse; width: 100%; margin: 1rem 0 2rem; background: #fff; }
+    th, td { border: 1px solid #d6d3d1; padding: 0.45rem 0.6rem; text-align: left; }
+    th { background: #e7e5e4; }
+    code { font-family: ui-monospace, Consolas, monospace; font-size: 0.9em; }
+    .meta { color: #57534e; margin-bottom: 1.5rem; }
+  </style>
+</head>
+<body>
+  <h1>Retrieval Evaluation Dashboard</h1>
+  <div class="meta">
+    Generated: 2026-08-06T21:37:31.962314+00:00<br/>
+    Mode: <code>live</code> ·
+    Samples: 8 ·
+    Dataset: <code>C:\Users\Mega-PC\Desktop\ajout_de_la_loi de_finance\evaluation\datasets\benchmark_questions.json</code>
+  </div>
+  <section><h2>PLANNER</h2><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td><code>n</code></td><td>8</td></tr><tr><td><code>domain_match_rate</code></td><td>1.0000</td></tr><tr><td><code>cadre_match_rate</code></td><td>0.8750</td></tr><tr><td><code>avg_tag_coverage</code></td><td>0.8333</td></tr><tr><td><code>avg_derived_len</code></td><td>139.2500</td></tr><tr><td><code>avg_planner_latency_ms</code></td><td>516.2152</td></tr><tr><td><code>primary_preserved_rate</code></td><td>1.0000</td></tr></tbody></table></section><section><h2>HYBRID</h2><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td><code>n</code></td><td>8</td></tr><tr><td><code>recall@1</code></td><td>0.0417</td></tr><tr><td><code>recall@3</code></td><td>0.2125</td></tr><tr><td><code>recall@5</code></td><td>0.2125</td></tr><tr><td><code>recall@10</code></td><td>0.2125</td></tr><tr><td><code>precision@5</code></td><td>0.1688</td></tr><tr><td><code>mrr</code></td><td>0.3750</td></tr><tr><td><code>hit_rate@5</code></td><td>0.6250</td></tr><tr><td><code>hit_rate@10</code></td><td>0.6250</td></tr><tr><td><code>top1_accuracy</code></td><td>0.1250</td></tr><tr><td><code>top3_accuracy</code></td><td>0.6250</td></tr><tr><td><code>avg_rrf_score</code></td><td>0.0298</td></tr><tr><td><code>avg_retrieval_score</code></td><td>0.0298</td></tr><tr><td><code>hybrid_latency_ms</code></td><td>56851.6264</td></tr><tr><td><code>n_retrieved</code></td><td>5.0000</td></tr><tr><td><code>collection_match_rate</code></td><td>1.0000</td></tr></tbody></table></section><section><h2>RERANK</h2><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td><code>n</code></td><td>8</td></tr><tr><td><code>mrr_before</code></td><td>0.3750</td></tr><tr><td><code>mrr_after</code></td><td>0.5007</td></tr><tr><td><code>mrr_improvement</code></td><td>0.1257</td></tr><tr><td><code>top1_before</code></td><td>0.1250</td></tr><tr><td><code>top1_after</code></td><td>0.3750</td></tr><tr><td><code>top3_before</code></td><td>0.6250</td></tr><tr><td><code>top3_after</code></td><td>0.6250</td></tr><tr><td><code>avg_rerank_score</code></td><td>0.4108</td></tr><tr><td><code>after_recall@5</code></td><td>0.2542</td></tr><tr><td><code>after_precision@5</code></td><td>0.1500</td></tr><tr><td><code>hybrid_latency_ms</code></td><td>56851.6264</td></tr></tbody></table></section><section><h2>LLM</h2><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td><code>n</code></td><td>8</td></tr><tr><td><code>expected_article_used_rate</code></td><td>0.6250</td></tr><tr><td><code>avg_context_coverage</code></td><td>0.2687</td></tr><tr><td><code>avg_lexical_coverage</code></td><td>0.3542</td></tr><tr><td><code>avg_answer_length</code></td><td>0.0000</td></tr><tr><td><code>hallucination_rate</code></td><td>0.0000</td></tr><tr><td><code>avg_citation_coverage</code></td><td>n/a</td></tr><tr><td><code>avg_llm_latency_ms</code></td><td>0.0000</td></tr><tr><td><code>answer_present_rate</code></td><td>0.0000</td></tr></tbody></table></section><section><h2>LATENCY</h2><table><thead><tr><th>Metric</th><th>Value</th></tr></thead><tbody><tr><td><code>avg_planner_ms</code></td><td>516.2152</td></tr><tr><td><code>avg_hybrid_ms</code></td><td>56851.6264</td></tr><tr><td><code>avg_total_ms</code></td><td>57372.1776</td></tr><tr><td><code>n</code></td><td>8</td></tr></tbody></table></section>
+  <section>
+    <h2>Per-sample</h2>
+    <table>
+      <thead><tr><th>ID</th><th>Hybrid R@5</th><th>CE MRR</th><th>LLM ctx</th><th>Error</th></tr></thead>
+      <tbody><tr><td>pme_fiscal_advantages</td><td>0.2000</td><td>1.0000</td><td>0.4000</td><td></td></tr><tr><td>pme_newly_created</td><td>0.0000</td><td>0.0476</td><td>0.0000</td><td>Hybrid retrieval miss</td></tr><tr><td>tva_taux_reduit</td><td>0.3333</td><td>1.0000</td><td>0.0000</td><td></td></tr><tr><td>investor_foreign_fiscal</td><td>0.0000</td><td>0.1250</td><td>0.2500</td><td>Planner routing error</td></tr><tr><td>zdr_regional_prime</td><td>0.3333</td><td>0.5000</td><td>0.3333</td><td></td></tr><tr><td>export_incentives</td><td>0.0000</td><td>0.0000</td><td>0.0000</td><td>Hybrid retrieval miss</td></tr><tr><td>exchange_compte_devises</td><td>0.5000</td><td>0.3333</td><td>0.5000</td><td>CrossEncoder ranking error</td></tr><tr><td>is_corporate_tax</td><td>0.3333</td><td>1.0000</td><td>0.6667</td><td></td></tr></tbody>
+    </table>
+  </section>
+</body>
+</html>

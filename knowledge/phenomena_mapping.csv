@@ -1,0 +1,1225 @@
+phenomenon,governorate,match,match_source
+aeroport,Ariana,true,geographic_features.csv
+aeroport,Beja,true,geographic_features.csv
+aeroport,Ben Arous,true,geographic_features.csv
+aeroport,Bizerte,true,geographic_features.csv
+aeroport,Gabès,true,geographic_features.csv
+aeroport,Gafsa,true,geographic_features.csv
+aeroport,Jendouba,true,geographic_features.csv
+aeroport,Kairouan,true,geographic_features.csv
+aeroport,Kasserine,true,geographic_features.csv
+aeroport,Kebili,true,geographic_features.csv
+aeroport,Kef,true,geographic_features.csv
+aeroport,Mahdia,true,geographic_features.csv
+aeroport,Manouba,true,geographic_features.csv
+aeroport,Medenine,true,geographic_features.csv
+aeroport,Monastir,true,geographic_features.csv
+aeroport,Nabeul,true,geographic_features.csv
+aeroport,Sfax,true,geographic_features.csv
+aeroport,Sidi Bouzid,true,geographic_features.csv
+aeroport,Siliana,true,geographic_features.csv
+aeroport,Sousse,true,geographic_features.csv
+aeroport,Tataouine,true,geographic_features.csv
+aeroport,Tozeur,true,geographic_features.csv
+aeroport,Tunis,true,geographic_features.csv
+aeroport,Zaghouan,true,geographic_features.csv
+aéroport,Ariana,true,geographic_features.csv
+aéroport,Beja,true,geographic_features.csv
+aéroport,Ben Arous,true,geographic_features.csv
+aéroport,Bizerte,true,geographic_features.csv
+aéroport,Gabès,true,geographic_features.csv
+aéroport,Gafsa,true,geographic_features.csv
+aéroport,Jendouba,true,geographic_features.csv
+aéroport,Kairouan,true,geographic_features.csv
+aéroport,Kasserine,true,geographic_features.csv
+aéroport,Kebili,true,geographic_features.csv
+aéroport,Kef,true,geographic_features.csv
+aéroport,Mahdia,true,geographic_features.csv
+aéroport,Manouba,true,geographic_features.csv
+aéroport,Medenine,true,geographic_features.csv
+aéroport,Monastir,true,geographic_features.csv
+aéroport,Nabeul,true,geographic_features.csv
+aéroport,Sfax,true,geographic_features.csv
+aéroport,Sidi Bouzid,true,geographic_features.csv
+aéroport,Siliana,true,geographic_features.csv
+aéroport,Sousse,true,geographic_features.csv
+aéroport,Tataouine,true,geographic_features.csv
+aéroport,Tozeur,true,geographic_features.csv
+aéroport,Tunis,true,geographic_features.csv
+aéroport,Zaghouan,true,geographic_features.csv
+agricole,Ariana,true,geographic_features.csv
+agricole,Beja,true,geographic_features.csv
+agricole,Ben Arous,true,geographic_features.csv
+agricole,Bizerte,true,geographic_features.csv
+agricole,Gabès,true,geographic_features.csv
+agricole,Gafsa,true,geographic_features.csv
+agricole,Jendouba,true,geographic_features.csv
+agricole,Kairouan,true,geographic_features.csv
+agricole,Kasserine,true,geographic_features.csv
+agricole,Kebili,true,geographic_features.csv
+agricole,Kef,true,geographic_features.csv
+agricole,Mahdia,true,geographic_features.csv
+agricole,Manouba,true,geographic_features.csv
+agricole,Medenine,false,geographic_features.csv
+agricole,Monastir,true,geographic_features.csv
+agricole,Nabeul,true,geographic_features.csv
+agricole,Sfax,true,geographic_features.csv
+agricole,Sidi Bouzid,true,geographic_features.csv
+agricole,Siliana,true,geographic_features.csv
+agricole,Sousse,true,geographic_features.csv
+agricole,Tataouine,false,geographic_features.csv
+agricole,Tozeur,true,geographic_features.csv
+agricole,Tunis,true,geographic_features.csv
+agricole,Zaghouan,true,geographic_features.csv
+agriculture,Ariana,true,geographic_features.csv
+agriculture,Beja,true,geographic_features.csv
+agriculture,Ben Arous,true,geographic_features.csv
+agriculture,Bizerte,true,geographic_features.csv
+agriculture,Gabès,true,geographic_features.csv
+agriculture,Gafsa,true,geographic_features.csv
+agriculture,Jendouba,true,geographic_features.csv
+agriculture,Kairouan,true,geographic_features.csv
+agriculture,Kasserine,true,geographic_features.csv
+agriculture,Kebili,true,geographic_features.csv
+agriculture,Kef,true,geographic_features.csv
+agriculture,Mahdia,true,geographic_features.csv
+agriculture,Manouba,true,geographic_features.csv
+agriculture,Medenine,false,geographic_features.csv
+agriculture,Monastir,true,geographic_features.csv
+agriculture,Nabeul,true,geographic_features.csv
+agriculture,Sfax,true,geographic_features.csv
+agriculture,Sidi Bouzid,true,geographic_features.csv
+agriculture,Siliana,true,geographic_features.csv
+agriculture,Sousse,true,geographic_features.csv
+agriculture,Tataouine,false,geographic_features.csv
+agriculture,Tozeur,true,geographic_features.csv
+agriculture,Tunis,true,geographic_features.csv
+agriculture,Zaghouan,true,geographic_features.csv
+autoroute,Ariana,true,geographic_features.csv
+autoroute,Beja,true,geographic_features.csv
+autoroute,Ben Arous,true,geographic_features.csv
+autoroute,Bizerte,true,geographic_features.csv
+autoroute,Gabès,true,geographic_features.csv
+autoroute,Gafsa,true,geographic_features.csv
+autoroute,Jendouba,true,geographic_features.csv
+autoroute,Kairouan,true,geographic_features.csv
+autoroute,Kasserine,true,geographic_features.csv
+autoroute,Kebili,true,geographic_features.csv
+autoroute,Kef,true,geographic_features.csv
+autoroute,Mahdia,true,geographic_features.csv
+autoroute,Manouba,true,geographic_features.csv
+autoroute,Medenine,true,geographic_features.csv
+autoroute,Monastir,true,geographic_features.csv
+autoroute,Nabeul,true,geographic_features.csv
+autoroute,Sfax,true,geographic_features.csv
+autoroute,Sidi Bouzid,true,geographic_features.csv
+autoroute,Siliana,true,geographic_features.csv
+autoroute,Sousse,true,geographic_features.csv
+autoroute,Tataouine,true,geographic_features.csv
+autoroute,Tozeur,true,geographic_features.csv
+autoroute,Tunis,true,geographic_features.csv
+autoroute,Zaghouan,true,geographic_features.csv
+barrage,Ariana,true,geographic_features.csv
+barrage,Beja,true,geographic_features.csv
+barrage,Ben Arous,true,geographic_features.csv
+barrage,Bizerte,true,geographic_features.csv
+barrage,Gabès,true,geographic_features.csv
+barrage,Gafsa,true,geographic_features.csv
+barrage,Jendouba,true,geographic_features.csv
+barrage,Kairouan,true,geographic_features.csv
+barrage,Kasserine,true,geographic_features.csv
+barrage,Kebili,false,geographic_features.csv
+barrage,Kef,true,geographic_features.csv
+barrage,Mahdia,true,geographic_features.csv
+barrage,Manouba,true,geographic_features.csv
+barrage,Medenine,false,geographic_features.csv
+barrage,Monastir,true,geographic_features.csv
+barrage,Nabeul,true,geographic_features.csv
+barrage,Sfax,true,geographic_features.csv
+barrage,Sidi Bouzid,true,geographic_features.csv
+barrage,Siliana,true,geographic_features.csv
+barrage,Sousse,true,geographic_features.csv
+barrage,Tataouine,false,geographic_features.csv
+barrage,Tozeur,false,geographic_features.csv
+barrage,Tunis,true,geographic_features.csv
+barrage,Zaghouan,true,geographic_features.csv
+climat aride,Ariana,false,geographic_features.csv
+climat aride,Beja,false,geographic_features.csv
+climat aride,Ben Arous,false,geographic_features.csv
+climat aride,Bizerte,false,geographic_features.csv
+climat aride,Gabès,true,geographic_features.csv
+climat aride,Gafsa,true,geographic_features.csv
+climat aride,Jendouba,false,geographic_features.csv
+climat aride,Kairouan,false,geographic_features.csv
+climat aride,Kasserine,false,geographic_features.csv
+climat aride,Kebili,true,geographic_features.csv
+climat aride,Kef,false,geographic_features.csv
+climat aride,Mahdia,false,geographic_features.csv
+climat aride,Manouba,false,geographic_features.csv
+climat aride,Medenine,true,geographic_features.csv
+climat aride,Monastir,false,geographic_features.csv
+climat aride,Nabeul,false,geographic_features.csv
+climat aride,Sfax,false,geographic_features.csv
+climat aride,Sidi Bouzid,false,geographic_features.csv
+climat aride,Siliana,false,geographic_features.csv
+climat aride,Sousse,false,geographic_features.csv
+climat aride,Tataouine,true,geographic_features.csv
+climat aride,Tozeur,true,geographic_features.csv
+climat aride,Tunis,false,geographic_features.csv
+climat aride,Zaghouan,false,geographic_features.csv
+climat humide,Ariana,true,geographic_features.csv
+climat humide,Beja,true,geographic_features.csv
+climat humide,Ben Arous,true,geographic_features.csv
+climat humide,Bizerte,true,geographic_features.csv
+climat humide,Gabès,true,geographic_features.csv
+climat humide,Gafsa,true,geographic_features.csv
+climat humide,Jendouba,true,geographic_features.csv
+climat humide,Kairouan,true,geographic_features.csv
+climat humide,Kasserine,true,geographic_features.csv
+climat humide,Kebili,false,geographic_features.csv
+climat humide,Kef,true,geographic_features.csv
+climat humide,Mahdia,true,geographic_features.csv
+climat humide,Manouba,true,geographic_features.csv
+climat humide,Medenine,false,geographic_features.csv
+climat humide,Monastir,true,geographic_features.csv
+climat humide,Nabeul,true,geographic_features.csv
+climat humide,Sfax,true,geographic_features.csv
+climat humide,Sidi Bouzid,true,geographic_features.csv
+climat humide,Siliana,true,geographic_features.csv
+climat humide,Sousse,true,geographic_features.csv
+climat humide,Tataouine,false,geographic_features.csv
+climat humide,Tozeur,false,geographic_features.csv
+climat humide,Tunis,true,geographic_features.csv
+climat humide,Zaghouan,true,geographic_features.csv
+cote,Ariana,false,geographic_features.csv
+cote,Beja,false,geographic_features.csv
+cote,Ben Arous,true,geographic_features.csv
+cote,Bizerte,true,geographic_features.csv
+cote,Gabès,true,geographic_features.csv
+cote,Gafsa,false,geographic_features.csv
+cote,Jendouba,false,geographic_features.csv
+cote,Kairouan,false,geographic_features.csv
+cote,Kasserine,false,geographic_features.csv
+cote,Kebili,false,geographic_features.csv
+cote,Kef,false,geographic_features.csv
+cote,Mahdia,true,geographic_features.csv
+cote,Manouba,false,geographic_features.csv
+cote,Medenine,true,geographic_features.csv
+cote,Monastir,true,geographic_features.csv
+cote,Nabeul,true,geographic_features.csv
+cote,Sfax,true,geographic_features.csv
+cote,Sidi Bouzid,false,geographic_features.csv
+cote,Siliana,false,geographic_features.csv
+cote,Sousse,true,geographic_features.csv
+cote,Tataouine,false,geographic_features.csv
+cote,Tozeur,false,geographic_features.csv
+cote,Tunis,true,geographic_features.csv
+cote,Zaghouan,false,geographic_features.csv
+côte,Ariana,false,geographic_features.csv
+côte,Beja,false,geographic_features.csv
+côte,Ben Arous,true,geographic_features.csv
+côte,Bizerte,true,geographic_features.csv
+côte,Gabès,true,geographic_features.csv
+côte,Gafsa,false,geographic_features.csv
+côte,Jendouba,false,geographic_features.csv
+côte,Kairouan,false,geographic_features.csv
+côte,Kasserine,false,geographic_features.csv
+côte,Kebili,false,geographic_features.csv
+côte,Kef,false,geographic_features.csv
+côte,Mahdia,true,geographic_features.csv
+côte,Manouba,false,geographic_features.csv
+côte,Medenine,true,geographic_features.csv
+côte,Monastir,true,geographic_features.csv
+côte,Nabeul,true,geographic_features.csv
+côte,Sfax,true,geographic_features.csv
+côte,Sidi Bouzid,false,geographic_features.csv
+côte,Siliana,false,geographic_features.csv
+côte,Sousse,true,geographic_features.csv
+côte,Tataouine,false,geographic_features.csv
+côte,Tozeur,false,geographic_features.csv
+côte,Tunis,true,geographic_features.csv
+côte,Zaghouan,false,geographic_features.csv
+désert,Ariana,false,geographic_features.csv
+désert,Beja,false,geographic_features.csv
+désert,Ben Arous,false,geographic_features.csv
+désert,Bizerte,false,geographic_features.csv
+désert,Gabès,false,geographic_features.csv
+désert,Gafsa,false,geographic_features.csv
+désert,Jendouba,false,geographic_features.csv
+désert,Kairouan,false,geographic_features.csv
+désert,Kasserine,false,geographic_features.csv
+désert,Kebili,true,geographic_features.csv
+désert,Kef,false,geographic_features.csv
+désert,Mahdia,false,geographic_features.csv
+désert,Manouba,false,geographic_features.csv
+désert,Medenine,true,geographic_features.csv
+désert,Monastir,false,geographic_features.csv
+désert,Nabeul,false,geographic_features.csv
+désert,Sfax,false,geographic_features.csv
+désert,Sidi Bouzid,false,geographic_features.csv
+désert,Siliana,false,geographic_features.csv
+désert,Sousse,false,geographic_features.csv
+désert,Tataouine,true,geographic_features.csv
+désert,Tozeur,true,geographic_features.csv
+désert,Tunis,false,geographic_features.csv
+désert,Zaghouan,false,geographic_features.csv
+desert,Ariana,false,geographic_features.csv
+desert,Beja,false,geographic_features.csv
+desert,Ben Arous,false,geographic_features.csv
+desert,Bizerte,false,geographic_features.csv
+desert,Gabès,false,geographic_features.csv
+desert,Gafsa,false,geographic_features.csv
+desert,Jendouba,false,geographic_features.csv
+desert,Kairouan,false,geographic_features.csv
+desert,Kasserine,false,geographic_features.csv
+desert,Kebili,true,geographic_features.csv
+desert,Kef,false,geographic_features.csv
+desert,Mahdia,false,geographic_features.csv
+desert,Manouba,false,geographic_features.csv
+desert,Medenine,true,geographic_features.csv
+desert,Monastir,false,geographic_features.csv
+desert,Nabeul,false,geographic_features.csv
+desert,Sfax,false,geographic_features.csv
+desert,Sidi Bouzid,false,geographic_features.csv
+desert,Siliana,false,geographic_features.csv
+desert,Sousse,false,geographic_features.csv
+desert,Tataouine,true,geographic_features.csv
+desert,Tozeur,true,geographic_features.csv
+desert,Tunis,false,geographic_features.csv
+desert,Zaghouan,false,geographic_features.csv
+dessalement,Ariana,false,geographic_features.csv
+dessalement,Beja,false,geographic_features.csv
+dessalement,Ben Arous,true,geographic_features.csv
+dessalement,Bizerte,true,geographic_features.csv
+dessalement,Gabès,true,geographic_features.csv
+dessalement,Gafsa,false,geographic_features.csv
+dessalement,Jendouba,false,geographic_features.csv
+dessalement,Kairouan,false,geographic_features.csv
+dessalement,Kasserine,false,geographic_features.csv
+dessalement,Kebili,false,geographic_features.csv
+dessalement,Kef,false,geographic_features.csv
+dessalement,Mahdia,true,geographic_features.csv
+dessalement,Manouba,false,geographic_features.csv
+dessalement,Medenine,true,geographic_features.csv
+dessalement,Monastir,true,geographic_features.csv
+dessalement,Nabeul,true,geographic_features.csv
+dessalement,Sfax,true,geographic_features.csv
+dessalement,Sidi Bouzid,false,geographic_features.csv
+dessalement,Siliana,false,geographic_features.csv
+dessalement,Sousse,true,geographic_features.csv
+dessalement,Tataouine,false,geographic_features.csv
+dessalement,Tozeur,false,geographic_features.csv
+dessalement,Tunis,true,geographic_features.csv
+dessalement,Zaghouan,false,geographic_features.csv
+eau,Ariana,true,geographic_features.csv
+eau,Beja,true,geographic_features.csv
+eau,Ben Arous,true,geographic_features.csv
+eau,Bizerte,true,geographic_features.csv
+eau,Gabès,true,geographic_features.csv
+eau,Gafsa,true,geographic_features.csv
+eau,Jendouba,true,geographic_features.csv
+eau,Kairouan,true,geographic_features.csv
+eau,Kasserine,true,geographic_features.csv
+eau,Kebili,false,geographic_features.csv
+eau,Kef,true,geographic_features.csv
+eau,Mahdia,true,geographic_features.csv
+eau,Manouba,true,geographic_features.csv
+eau,Medenine,false,geographic_features.csv
+eau,Monastir,true,geographic_features.csv
+eau,Nabeul,true,geographic_features.csv
+eau,Sfax,true,geographic_features.csv
+eau,Sidi Bouzid,true,geographic_features.csv
+eau,Siliana,true,geographic_features.csv
+eau,Sousse,true,geographic_features.csv
+eau,Tataouine,false,geographic_features.csv
+eau,Tozeur,false,geographic_features.csv
+eau,Tunis,true,geographic_features.csv
+eau,Zaghouan,true,geographic_features.csv
+énergie solaire,Ariana,true,geographic_features.csv
+énergie solaire,Beja,true,geographic_features.csv
+énergie solaire,Ben Arous,true,geographic_features.csv
+énergie solaire,Bizerte,true,geographic_features.csv
+énergie solaire,Gabès,true,geographic_features.csv
+énergie solaire,Gafsa,true,geographic_features.csv
+énergie solaire,Jendouba,true,geographic_features.csv
+énergie solaire,Kairouan,true,geographic_features.csv
+énergie solaire,Kasserine,true,geographic_features.csv
+énergie solaire,Kebili,true,geographic_features.csv
+énergie solaire,Kef,true,geographic_features.csv
+énergie solaire,Mahdia,true,geographic_features.csv
+énergie solaire,Manouba,true,geographic_features.csv
+énergie solaire,Medenine,true,geographic_features.csv
+énergie solaire,Monastir,true,geographic_features.csv
+énergie solaire,Nabeul,true,geographic_features.csv
+énergie solaire,Sfax,true,geographic_features.csv
+énergie solaire,Sidi Bouzid,true,geographic_features.csv
+énergie solaire,Siliana,true,geographic_features.csv
+énergie solaire,Sousse,true,geographic_features.csv
+énergie solaire,Tataouine,true,geographic_features.csv
+énergie solaire,Tozeur,true,geographic_features.csv
+énergie solaire,Tunis,true,geographic_features.csv
+énergie solaire,Zaghouan,true,geographic_features.csv
+energie solaire,Ariana,true,geographic_features.csv
+energie solaire,Beja,true,geographic_features.csv
+energie solaire,Ben Arous,true,geographic_features.csv
+energie solaire,Bizerte,true,geographic_features.csv
+energie solaire,Gabès,true,geographic_features.csv
+energie solaire,Gafsa,true,geographic_features.csv
+energie solaire,Jendouba,true,geographic_features.csv
+energie solaire,Kairouan,true,geographic_features.csv
+energie solaire,Kasserine,true,geographic_features.csv
+energie solaire,Kebili,true,geographic_features.csv
+energie solaire,Kef,true,geographic_features.csv
+energie solaire,Mahdia,true,geographic_features.csv
+energie solaire,Manouba,true,geographic_features.csv
+energie solaire,Medenine,true,geographic_features.csv
+energie solaire,Monastir,true,geographic_features.csv
+energie solaire,Nabeul,true,geographic_features.csv
+energie solaire,Sfax,true,geographic_features.csv
+energie solaire,Sidi Bouzid,true,geographic_features.csv
+energie solaire,Siliana,true,geographic_features.csv
+energie solaire,Sousse,true,geographic_features.csv
+energie solaire,Tataouine,true,geographic_features.csv
+energie solaire,Tozeur,true,geographic_features.csv
+energie solaire,Tunis,true,geographic_features.csv
+energie solaire,Zaghouan,true,geographic_features.csv
+energies renouvelables,Ariana,true,geographic_features.csv
+energies renouvelables,Beja,true,geographic_features.csv
+energies renouvelables,Ben Arous,true,geographic_features.csv
+energies renouvelables,Bizerte,true,geographic_features.csv
+energies renouvelables,Gabès,true,geographic_features.csv
+energies renouvelables,Gafsa,true,geographic_features.csv
+energies renouvelables,Jendouba,true,geographic_features.csv
+energies renouvelables,Kairouan,true,geographic_features.csv
+energies renouvelables,Kasserine,true,geographic_features.csv
+energies renouvelables,Kebili,true,geographic_features.csv
+energies renouvelables,Kef,true,geographic_features.csv
+energies renouvelables,Mahdia,true,geographic_features.csv
+energies renouvelables,Manouba,true,geographic_features.csv
+energies renouvelables,Medenine,true,geographic_features.csv
+energies renouvelables,Monastir,true,geographic_features.csv
+energies renouvelables,Nabeul,true,geographic_features.csv
+energies renouvelables,Sfax,true,geographic_features.csv
+energies renouvelables,Sidi Bouzid,true,geographic_features.csv
+energies renouvelables,Siliana,true,geographic_features.csv
+energies renouvelables,Sousse,true,geographic_features.csv
+energies renouvelables,Tataouine,true,geographic_features.csv
+energies renouvelables,Tozeur,true,geographic_features.csv
+energies renouvelables,Tunis,true,geographic_features.csv
+energies renouvelables,Zaghouan,true,geographic_features.csv
+énergies renouvelables,Ariana,true,geographic_features.csv
+énergies renouvelables,Beja,true,geographic_features.csv
+énergies renouvelables,Ben Arous,true,geographic_features.csv
+énergies renouvelables,Bizerte,true,geographic_features.csv
+énergies renouvelables,Gabès,true,geographic_features.csv
+énergies renouvelables,Gafsa,true,geographic_features.csv
+énergies renouvelables,Jendouba,true,geographic_features.csv
+énergies renouvelables,Kairouan,true,geographic_features.csv
+énergies renouvelables,Kasserine,true,geographic_features.csv
+énergies renouvelables,Kebili,true,geographic_features.csv
+énergies renouvelables,Kef,true,geographic_features.csv
+énergies renouvelables,Mahdia,true,geographic_features.csv
+énergies renouvelables,Manouba,true,geographic_features.csv
+énergies renouvelables,Medenine,true,geographic_features.csv
+énergies renouvelables,Monastir,true,geographic_features.csv
+énergies renouvelables,Nabeul,true,geographic_features.csv
+énergies renouvelables,Sfax,true,geographic_features.csv
+énergies renouvelables,Sidi Bouzid,true,geographic_features.csv
+énergies renouvelables,Siliana,true,geographic_features.csv
+énergies renouvelables,Sousse,true,geographic_features.csv
+énergies renouvelables,Tataouine,true,geographic_features.csv
+énergies renouvelables,Tozeur,true,geographic_features.csv
+énergies renouvelables,Tunis,true,geographic_features.csv
+énergies renouvelables,Zaghouan,true,geographic_features.csv
+ensoleillement,Ariana,true,geographic_features.csv
+ensoleillement,Beja,true,geographic_features.csv
+ensoleillement,Ben Arous,true,geographic_features.csv
+ensoleillement,Bizerte,true,geographic_features.csv
+ensoleillement,Gabès,true,geographic_features.csv
+ensoleillement,Gafsa,true,geographic_features.csv
+ensoleillement,Jendouba,true,geographic_features.csv
+ensoleillement,Kairouan,true,geographic_features.csv
+ensoleillement,Kasserine,true,geographic_features.csv
+ensoleillement,Kebili,true,geographic_features.csv
+ensoleillement,Kef,true,geographic_features.csv
+ensoleillement,Mahdia,true,geographic_features.csv
+ensoleillement,Manouba,true,geographic_features.csv
+ensoleillement,Medenine,true,geographic_features.csv
+ensoleillement,Monastir,true,geographic_features.csv
+ensoleillement,Nabeul,true,geographic_features.csv
+ensoleillement,Sfax,true,geographic_features.csv
+ensoleillement,Sidi Bouzid,true,geographic_features.csv
+ensoleillement,Siliana,true,geographic_features.csv
+ensoleillement,Sousse,true,geographic_features.csv
+ensoleillement,Tataouine,true,geographic_features.csv
+ensoleillement,Tozeur,true,geographic_features.csv
+ensoleillement,Tunis,true,geographic_features.csv
+ensoleillement,Zaghouan,true,geographic_features.csv
+éolien,Ariana,true,geographic_features.csv
+éolien,Beja,true,geographic_features.csv
+éolien,Ben Arous,true,geographic_features.csv
+éolien,Bizerte,true,geographic_features.csv
+éolien,Gabès,true,geographic_features.csv
+éolien,Gafsa,true,geographic_features.csv
+éolien,Jendouba,true,geographic_features.csv
+éolien,Kairouan,true,geographic_features.csv
+éolien,Kasserine,true,geographic_features.csv
+éolien,Kebili,true,geographic_features.csv
+éolien,Kef,true,geographic_features.csv
+éolien,Mahdia,true,geographic_features.csv
+éolien,Manouba,true,geographic_features.csv
+éolien,Medenine,true,geographic_features.csv
+éolien,Monastir,true,geographic_features.csv
+éolien,Nabeul,true,geographic_features.csv
+éolien,Sfax,true,geographic_features.csv
+éolien,Sidi Bouzid,true,geographic_features.csv
+éolien,Siliana,true,geographic_features.csv
+éolien,Sousse,true,geographic_features.csv
+éolien,Tataouine,true,geographic_features.csv
+éolien,Tozeur,true,geographic_features.csv
+éolien,Tunis,true,geographic_features.csv
+éolien,Zaghouan,true,geographic_features.csv
+eolien,Ariana,true,geographic_features.csv
+eolien,Beja,true,geographic_features.csv
+eolien,Ben Arous,true,geographic_features.csv
+eolien,Bizerte,true,geographic_features.csv
+eolien,Gabès,true,geographic_features.csv
+eolien,Gafsa,true,geographic_features.csv
+eolien,Jendouba,true,geographic_features.csv
+eolien,Kairouan,true,geographic_features.csv
+eolien,Kasserine,true,geographic_features.csv
+eolien,Kebili,true,geographic_features.csv
+eolien,Kef,true,geographic_features.csv
+eolien,Mahdia,true,geographic_features.csv
+eolien,Manouba,true,geographic_features.csv
+eolien,Medenine,true,geographic_features.csv
+eolien,Monastir,true,geographic_features.csv
+eolien,Nabeul,true,geographic_features.csv
+eolien,Sfax,true,geographic_features.csv
+eolien,Sidi Bouzid,true,geographic_features.csv
+eolien,Siliana,true,geographic_features.csv
+eolien,Sousse,true,geographic_features.csv
+eolien,Tataouine,true,geographic_features.csv
+eolien,Tozeur,true,geographic_features.csv
+eolien,Tunis,true,geographic_features.csv
+eolien,Zaghouan,true,geographic_features.csv
+faible humidité,Ariana,false,geographic_features.csv
+faible humidité,Beja,false,geographic_features.csv
+faible humidité,Ben Arous,false,geographic_features.csv
+faible humidité,Bizerte,false,geographic_features.csv
+faible humidité,Gabès,true,geographic_features.csv
+faible humidité,Gafsa,true,geographic_features.csv
+faible humidité,Jendouba,false,geographic_features.csv
+faible humidité,Kairouan,false,geographic_features.csv
+faible humidité,Kasserine,false,geographic_features.csv
+faible humidité,Kebili,true,geographic_features.csv
+faible humidité,Kef,false,geographic_features.csv
+faible humidité,Mahdia,false,geographic_features.csv
+faible humidité,Manouba,false,geographic_features.csv
+faible humidité,Medenine,true,geographic_features.csv
+faible humidité,Monastir,false,geographic_features.csv
+faible humidité,Nabeul,false,geographic_features.csv
+faible humidité,Sfax,false,geographic_features.csv
+faible humidité,Sidi Bouzid,false,geographic_features.csv
+faible humidité,Siliana,false,geographic_features.csv
+faible humidité,Sousse,false,geographic_features.csv
+faible humidité,Tataouine,true,geographic_features.csv
+faible humidité,Tozeur,true,geographic_features.csv
+faible humidité,Tunis,false,geographic_features.csv
+faible humidité,Zaghouan,false,geographic_features.csv
+foret,Ariana,false,geographic_features.csv
+foret,Beja,true,geographic_features.csv
+foret,Ben Arous,false,geographic_features.csv
+foret,Bizerte,true,geographic_features.csv
+foret,Gabès,false,geographic_features.csv
+foret,Gafsa,false,geographic_features.csv
+foret,Jendouba,true,geographic_features.csv
+foret,Kairouan,false,geographic_features.csv
+foret,Kasserine,true,geographic_features.csv
+foret,Kebili,false,geographic_features.csv
+foret,Kef,true,geographic_features.csv
+foret,Mahdia,false,geographic_features.csv
+foret,Manouba,false,geographic_features.csv
+foret,Medenine,false,geographic_features.csv
+foret,Monastir,false,geographic_features.csv
+foret,Nabeul,false,geographic_features.csv
+foret,Sfax,false,geographic_features.csv
+foret,Sidi Bouzid,false,geographic_features.csv
+foret,Siliana,true,geographic_features.csv
+foret,Sousse,false,geographic_features.csv
+foret,Tataouine,false,geographic_features.csv
+foret,Tozeur,false,geographic_features.csv
+foret,Tunis,false,geographic_features.csv
+foret,Zaghouan,true,geographic_features.csv
+forêt,Ariana,false,geographic_features.csv
+forêt,Beja,true,geographic_features.csv
+forêt,Ben Arous,false,geographic_features.csv
+forêt,Bizerte,true,geographic_features.csv
+forêt,Gabès,false,geographic_features.csv
+forêt,Gafsa,false,geographic_features.csv
+forêt,Jendouba,true,geographic_features.csv
+forêt,Kairouan,false,geographic_features.csv
+forêt,Kasserine,true,geographic_features.csv
+forêt,Kebili,false,geographic_features.csv
+forêt,Kef,true,geographic_features.csv
+forêt,Mahdia,false,geographic_features.csv
+forêt,Manouba,false,geographic_features.csv
+forêt,Medenine,false,geographic_features.csv
+forêt,Monastir,false,geographic_features.csv
+forêt,Nabeul,false,geographic_features.csv
+forêt,Sfax,false,geographic_features.csv
+forêt,Sidi Bouzid,false,geographic_features.csv
+forêt,Siliana,true,geographic_features.csv
+forêt,Sousse,false,geographic_features.csv
+forêt,Tataouine,false,geographic_features.csv
+forêt,Tozeur,false,geographic_features.csv
+forêt,Tunis,false,geographic_features.csv
+forêt,Zaghouan,true,geographic_features.csv
+frontiere,Ariana,false,geographic_features.csv
+frontiere,Beja,false,geographic_features.csv
+frontiere,Ben Arous,false,geographic_features.csv
+frontiere,Bizerte,false,geographic_features.csv
+frontiere,Gabès,false,geographic_features.csv
+frontiere,Gafsa,false,geographic_features.csv
+frontiere,Jendouba,false,geographic_features.csv
+frontiere,Kairouan,false,geographic_features.csv
+frontiere,Kasserine,false,geographic_features.csv
+frontiere,Kebili,false,geographic_features.csv
+frontiere,Kef,false,geographic_features.csv
+frontiere,Mahdia,false,geographic_features.csv
+frontiere,Manouba,false,geographic_features.csv
+frontiere,Medenine,false,geographic_features.csv
+frontiere,Monastir,false,geographic_features.csv
+frontiere,Nabeul,false,geographic_features.csv
+frontiere,Sfax,false,geographic_features.csv
+frontiere,Sidi Bouzid,false,geographic_features.csv
+frontiere,Siliana,false,geographic_features.csv
+frontiere,Sousse,false,geographic_features.csv
+frontiere,Tataouine,false,geographic_features.csv
+frontiere,Tozeur,false,geographic_features.csv
+frontiere,Tunis,false,geographic_features.csv
+frontiere,Zaghouan,false,geographic_features.csv
+frontière,Ariana,false,geographic_features.csv
+frontière,Beja,false,geographic_features.csv
+frontière,Ben Arous,false,geographic_features.csv
+frontière,Bizerte,false,geographic_features.csv
+frontière,Gabès,false,geographic_features.csv
+frontière,Gafsa,false,geographic_features.csv
+frontière,Jendouba,false,geographic_features.csv
+frontière,Kairouan,false,geographic_features.csv
+frontière,Kasserine,false,geographic_features.csv
+frontière,Kebili,false,geographic_features.csv
+frontière,Kef,false,geographic_features.csv
+frontière,Mahdia,false,geographic_features.csv
+frontière,Manouba,false,geographic_features.csv
+frontière,Medenine,false,geographic_features.csv
+frontière,Monastir,false,geographic_features.csv
+frontière,Nabeul,false,geographic_features.csv
+frontière,Sfax,false,geographic_features.csv
+frontière,Sidi Bouzid,false,geographic_features.csv
+frontière,Siliana,false,geographic_features.csv
+frontière,Sousse,false,geographic_features.csv
+frontière,Tataouine,false,geographic_features.csv
+frontière,Tozeur,false,geographic_features.csv
+frontière,Tunis,false,geographic_features.csv
+frontière,Zaghouan,false,geographic_features.csv
+grands terrains,Ariana,false,geographic_features.csv
+grands terrains,Beja,false,geographic_features.csv
+grands terrains,Ben Arous,false,geographic_features.csv
+grands terrains,Bizerte,false,geographic_features.csv
+grands terrains,Gabès,false,geographic_features.csv
+grands terrains,Gafsa,false,geographic_features.csv
+grands terrains,Jendouba,false,geographic_features.csv
+grands terrains,Kairouan,false,geographic_features.csv
+grands terrains,Kasserine,false,geographic_features.csv
+grands terrains,Kebili,true,geographic_features.csv
+grands terrains,Kef,false,geographic_features.csv
+grands terrains,Mahdia,false,geographic_features.csv
+grands terrains,Manouba,false,geographic_features.csv
+grands terrains,Medenine,true,geographic_features.csv
+grands terrains,Monastir,false,geographic_features.csv
+grands terrains,Nabeul,false,geographic_features.csv
+grands terrains,Sfax,false,geographic_features.csv
+grands terrains,Sidi Bouzid,false,geographic_features.csv
+grands terrains,Siliana,false,geographic_features.csv
+grands terrains,Sousse,false,geographic_features.csv
+grands terrains,Tataouine,true,geographic_features.csv
+grands terrains,Tozeur,true,geographic_features.csv
+grands terrains,Tunis,false,geographic_features.csv
+grands terrains,Zaghouan,false,geographic_features.csv
+irrigation agricole,Ariana,true,geographic_features.csv
+irrigation agricole,Beja,true,geographic_features.csv
+irrigation agricole,Ben Arous,true,geographic_features.csv
+irrigation agricole,Bizerte,true,geographic_features.csv
+irrigation agricole,Gabès,true,geographic_features.csv
+irrigation agricole,Gafsa,true,geographic_features.csv
+irrigation agricole,Jendouba,true,geographic_features.csv
+irrigation agricole,Kairouan,true,geographic_features.csv
+irrigation agricole,Kasserine,true,geographic_features.csv
+irrigation agricole,Kebili,true,geographic_features.csv
+irrigation agricole,Kef,true,geographic_features.csv
+irrigation agricole,Mahdia,true,geographic_features.csv
+irrigation agricole,Manouba,true,geographic_features.csv
+irrigation agricole,Medenine,false,geographic_features.csv
+irrigation agricole,Monastir,true,geographic_features.csv
+irrigation agricole,Nabeul,true,geographic_features.csv
+irrigation agricole,Sfax,true,geographic_features.csv
+irrigation agricole,Sidi Bouzid,true,geographic_features.csv
+irrigation agricole,Siliana,true,geographic_features.csv
+irrigation agricole,Sousse,true,geographic_features.csv
+irrigation agricole,Tataouine,false,geographic_features.csv
+irrigation agricole,Tozeur,true,geographic_features.csv
+irrigation agricole,Tunis,true,geographic_features.csv
+irrigation agricole,Zaghouan,true,geographic_features.csv
+littoral,Ariana,false,geographic_features.csv
+littoral,Beja,false,geographic_features.csv
+littoral,Ben Arous,true,geographic_features.csv
+littoral,Bizerte,true,geographic_features.csv
+littoral,Gabès,true,geographic_features.csv
+littoral,Gafsa,false,geographic_features.csv
+littoral,Jendouba,false,geographic_features.csv
+littoral,Kairouan,false,geographic_features.csv
+littoral,Kasserine,false,geographic_features.csv
+littoral,Kebili,false,geographic_features.csv
+littoral,Kef,false,geographic_features.csv
+littoral,Mahdia,true,geographic_features.csv
+littoral,Manouba,false,geographic_features.csv
+littoral,Medenine,true,geographic_features.csv
+littoral,Monastir,true,geographic_features.csv
+littoral,Nabeul,true,geographic_features.csv
+littoral,Sfax,true,geographic_features.csv
+littoral,Sidi Bouzid,false,geographic_features.csv
+littoral,Siliana,false,geographic_features.csv
+littoral,Sousse,true,geographic_features.csv
+littoral,Tataouine,false,geographic_features.csv
+littoral,Tozeur,false,geographic_features.csv
+littoral,Tunis,true,geographic_features.csv
+littoral,Zaghouan,false,geographic_features.csv
+montagne,Ariana,false,geographic_features.csv
+montagne,Beja,true,geographic_features.csv
+montagne,Ben Arous,false,geographic_features.csv
+montagne,Bizerte,true,geographic_features.csv
+montagne,Gabès,false,geographic_features.csv
+montagne,Gafsa,true,geographic_features.csv
+montagne,Jendouba,true,geographic_features.csv
+montagne,Kairouan,false,geographic_features.csv
+montagne,Kasserine,true,geographic_features.csv
+montagne,Kebili,false,geographic_features.csv
+montagne,Kef,true,geographic_features.csv
+montagne,Mahdia,false,geographic_features.csv
+montagne,Manouba,false,geographic_features.csv
+montagne,Medenine,false,geographic_features.csv
+montagne,Monastir,false,geographic_features.csv
+montagne,Nabeul,true,geographic_features.csv
+montagne,Sfax,false,geographic_features.csv
+montagne,Sidi Bouzid,false,geographic_features.csv
+montagne,Siliana,true,geographic_features.csv
+montagne,Sousse,false,geographic_features.csv
+montagne,Tataouine,false,geographic_features.csv
+montagne,Tozeur,false,geographic_features.csv
+montagne,Tunis,false,geographic_features.csv
+montagne,Zaghouan,true,geographic_features.csv
+oasis,Ariana,false,geographic_features.csv
+oasis,Beja,false,geographic_features.csv
+oasis,Ben Arous,false,geographic_features.csv
+oasis,Bizerte,false,geographic_features.csv
+oasis,Gabès,true,geographic_features.csv
+oasis,Gafsa,true,geographic_features.csv
+oasis,Jendouba,false,geographic_features.csv
+oasis,Kairouan,false,geographic_features.csv
+oasis,Kasserine,false,geographic_features.csv
+oasis,Kebili,true,geographic_features.csv
+oasis,Kef,false,geographic_features.csv
+oasis,Mahdia,false,geographic_features.csv
+oasis,Manouba,false,geographic_features.csv
+oasis,Medenine,false,geographic_features.csv
+oasis,Monastir,false,geographic_features.csv
+oasis,Nabeul,false,geographic_features.csv
+oasis,Sfax,false,geographic_features.csv
+oasis,Sidi Bouzid,false,geographic_features.csv
+oasis,Siliana,false,geographic_features.csv
+oasis,Sousse,false,geographic_features.csv
+oasis,Tataouine,false,geographic_features.csv
+oasis,Tozeur,true,geographic_features.csv
+oasis,Tunis,false,geographic_features.csv
+oasis,Zaghouan,false,geographic_features.csv
+photovoltaique,Ariana,true,geographic_features.csv
+photovoltaique,Beja,true,geographic_features.csv
+photovoltaique,Ben Arous,true,geographic_features.csv
+photovoltaique,Bizerte,true,geographic_features.csv
+photovoltaique,Gabès,true,geographic_features.csv
+photovoltaique,Gafsa,true,geographic_features.csv
+photovoltaique,Jendouba,true,geographic_features.csv
+photovoltaique,Kairouan,true,geographic_features.csv
+photovoltaique,Kasserine,true,geographic_features.csv
+photovoltaique,Kebili,true,geographic_features.csv
+photovoltaique,Kef,true,geographic_features.csv
+photovoltaique,Mahdia,true,geographic_features.csv
+photovoltaique,Manouba,true,geographic_features.csv
+photovoltaique,Medenine,true,geographic_features.csv
+photovoltaique,Monastir,true,geographic_features.csv
+photovoltaique,Nabeul,true,geographic_features.csv
+photovoltaique,Sfax,true,geographic_features.csv
+photovoltaique,Sidi Bouzid,true,geographic_features.csv
+photovoltaique,Siliana,true,geographic_features.csv
+photovoltaique,Sousse,true,geographic_features.csv
+photovoltaique,Tataouine,true,geographic_features.csv
+photovoltaique,Tozeur,true,geographic_features.csv
+photovoltaique,Tunis,true,geographic_features.csv
+photovoltaique,Zaghouan,true,geographic_features.csv
+photovoltaïque,Ariana,true,geographic_features.csv
+photovoltaïque,Beja,true,geographic_features.csv
+photovoltaïque,Ben Arous,true,geographic_features.csv
+photovoltaïque,Bizerte,true,geographic_features.csv
+photovoltaïque,Gabès,true,geographic_features.csv
+photovoltaïque,Gafsa,true,geographic_features.csv
+photovoltaïque,Jendouba,true,geographic_features.csv
+photovoltaïque,Kairouan,true,geographic_features.csv
+photovoltaïque,Kasserine,true,geographic_features.csv
+photovoltaïque,Kebili,true,geographic_features.csv
+photovoltaïque,Kef,true,geographic_features.csv
+photovoltaïque,Mahdia,true,geographic_features.csv
+photovoltaïque,Manouba,true,geographic_features.csv
+photovoltaïque,Medenine,true,geographic_features.csv
+photovoltaïque,Monastir,true,geographic_features.csv
+photovoltaïque,Nabeul,true,geographic_features.csv
+photovoltaïque,Sfax,true,geographic_features.csv
+photovoltaïque,Sidi Bouzid,true,geographic_features.csv
+photovoltaïque,Siliana,true,geographic_features.csv
+photovoltaïque,Sousse,true,geographic_features.csv
+photovoltaïque,Tataouine,true,geographic_features.csv
+photovoltaïque,Tozeur,true,geographic_features.csv
+photovoltaïque,Tunis,true,geographic_features.csv
+photovoltaïque,Zaghouan,true,geographic_features.csv
+pluie,Ariana,true,geographic_features.csv
+pluie,Beja,true,geographic_features.csv
+pluie,Ben Arous,true,geographic_features.csv
+pluie,Bizerte,true,geographic_features.csv
+pluie,Gabès,true,geographic_features.csv
+pluie,Gafsa,true,geographic_features.csv
+pluie,Jendouba,true,geographic_features.csv
+pluie,Kairouan,true,geographic_features.csv
+pluie,Kasserine,true,geographic_features.csv
+pluie,Kebili,false,geographic_features.csv
+pluie,Kef,true,geographic_features.csv
+pluie,Mahdia,true,geographic_features.csv
+pluie,Manouba,true,geographic_features.csv
+pluie,Medenine,false,geographic_features.csv
+pluie,Monastir,true,geographic_features.csv
+pluie,Nabeul,true,geographic_features.csv
+pluie,Sfax,true,geographic_features.csv
+pluie,Sidi Bouzid,true,geographic_features.csv
+pluie,Siliana,true,geographic_features.csv
+pluie,Sousse,true,geographic_features.csv
+pluie,Tataouine,false,geographic_features.csv
+pluie,Tozeur,false,geographic_features.csv
+pluie,Tunis,true,geographic_features.csv
+pluie,Zaghouan,true,geographic_features.csv
+port,Ariana,true,geographic_features.csv
+port,Beja,true,geographic_features.csv
+port,Ben Arous,true,geographic_features.csv
+port,Bizerte,true,geographic_features.csv
+port,Gabès,true,geographic_features.csv
+port,Gafsa,false,geographic_features.csv
+port,Jendouba,true,geographic_features.csv
+port,Kairouan,true,geographic_features.csv
+port,Kasserine,false,geographic_features.csv
+port,Kebili,false,geographic_features.csv
+port,Kef,true,geographic_features.csv
+port,Mahdia,true,geographic_features.csv
+port,Manouba,true,geographic_features.csv
+port,Medenine,true,geographic_features.csv
+port,Monastir,true,geographic_features.csv
+port,Nabeul,true,geographic_features.csv
+port,Sfax,true,geographic_features.csv
+port,Sidi Bouzid,true,geographic_features.csv
+port,Siliana,true,geographic_features.csv
+port,Sousse,true,geographic_features.csv
+port,Tataouine,false,geographic_features.csv
+port,Tozeur,false,geographic_features.csv
+port,Tunis,true,geographic_features.csv
+port,Zaghouan,true,geographic_features.csv
+rail,Ariana,true,geographic_features.csv
+rail,Beja,true,geographic_features.csv
+rail,Ben Arous,true,geographic_features.csv
+rail,Bizerte,true,geographic_features.csv
+rail,Gabès,true,geographic_features.csv
+rail,Gafsa,true,geographic_features.csv
+rail,Jendouba,true,geographic_features.csv
+rail,Kairouan,true,geographic_features.csv
+rail,Kasserine,true,geographic_features.csv
+rail,Kebili,true,geographic_features.csv
+rail,Kef,true,geographic_features.csv
+rail,Mahdia,true,geographic_features.csv
+rail,Manouba,true,geographic_features.csv
+rail,Medenine,true,geographic_features.csv
+rail,Monastir,true,geographic_features.csv
+rail,Nabeul,true,geographic_features.csv
+rail,Sfax,true,geographic_features.csv
+rail,Sidi Bouzid,true,geographic_features.csv
+rail,Siliana,true,geographic_features.csv
+rail,Sousse,true,geographic_features.csv
+rail,Tataouine,true,geographic_features.csv
+rail,Tozeur,true,geographic_features.csv
+rail,Tunis,true,geographic_features.csv
+rail,Zaghouan,true,geographic_features.csv
+rayonnement solaire,Ariana,true,geographic_features.csv
+rayonnement solaire,Beja,true,geographic_features.csv
+rayonnement solaire,Ben Arous,true,geographic_features.csv
+rayonnement solaire,Bizerte,true,geographic_features.csv
+rayonnement solaire,Gabès,true,geographic_features.csv
+rayonnement solaire,Gafsa,true,geographic_features.csv
+rayonnement solaire,Jendouba,true,geographic_features.csv
+rayonnement solaire,Kairouan,true,geographic_features.csv
+rayonnement solaire,Kasserine,true,geographic_features.csv
+rayonnement solaire,Kebili,true,geographic_features.csv
+rayonnement solaire,Kef,true,geographic_features.csv
+rayonnement solaire,Mahdia,true,geographic_features.csv
+rayonnement solaire,Manouba,true,geographic_features.csv
+rayonnement solaire,Medenine,true,geographic_features.csv
+rayonnement solaire,Monastir,true,geographic_features.csv
+rayonnement solaire,Nabeul,true,geographic_features.csv
+rayonnement solaire,Sfax,true,geographic_features.csv
+rayonnement solaire,Sidi Bouzid,true,geographic_features.csv
+rayonnement solaire,Siliana,true,geographic_features.csv
+rayonnement solaire,Sousse,true,geographic_features.csv
+rayonnement solaire,Tataouine,true,geographic_features.csv
+rayonnement solaire,Tozeur,true,geographic_features.csv
+rayonnement solaire,Tunis,true,geographic_features.csv
+rayonnement solaire,Zaghouan,true,geographic_features.csv
+ressources hydrauliques,Ariana,true,geographic_features.csv
+ressources hydrauliques,Beja,true,geographic_features.csv
+ressources hydrauliques,Ben Arous,true,geographic_features.csv
+ressources hydrauliques,Bizerte,true,geographic_features.csv
+ressources hydrauliques,Gabès,true,geographic_features.csv
+ressources hydrauliques,Gafsa,true,geographic_features.csv
+ressources hydrauliques,Jendouba,true,geographic_features.csv
+ressources hydrauliques,Kairouan,true,geographic_features.csv
+ressources hydrauliques,Kasserine,true,geographic_features.csv
+ressources hydrauliques,Kebili,false,geographic_features.csv
+ressources hydrauliques,Kef,true,geographic_features.csv
+ressources hydrauliques,Mahdia,true,geographic_features.csv
+ressources hydrauliques,Manouba,true,geographic_features.csv
+ressources hydrauliques,Medenine,false,geographic_features.csv
+ressources hydrauliques,Monastir,true,geographic_features.csv
+ressources hydrauliques,Nabeul,true,geographic_features.csv
+ressources hydrauliques,Sfax,true,geographic_features.csv
+ressources hydrauliques,Sidi Bouzid,true,geographic_features.csv
+ressources hydrauliques,Siliana,true,geographic_features.csv
+ressources hydrauliques,Sousse,true,geographic_features.csv
+ressources hydrauliques,Tataouine,false,geographic_features.csv
+ressources hydrauliques,Tozeur,false,geographic_features.csv
+ressources hydrauliques,Tunis,true,geographic_features.csv
+ressources hydrauliques,Zaghouan,true,geographic_features.csv
+ressources hydriques,Ariana,true,geographic_features.csv
+ressources hydriques,Beja,true,geographic_features.csv
+ressources hydriques,Ben Arous,true,geographic_features.csv
+ressources hydriques,Bizerte,true,geographic_features.csv
+ressources hydriques,Gabès,true,geographic_features.csv
+ressources hydriques,Gafsa,true,geographic_features.csv
+ressources hydriques,Jendouba,true,geographic_features.csv
+ressources hydriques,Kairouan,true,geographic_features.csv
+ressources hydriques,Kasserine,true,geographic_features.csv
+ressources hydriques,Kebili,false,geographic_features.csv
+ressources hydriques,Kef,true,geographic_features.csv
+ressources hydriques,Mahdia,true,geographic_features.csv
+ressources hydriques,Manouba,true,geographic_features.csv
+ressources hydriques,Medenine,false,geographic_features.csv
+ressources hydriques,Monastir,true,geographic_features.csv
+ressources hydriques,Nabeul,true,geographic_features.csv
+ressources hydriques,Sfax,true,geographic_features.csv
+ressources hydriques,Sidi Bouzid,true,geographic_features.csv
+ressources hydriques,Siliana,true,geographic_features.csv
+ressources hydriques,Sousse,true,geographic_features.csv
+ressources hydriques,Tataouine,false,geographic_features.csv
+ressources hydriques,Tozeur,false,geographic_features.csv
+ressources hydriques,Tunis,true,geographic_features.csv
+ressources hydriques,Zaghouan,true,geographic_features.csv
+solaire,Ariana,true,geographic_features.csv
+solaire,Beja,true,geographic_features.csv
+solaire,Ben Arous,true,geographic_features.csv
+solaire,Bizerte,true,geographic_features.csv
+solaire,Gabès,true,geographic_features.csv
+solaire,Gafsa,true,geographic_features.csv
+solaire,Jendouba,true,geographic_features.csv
+solaire,Kairouan,true,geographic_features.csv
+solaire,Kasserine,true,geographic_features.csv
+solaire,Kebili,true,geographic_features.csv
+solaire,Kef,true,geographic_features.csv
+solaire,Mahdia,true,geographic_features.csv
+solaire,Manouba,true,geographic_features.csv
+solaire,Medenine,true,geographic_features.csv
+solaire,Monastir,true,geographic_features.csv
+solaire,Nabeul,true,geographic_features.csv
+solaire,Sfax,true,geographic_features.csv
+solaire,Sidi Bouzid,true,geographic_features.csv
+solaire,Siliana,true,geographic_features.csv
+solaire,Sousse,true,geographic_features.csv
+solaire,Tataouine,true,geographic_features.csv
+solaire,Tozeur,true,geographic_features.csv
+solaire,Tunis,true,geographic_features.csv
+solaire,Zaghouan,true,geographic_features.csv
+tourisme,Ariana,true,geographic_features.csv
+tourisme,Beja,true,geographic_features.csv
+tourisme,Ben Arous,true,geographic_features.csv
+tourisme,Bizerte,true,geographic_features.csv
+tourisme,Gabès,true,geographic_features.csv
+tourisme,Gafsa,false,geographic_features.csv
+tourisme,Jendouba,true,geographic_features.csv
+tourisme,Kairouan,true,geographic_features.csv
+tourisme,Kasserine,false,geographic_features.csv
+tourisme,Kebili,false,geographic_features.csv
+tourisme,Kef,true,geographic_features.csv
+tourisme,Mahdia,true,geographic_features.csv
+tourisme,Manouba,true,geographic_features.csv
+tourisme,Medenine,true,geographic_features.csv
+tourisme,Monastir,true,geographic_features.csv
+tourisme,Nabeul,true,geographic_features.csv
+tourisme,Sfax,true,geographic_features.csv
+tourisme,Sidi Bouzid,true,geographic_features.csv
+tourisme,Siliana,true,geographic_features.csv
+tourisme,Sousse,true,geographic_features.csv
+tourisme,Tataouine,false,geographic_features.csv
+tourisme,Tozeur,false,geographic_features.csv
+tourisme,Tunis,true,geographic_features.csv
+tourisme,Zaghouan,true,geographic_features.csv
+touristique,Ariana,true,geographic_features.csv
+touristique,Beja,true,geographic_features.csv
+touristique,Ben Arous,true,geographic_features.csv
+touristique,Bizerte,true,geographic_features.csv
+touristique,Gabès,true,geographic_features.csv
+touristique,Gafsa,false,geographic_features.csv
+touristique,Jendouba,true,geographic_features.csv
+touristique,Kairouan,true,geographic_features.csv
+touristique,Kasserine,false,geographic_features.csv
+touristique,Kebili,false,geographic_features.csv
+touristique,Kef,true,geographic_features.csv
+touristique,Mahdia,true,geographic_features.csv
+touristique,Manouba,true,geographic_features.csv
+touristique,Medenine,true,geographic_features.csv
+touristique,Monastir,true,geographic_features.csv
+touristique,Nabeul,true,geographic_features.csv
+touristique,Sfax,true,geographic_features.csv
+touristique,Sidi Bouzid,true,geographic_features.csv
+touristique,Siliana,true,geographic_features.csv
+touristique,Sousse,true,geographic_features.csv
+touristique,Tataouine,false,geographic_features.csv
+touristique,Tozeur,false,geographic_features.csv
+touristique,Tunis,true,geographic_features.csv
+touristique,Zaghouan,true,geographic_features.csv
+vent,Ariana,true,geographic_features.csv
+vent,Beja,true,geographic_features.csv
+vent,Ben Arous,true,geographic_features.csv
+vent,Bizerte,true,geographic_features.csv
+vent,Gabès,true,geographic_features.csv
+vent,Gafsa,true,geographic_features.csv
+vent,Jendouba,true,geographic_features.csv
+vent,Kairouan,true,geographic_features.csv
+vent,Kasserine,true,geographic_features.csv
+vent,Kebili,true,geographic_features.csv
+vent,Kef,true,geographic_features.csv
+vent,Mahdia,true,geographic_features.csv
+vent,Manouba,true,geographic_features.csv
+vent,Medenine,true,geographic_features.csv
+vent,Monastir,true,geographic_features.csv
+vent,Nabeul,true,geographic_features.csv
+vent,Sfax,true,geographic_features.csv
+vent,Sidi Bouzid,true,geographic_features.csv
+vent,Siliana,true,geographic_features.csv
+vent,Sousse,true,geographic_features.csv
+vent,Tataouine,true,geographic_features.csv
+vent,Tozeur,true,geographic_features.csv
+vent,Tunis,true,geographic_features.csv
+vent,Zaghouan,true,geographic_features.csv
+zone cotiere,Ariana,true,geographic_features.csv
+zone cotiere,Beja,true,geographic_features.csv
+zone cotiere,Ben Arous,true,geographic_features.csv
+zone cotiere,Bizerte,true,geographic_features.csv
+zone cotiere,Gabès,true,geographic_features.csv
+zone cotiere,Gafsa,false,geographic_features.csv
+zone cotiere,Jendouba,true,geographic_features.csv
+zone cotiere,Kairouan,true,geographic_features.csv
+zone cotiere,Kasserine,false,geographic_features.csv
+zone cotiere,Kebili,false,geographic_features.csv
+zone cotiere,Kef,true,geographic_features.csv
+zone cotiere,Mahdia,true,geographic_features.csv
+zone cotiere,Manouba,true,geographic_features.csv
+zone cotiere,Medenine,true,geographic_features.csv
+zone cotiere,Monastir,true,geographic_features.csv
+zone cotiere,Nabeul,true,geographic_features.csv
+zone cotiere,Sfax,true,geographic_features.csv
+zone cotiere,Sidi Bouzid,true,geographic_features.csv
+zone cotiere,Siliana,true,geographic_features.csv
+zone cotiere,Sousse,true,geographic_features.csv
+zone cotiere,Tataouine,false,geographic_features.csv
+zone cotiere,Tozeur,false,geographic_features.csv
+zone cotiere,Tunis,true,geographic_features.csv
+zone cotiere,Zaghouan,true,geographic_features.csv
+zone côtière,Ariana,true,geographic_features.csv
+zone côtière,Beja,true,geographic_features.csv
+zone côtière,Ben Arous,true,geographic_features.csv
+zone côtière,Bizerte,true,geographic_features.csv
+zone côtière,Gabès,true,geographic_features.csv
+zone côtière,Gafsa,false,geographic_features.csv
+zone côtière,Jendouba,true,geographic_features.csv
+zone côtière,Kairouan,true,geographic_features.csv
+zone côtière,Kasserine,false,geographic_features.csv
+zone côtière,Kebili,false,geographic_features.csv
+zone côtière,Kef,true,geographic_features.csv
+zone côtière,Mahdia,true,geographic_features.csv
+zone côtière,Manouba,true,geographic_features.csv
+zone côtière,Medenine,true,geographic_features.csv
+zone côtière,Monastir,true,geographic_features.csv
+zone côtière,Nabeul,true,geographic_features.csv
+zone côtière,Sfax,true,geographic_features.csv
+zone côtière,Sidi Bouzid,true,geographic_features.csv
+zone côtière,Siliana,true,geographic_features.csv
+zone côtière,Sousse,true,geographic_features.csv
+zone côtière,Tataouine,false,geographic_features.csv
+zone côtière,Tozeur,false,geographic_features.csv
+zone côtière,Tunis,true,geographic_features.csv
+zone côtière,Zaghouan,true,geographic_features.csv
+zone de développement,Ariana,false,geographic_features.csv
+zone de développement,Beja,true,geographic_features.csv
+zone de développement,Ben Arous,false,geographic_features.csv
+zone de développement,Bizerte,false,geographic_features.csv
+zone de développement,Gabès,true,geographic_features.csv
+zone de développement,Gafsa,true,geographic_features.csv
+zone de développement,Jendouba,true,geographic_features.csv
+zone de développement,Kairouan,true,geographic_features.csv
+zone de développement,Kasserine,true,geographic_features.csv
+zone de développement,Kebili,true,geographic_features.csv
+zone de développement,Kef,true,geographic_features.csv
+zone de développement,Mahdia,false,geographic_features.csv
+zone de développement,Manouba,false,geographic_features.csv
+zone de développement,Medenine,true,geographic_features.csv
+zone de développement,Monastir,false,geographic_features.csv
+zone de développement,Nabeul,false,geographic_features.csv
+zone de développement,Sfax,false,geographic_features.csv
+zone de développement,Sidi Bouzid,true,geographic_features.csv
+zone de développement,Siliana,true,geographic_features.csv
+zone de développement,Sousse,false,geographic_features.csv
+zone de développement,Tataouine,true,geographic_features.csv
+zone de développement,Tozeur,true,geographic_features.csv
+zone de développement,Tunis,false,geographic_features.csv
+zone de développement,Zaghouan,true,geographic_features.csv
+zone de developpement,Ariana,false,geographic_features.csv
+zone de developpement,Beja,true,geographic_features.csv
+zone de developpement,Ben Arous,false,geographic_features.csv
+zone de developpement,Bizerte,false,geographic_features.csv
+zone de developpement,Gabès,true,geographic_features.csv
+zone de developpement,Gafsa,true,geographic_features.csv
+zone de developpement,Jendouba,true,geographic_features.csv
+zone de developpement,Kairouan,true,geographic_features.csv
+zone de developpement,Kasserine,true,geographic_features.csv
+zone de developpement,Kebili,true,geographic_features.csv
+zone de developpement,Kef,true,geographic_features.csv
+zone de developpement,Mahdia,false,geographic_features.csv
+zone de developpement,Manouba,false,geographic_features.csv
+zone de developpement,Medenine,true,geographic_features.csv
+zone de developpement,Monastir,false,geographic_features.csv
+zone de developpement,Nabeul,false,geographic_features.csv
+zone de developpement,Sfax,false,geographic_features.csv
+zone de developpement,Sidi Bouzid,true,geographic_features.csv
+zone de developpement,Siliana,true,geographic_features.csv
+zone de developpement,Sousse,false,geographic_features.csv
+zone de developpement,Tataouine,true,geographic_features.csv
+zone de developpement,Tozeur,true,geographic_features.csv
+zone de developpement,Tunis,false,geographic_features.csv
+zone de developpement,Zaghouan,true,geographic_features.csv
+zone désertique,Ariana,false,geographic_features.csv
+zone désertique,Beja,false,geographic_features.csv
+zone désertique,Ben Arous,false,geographic_features.csv
+zone désertique,Bizerte,false,geographic_features.csv
+zone désertique,Gabès,false,geographic_features.csv
+zone désertique,Gafsa,false,geographic_features.csv
+zone désertique,Jendouba,false,geographic_features.csv
+zone désertique,Kairouan,false,geographic_features.csv
+zone désertique,Kasserine,false,geographic_features.csv
+zone désertique,Kebili,true,geographic_features.csv
+zone désertique,Kef,false,geographic_features.csv
+zone désertique,Mahdia,false,geographic_features.csv
+zone désertique,Manouba,false,geographic_features.csv
+zone désertique,Medenine,true,geographic_features.csv
+zone désertique,Monastir,false,geographic_features.csv
+zone désertique,Nabeul,false,geographic_features.csv
+zone désertique,Sfax,false,geographic_features.csv
+zone désertique,Sidi Bouzid,false,geographic_features.csv
+zone désertique,Siliana,false,geographic_features.csv
+zone désertique,Sousse,false,geographic_features.csv
+zone désertique,Tataouine,true,geographic_features.csv
+zone désertique,Tozeur,true,geographic_features.csv
+zone désertique,Tunis,false,geographic_features.csv
+zone désertique,Zaghouan,false,geographic_features.csv
+zone industrielle,Ariana,true,geographic_features.csv
+zone industrielle,Beja,false,geographic_features.csv
+zone industrielle,Ben Arous,true,geographic_features.csv
+zone industrielle,Bizerte,true,geographic_features.csv
+zone industrielle,Gabès,true,geographic_features.csv
+zone industrielle,Gafsa,false,geographic_features.csv
+zone industrielle,Jendouba,false,geographic_features.csv
+zone industrielle,Kairouan,false,geographic_features.csv
+zone industrielle,Kasserine,false,geographic_features.csv
+zone industrielle,Kebili,false,geographic_features.csv
+zone industrielle,Kef,false,geographic_features.csv
+zone industrielle,Mahdia,true,geographic_features.csv
+zone industrielle,Manouba,true,geographic_features.csv
+zone industrielle,Medenine,false,geographic_features.csv
+zone industrielle,Monastir,true,geographic_features.csv
+zone industrielle,Nabeul,true,geographic_features.csv
+zone industrielle,Sfax,true,geographic_features.csv
+zone industrielle,Sidi Bouzid,false,geographic_features.csv
+zone industrielle,Siliana,false,geographic_features.csv
+zone industrielle,Sousse,true,geographic_features.csv
+zone industrielle,Tataouine,false,geographic_features.csv
+zone industrielle,Tozeur,false,geographic_features.csv
+zone industrielle,Tunis,true,geographic_features.csv
+zone industrielle,Zaghouan,false,geographic_features.csv
+zones désertiques,Ariana,false,geographic_features.csv
+zones désertiques,Beja,false,geographic_features.csv
+zones désertiques,Ben Arous,false,geographic_features.csv
+zones désertiques,Bizerte,false,geographic_features.csv
+zones désertiques,Gabès,false,geographic_features.csv
+zones désertiques,Gafsa,false,geographic_features.csv
+zones désertiques,Jendouba,false,geographic_features.csv
+zones désertiques,Kairouan,false,geographic_features.csv
+zones désertiques,Kasserine,false,geographic_features.csv
+zones désertiques,Kebili,true,geographic_features.csv
+zones désertiques,Kef,false,geographic_features.csv
+zones désertiques,Mahdia,false,geographic_features.csv
+zones désertiques,Manouba,false,geographic_features.csv
+zones désertiques,Medenine,true,geographic_features.csv
+zones désertiques,Monastir,false,geographic_features.csv
+zones désertiques,Nabeul,false,geographic_features.csv
+zones désertiques,Sfax,false,geographic_features.csv
+zones désertiques,Sidi Bouzid,false,geographic_features.csv
+zones désertiques,Siliana,false,geographic_features.csv
+zones désertiques,Sousse,false,geographic_features.csv
+zones désertiques,Tataouine,true,geographic_features.csv
+zones désertiques,Tozeur,true,geographic_features.csv
+zones désertiques,Tunis,false,geographic_features.csv
+zones désertiques,Zaghouan,false,geographic_features.csv
+zones industrielles,Ariana,true,geographic_features.csv
+zones industrielles,Beja,false,geographic_features.csv
+zones industrielles,Ben Arous,true,geographic_features.csv
+zones industrielles,Bizerte,true,geographic_features.csv
+zones industrielles,Gabès,true,geographic_features.csv
+zones industrielles,Gafsa,false,geographic_features.csv
+zones industrielles,Jendouba,false,geographic_features.csv
+zones industrielles,Kairouan,false,geographic_features.csv
+zones industrielles,Kasserine,false,geographic_features.csv
+zones industrielles,Kebili,false,geographic_features.csv
+zones industrielles,Kef,false,geographic_features.csv
+zones industrielles,Mahdia,true,geographic_features.csv
+zones industrielles,Manouba,true,geographic_features.csv
+zones industrielles,Medenine,false,geographic_features.csv
+zones industrielles,Monastir,true,geographic_features.csv
+zones industrielles,Nabeul,true,geographic_features.csv
+zones industrielles,Sfax,true,geographic_features.csv
+zones industrielles,Sidi Bouzid,false,geographic_features.csv
+zones industrielles,Siliana,false,geographic_features.csv
+zones industrielles,Sousse,true,geographic_features.csv
+zones industrielles,Tataouine,false,geographic_features.csv
+zones industrielles,Tozeur,false,geographic_features.csv
+zones industrielles,Tunis,true,geographic_features.csv
+zones industrielles,Zaghouan,false,geographic_features.csv

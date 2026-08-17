@@ -1,0 +1,23 @@
+metric,value
+n,8
+n_success,8
+n_failure,0
+success_rate,1.0
+planner_success_pct,1.0
+avg_hybrid_recall@5,0.6791666666666667
+avg_hybrid_mrr,1.0
+avg_ce_mrr_after,1.0
+avg_ce_improvement,0.0
+avg_llm_context_coverage,0.975
+avg_first_relevant_rank,1.0
+avg_planner_latency_ms,1.0
+avg_hybrid_latency_ms,2.0
+avg_total_latency_ms,3.5
+failure_category_counts,{}
+top_failing_domains,[]
+top_failing_themes,[]
+most_frequent_missing_articles,[]
+most_frequent_wrong_articles,"[[""2099-999"", 8]]"
+latency_distribution_ms,"{""<10"": 8, ""[10,50)"": 0, ""[50,100)"": 0, ""[100,500)"": 0, ""[500,2000)"": 0, ""[2000,10000)"": 0, "">=10000"": 0}"
+recall5_distribution,"{""<0.0"": 0, ""[0.0,0.25)"": 0, ""[0.25,0.5)"": 0, ""[0.5,0.75)"": 7, ""[0.75,1.0)"": 0, "">=1.0"": 1}"
+ce_gain_distribution,"{""<-1.0"": 0, ""[-1.0,-0.25)"": 0, ""[-0.25,0.0)"": 0, ""[0.0,0.25)"": 8, ""[0.25,0.5)"": 0, ""[0.5,1.0)"": 0, "">=1.0"": 0}"

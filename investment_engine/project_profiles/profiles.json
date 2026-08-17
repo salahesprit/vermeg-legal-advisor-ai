@@ -1,0 +1,369 @@
+{
+  "photovoltaic": {
+    "label": "Centrale photovoltaïque",
+    "keywords": [
+      "photovoltaique",
+      "photovaltaique",
+      "photovoltaïque",
+      "panneau photovoltaique",
+      "panneaux photovoltaiques",
+      "centrale solaire",
+      "panneau solaire",
+      "energie solaire",
+      "énergie solaire",
+      "solaire"
+    ],
+    "required": [],
+    "preferred": [
+      {
+        "feature": "desert",
+        "weight": 30,
+        "message": "Zone désertique favorable aux grands parcs solaires"
+      },
+      {
+        "feature": "high_sunshine",
+        "weight": 25,
+        "message": "Fort ensoleillement adapté à la production solaire"
+      },
+      {
+        "feature": "development_region",
+        "weight": 15,
+        "message": "Région prioritaire de développement économique"
+      },
+      {
+        "feature": "renewable_energy_potential",
+        "weight": 10,
+        "message": "Potentiel énergies renouvelables identifié"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "oasis",
+        "weight": 10,
+        "message": "Zone oasis acceptable pour implantation solaire"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "snowfall",
+        "weight": 40,
+        "message": "Zone enneigée : la neige recouvre les panneaux et bloque la production en hiver, coûts de maintenance élevés, risques de dommages structurels — FORTEMENT DÉCONSEILLÉ"
+      },
+      {
+        "feature": "forest",
+        "weight": 25,
+        "message": "Forêt : contraintes environnementales fortes pour le solaire"
+      },
+      {
+        "feature": "mountain",
+        "weight": 15,
+        "message": "Relief montagneux : coûts d'installation plus élevés"
+      }
+    ]
+  },
+  "desalination": {
+    "label": "Usine de dessalement",
+    "keywords": [
+      "dessalement",
+      "dessalinisation",
+      "desalination",
+      "eau de mer",
+      "station de dessalement"
+    ],
+    "required": [
+      {
+        "feature": "coastal",
+        "weight": 35,
+        "message": "Accès au littoral indispensable pour le dessalement"
+      }
+    ],
+    "preferred": [
+      {
+        "feature": "low_water_availability",
+        "weight": 25,
+        "message": "Faible disponibilité en eau douce : forte pertinence économique"
+      },
+      {
+        "feature": "development_region",
+        "weight": 20,
+        "message": "Région prioritaire favorable aux grands projets structurants"
+      },
+      {
+        "feature": "industrial_presence",
+        "weight": 10,
+        "message": "Présence de zones industrielles à proximité"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "coastal_proximity",
+        "weight": 15,
+        "message": "Proximité du littoral (accès portuaire)"
+      },
+      {
+        "feature": "desert",
+        "weight": 10,
+        "message": "Zone aride cohérente avec la demande en eau"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "forest",
+        "weight": 15,
+        "message": "Milieu forestier peu adapté à une usine de dessalement"
+      }
+    ]
+  },
+  "textile": {
+    "label": "Usine textile",
+    "keywords": [
+      "textile",
+      "confection",
+      "habillement",
+      "filature",
+      "tissage"
+    ],
+    "required": [],
+    "preferred": [
+      {
+        "feature": "development_region",
+        "weight": 25,
+        "message": "Région de développement : avantages pour l'industrie"
+      },
+      {
+        "feature": "industrial_presence",
+        "weight": 25,
+        "message": "Écosystème industriel existant"
+      },
+      {
+        "feature": "transport_access",
+        "weight": 20,
+        "message": "Accès routier / ferroviaire pour la logistique"
+      },
+      {
+        "feature": "water_availability",
+        "weight": 15,
+        "message": "Ressources en eau suffisantes pour les procédés industriels"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "coastal",
+        "weight": 10,
+        "message": "Littoral : accès export et ports"
+      },
+      {
+        "feature": "mountain",
+        "weight": 5,
+        "message": "Zone montagneuse acceptable avec contraintes logistiques"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "desert",
+        "weight": 10,
+        "message": "Zone désertique isolée : main-d'œuvre et logistique limitées"
+      }
+    ]
+  },
+  "agriculture": {
+    "label": "Projet agricole",
+    "keywords": [
+      "agricol",
+      "agriculture",
+      "ferme",
+      "culture",
+      "elevage",
+      "élevage",
+      "oliveraie",
+      "maraichage"
+    ],
+    "required": [],
+    "preferred": [
+      {
+        "feature": "water_availability",
+        "weight": 30,
+        "message": "Disponibilité en eau essentielle pour l'agriculture"
+      },
+      {
+        "feature": "oasis",
+        "weight": 20,
+        "message": "Zone oasis traditionnellement agricole"
+      },
+      {
+        "feature": "development_region",
+        "weight": 10,
+        "message": "Soutien régional au développement rural"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "coastal",
+        "weight": 10,
+        "message": "Littoral : cultures maraîchères et export"
+      },
+      {
+        "feature": "mountain",
+        "weight": 15,
+        "message": "Montagne : agriculture de montagne possible"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "desert",
+        "weight": 20,
+        "message": "Désert : contraintes hydriques majeures sans dessalement"
+      }
+    ]
+  },
+  "tourism": {
+    "label": "Projet touristique",
+    "keywords": [
+      "tourisme",
+      "touristique",
+      "hotel",
+      "hôtel",
+      "resort",
+      "complexe touristique"
+    ],
+    "required": [],
+    "preferred": [
+      {
+        "feature": "coastal",
+        "weight": 30,
+        "message": "Littoral : atout majeur pour le tourisme balnéaire"
+      },
+      {
+        "feature": "forest",
+        "weight": 20,
+        "message": "Forêt : tourisme nature et éco-tourisme"
+      },
+      {
+        "feature": "mountain",
+        "weight": 20,
+        "message": "Montagne : tourisme vert et randonnée"
+      },
+      {
+        "feature": "oasis",
+        "weight": 15,
+        "message": "Oasis : tourisme saharien"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "development_region",
+        "weight": 10,
+        "message": "Région de développement : soutien aux investisseurs"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "desert",
+        "weight": 5,
+        "message": "Désert isolé : saisonnalité et accessibilité limitées"
+      }
+    ]
+  },
+  "logistics": {
+    "label": "Plateforme logistique",
+    "keywords": [
+      "logistique",
+      "entrepot",
+      "entrepôt",
+      "hub logistique",
+      "distribution",
+      "plateforme logistique"
+    ],
+    "required": [],
+    "preferred": [
+      {
+        "feature": "transport_access",
+        "weight": 30,
+        "message": "Autoroute et/ou rail : indispensable pour la logistique"
+      },
+      {
+        "feature": "coastal",
+        "weight": 25,
+        "message": "Littoral : proximité ports et export"
+      },
+      {
+        "feature": "industrial_presence",
+        "weight": 20,
+        "message": "Zones industrielles existantes"
+      },
+      {
+        "feature": "development_region",
+        "weight": 15,
+        "message": "Région prioritaire de développement"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "coastal_proximity",
+        "weight": 10,
+        "message": "Proximité du littoral via accès portuaire"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "desert",
+        "weight": 15,
+        "message": "Zone désertique éloignée des axes majeurs"
+      },
+      {
+        "feature": "mountain",
+        "weight": 10,
+        "message": "Relief montagneux : contraintes de transport"
+      }
+    ]
+  },
+  "industry": {
+    "label": "Projet industriel général",
+    "keywords": [
+      "usine",
+      "industrie",
+      "industriel",
+      "unité de production",
+      "unite de production",
+      "fabrique",
+      "manufacture"
+    ],
+    "required": [],
+    "preferred": [
+      {
+        "feature": "industrial_presence",
+        "weight": 25,
+        "message": "Présence de zones industrielles"
+      },
+      {
+        "feature": "development_region",
+        "weight": 25,
+        "message": "Région de développement économique"
+      },
+      {
+        "feature": "transport_access",
+        "weight": 20,
+        "message": "Accès aux axes de transport"
+      },
+      {
+        "feature": "water_availability",
+        "weight": 15,
+        "message": "Ressources en eau pour les procédés industriels"
+      }
+    ],
+    "accepted": [
+      {
+        "feature": "coastal",
+        "weight": 10,
+        "message": "Littoral : export et approvisionnement"
+      }
+    ],
+    "avoided": [
+      {
+        "feature": "forest",
+        "weight": 15,
+        "message": "Forêt : contraintes environnementales"
+      }
+    ]
+  }
+}

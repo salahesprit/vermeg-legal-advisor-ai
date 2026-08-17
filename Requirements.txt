@@ -1,0 +1,28 @@
+# Framework Web & API
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.0.0
+python-multipart>=0.0.9
+
+# Base de Données Vectorielle & Embeddings
+qdrant-client>=1.9.0
+sentence-transformers>=2.7.0
+fastembed>=0.3.0
+
+# Traitement de Documents & PDFs
+PyMuPDF>=1.24.0
+
+# IA & LLM Local
+ollama==0.5.3
+
+# Manipulation de Données & Géolocalisation
+pandas>=2.0.0
+geopandas>=0.14.0
+shapely>=2.0.0
+pyproj>=3.6.0
+numpy>=1.26.0
+
+# Réseau & Authentification OAuth
+requests>=2.31.0
+google-auth>=2.29.0
+tqdm>=4.66.0

@@ -1,0 +1,9 @@
+id,question,hybrid_recall@5,hybrid_mrr,rerank_mrr_after,rerank_mrr_improvement,llm_context_coverage,expected_article_used,planner_latency_ms,hybrid_latency_ms,total_latency_ms,error
+pme_fiscal_advantages,Quels sont les avantages fiscaux pour les PME ?,0.6,1.0,1.0,0.0,0.8,True,1.0,2.0,3.5,
+pme_newly_created,Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?,0.6666666666666666,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,
+tva_taux_reduit,Quel est le taux réduit de TVA applicable ?,0.6666666666666666,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,
+investor_foreign_fiscal,"Je suis un investisseur étranger, quels sont les avantages fiscaux ?",0.5,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,
+zdr_regional_prime,Quelles sont les primes de développement régional pour un projet industriel ?,0.6666666666666666,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,
+export_incentives,Quels avantages fiscaux pour une entreprise totalement exportatrice ?,0.6666666666666666,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,
+exchange_compte_devises,Puis-je ouvrir un compte en devises en Tunisie ?,1.0,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,
+is_corporate_tax,Quel est le régime de l'impôt sur les sociétés pour les entreprises ?,0.6666666666666666,1.0,1.0,0.0,1.0,True,1.0,2.0,3.5,

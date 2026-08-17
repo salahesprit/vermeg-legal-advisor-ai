@@ -1,0 +1,1484 @@
+{
+  "meta": {
+    "primary": "C:\\Users\\Mega-PC\\Desktop\\ajout_de_la_loi de_finance\\evaluation\\outputs\\p23_final\\baseline_report.json",
+    "repro": "C:\\Users\\Mega-PC\\Desktop\\ajout_de_la_loi de_finance\\evaluation\\outputs\\p23_final_repro\\baseline_report.json",
+    "p23_generated_at": "2026-08-07T15:23:58.204173+00:00",
+    "git_present": false,
+    "SUCCESS_MRR_FLOOR": 0.34
+  },
+  "hashes": {
+    "investment_engine/question_cadre_classifier.py": "5b267f0c8df0831c6c171c10b238bf9b4f64477f7057a206019e5bd6d4df374d",
+    "investment_engine/retrieval_planner.py": "783d397b14f7997c2906f4d761a3918b7ad9b1e6268255e4a93c427b2dd7f9f7",
+    "Query_assistant.py": "4ba50d999a9add63dfac3ae82d7395e39202ad6367cf1790e60c218e6c2a2141",
+    "investment_engine/control_plane.py": "b3b1ee913185dbf300e5f664274bc8c057cb0b64c8a0896ba18340d8543e98c5",
+    "investment_engine/retrieval_strategy.py": "c44874c28a1520205fe7f6b0b428fd2a79492f3828104fa285cb1eb2a2ecf531",
+    "investment_engine/llm_context.py": "7f564eb7a0b68f1b2864b3036e5537443a715c0add1c60850599db6f04db496b",
+    "knowledge/retrieval_scoring.py": "e5c50af4ae2e16d6e9f3d1f7beb44b0961c9e4879c6d047a71ab70f0a17125e2",
+    "knowledge/rerank_passage.py": "4b2d0f129bb874a1a37f8194c8155f78f265e47c662f254764c02e6aefa88692",
+    "evaluation/baseline.py": "d0c098164987ae209e028bed6aabd2cc5421da3a3fb00efd2ddb719336d91ce5",
+    "evaluation/ids.py": "897d626aad4567ce89ed75dab27f1d52eea165a0235013eacf3ce138df28115c"
+  },
+  "p18_stats": {
+    "n": 8,
+    "n_success": 0,
+    "n_failure": 8,
+    "success_rate": 0.0,
+    "planner_success_pct": 0.125,
+    "avg_hybrid_recall@5": 0.15,
+    "avg_hybrid_mrr": 0.3125,
+    "avg_ce_mrr_after": 0.4322916666666667,
+    "avg_ce_improvement": 0.11979166666666666,
+    "avg_llm_context_coverage": 0.2833333333333333,
+    "avg_first_relevant_rank": 2.8333333333333335,
+    "avg_planner_latency_ms": 249.41097499913667,
+    "avg_hybrid_latency_ms": 44045.9538,
+    "avg_total_latency_ms": 44297.348874999894,
+    "failure_category_counts": {
+      "Planner routing error": 7,
+      "Hybrid retrieval miss": 1
+    },
+    "top_failing_domains": [
+      [
+        "finance",
+        6
+      ],
+      [
+        "investment",
+        1
+      ],
+      [
+        "exchange",
+        1
+      ]
+    ],
+    "top_failing_themes": [
+      [
+        "avantages fiscaux",
+        3
+      ],
+      [
+        "pme",
+        2
+      ],
+      [
+        "exonération",
+        2
+      ],
+      [
+        "nouvellement créées",
+        1
+      ],
+      [
+        "tva",
+        1
+      ],
+      [
+        "taux réduit",
+        1
+      ],
+      [
+        "investisseur",
+        1
+      ],
+      [
+        "développement régional",
+        1
+      ],
+      [
+        "prime",
+        1
+      ],
+      [
+        "ZDR",
+        1
+      ],
+      [
+        "export",
+        1
+      ],
+      [
+        "totally exportatrice",
+        1
+      ],
+      [
+        "compte en devises",
+        1
+      ],
+      [
+        "code des changes",
+        1
+      ],
+      [
+        "impôt sur les sociétés",
+        1
+      ]
+    ],
+    "most_frequent_missing_articles": [
+      [
+        "2025-18",
+        1
+      ],
+      [
+        "2025-17",
+        1
+      ],
+      [
+        "2017-389",
+        1
+      ],
+      [
+        "2025-20",
+        1
+      ],
+      [
+        "2024-20",
+        1
+      ],
+      [
+        "art_1",
+        1
+      ]
+    ],
+    "most_frequent_wrong_articles": [
+      [
+        "2022-25",
+        3
+      ],
+      [
+        "2024-31",
+        2
+      ],
+      [
+        "2025-37",
+        2
+      ],
+      [
+        "2022-52",
+        2
+      ],
+      [
+        "2026-46",
+        1
+      ],
+      [
+        "2023-59",
+        1
+      ],
+      [
+        "2023-34",
+        1
+      ],
+      [
+        "2022-62",
+        1
+      ],
+      [
+        "2026-83",
+        1
+      ],
+      [
+        "2023-70",
+        1
+      ],
+      [
+        "2024-23",
+        1
+      ],
+      [
+        "2023-47",
+        1
+      ],
+      [
+        "2022-71",
+        1
+      ],
+      [
+        "2016-19",
+        1
+      ],
+      [
+        "2017-45",
+        1
+      ]
+    ],
+    "latency_distribution_ms": {
+      "<10": 0,
+      "[10,50)": 0,
+      "[50,100)": 0,
+      "[100,500)": 0,
+      "[500,2000)": 0,
+      "[2000,10000)": 0,
+      ">=10000": 8
+    },
+    "recall5_distribution": {
+      "<0.0": 0,
+      "[0.0,0.25)": 5,
+      "[0.25,0.5)": 3,
+      "[0.5,0.75)": 0,
+      "[0.75,1.0)": 0,
+      ">=1.0": 0
+    },
+    "ce_gain_distribution": {
+      "<-1.0": 0,
+      "[-1.0,-0.25)": 0,
+      "[-0.25,0.0)": 0,
+      "[0.0,0.25)": 6,
+      "[0.25,0.5)": 1,
+      "[0.5,1.0)": 1,
+      ">=1.0": 0
+    }
+  },
+  "p23_stats": {
+    "n": 8,
+    "n_success": 4,
+    "n_failure": 4,
+    "success_rate": 0.5,
+    "planner_success_pct": 0.875,
+    "avg_hybrid_recall@5": 0.2125,
+    "avg_hybrid_mrr": 0.375,
+    "avg_ce_mrr_after": 0.5007440476190477,
+    "avg_ce_improvement": 0.12574404761904762,
+    "avg_llm_context_coverage": 0.26875,
+    "avg_first_relevant_rank": 5.285714285714286,
+    "avg_planner_latency_ms": 373.35345000008147,
+    "avg_hybrid_latency_ms": 29714.286887500064,
+    "avg_total_latency_ms": 30087.65600000004,
+    "failure_category_counts": {
+      "Hybrid retrieval miss": 2,
+      "Planner routing error": 1,
+      "CrossEncoder ranking error": 1
+    },
+    "top_failing_domains": [
+      [
+        "finance",
+        3
+      ],
+      [
+        "exchange",
+        1
+      ]
+    ],
+    "top_failing_themes": [
+      [
+        "avantages fiscaux",
+        2
+      ],
+      [
+        "pme",
+        1
+      ],
+      [
+        "nouvellement créées",
+        1
+      ],
+      [
+        "exonération",
+        1
+      ],
+      [
+        "investisseur",
+        1
+      ],
+      [
+        "export",
+        1
+      ],
+      [
+        "totally exportatrice",
+        1
+      ],
+      [
+        "compte en devises",
+        1
+      ],
+      [
+        "code des changes",
+        1
+      ]
+    ],
+    "most_frequent_missing_articles": [
+      [
+        "2024-33",
+        2
+      ],
+      [
+        "2025-33",
+        2
+      ],
+      [
+        "2025-17",
+        1
+      ],
+      [
+        "2017-389",
+        1
+      ],
+      [
+        "2025-20",
+        1
+      ],
+      [
+        "2024-20",
+        1
+      ],
+      [
+        "art_15",
+        1
+      ]
+    ],
+    "most_frequent_wrong_articles": [
+      [
+        "2021-19",
+        2
+      ],
+      [
+        "2022-52",
+        2
+      ],
+      [
+        "2020-29",
+        2
+      ],
+      [
+        "2017-5",
+        2
+      ],
+      [
+        "2026-22",
+        1
+      ],
+      [
+        "2025-37",
+        1
+      ],
+      [
+        "2024-31",
+        1
+      ],
+      [
+        "2020-37",
+        1
+      ],
+      [
+        "2026-46",
+        1
+      ],
+      [
+        "2023-59",
+        1
+      ],
+      [
+        "2023-34",
+        1
+      ],
+      [
+        "2022-62",
+        1
+      ],
+      [
+        "2026-83",
+        1
+      ],
+      [
+        "2023-33",
+        1
+      ],
+      [
+        "2024-23",
+        1
+      ]
+    ],
+    "latency_distribution_ms": {
+      "<10": 0,
+      "[10,50)": 0,
+      "[50,100)": 0,
+      "[100,500)": 0,
+      "[500,2000)": 0,
+      "[2000,10000)": 1,
+      ">=10000": 7
+    },
+    "recall5_distribution": {
+      "<0.0": 0,
+      "[0.0,0.25)": 4,
+      "[0.25,0.5)": 3,
+      "[0.5,0.75)": 1,
+      "[0.75,1.0)": 0,
+      ">=1.0": 0
+    },
+    "ce_gain_distribution": {
+      "<-1.0": 0,
+      "[-1.0,-0.25)": 0,
+      "[-0.25,0.0)": 1,
+      "[0.0,0.25)": 5,
+      "[0.25,0.5)": 0,
+      "[0.5,1.0)": 2,
+      ">=1.0": 0
+    }
+  },
+  "p23_aggregates": {
+    "planner": {
+      "n": 8,
+      "domain_match_rate": 1.0,
+      "cadre_match_rate": 0.875,
+      "avg_tag_coverage": 0.8333333333333333,
+      "avg_derived_len": 139.25,
+      "avg_planner_latency_ms": 373.35345000008147,
+      "primary_preserved_rate": 1.0
+    },
+    "hybrid": {
+      "n": 8,
+      "recall@1": 0.041666666666666664,
+      "recall@3": 0.2125,
+      "recall@5": 0.2125,
+      "recall@10": 0.2125,
+      "precision@5": 0.16875,
+      "mrr": 0.375,
+      "hit_rate@5": 0.625,
+      "hit_rate@10": 0.625,
+      "top1_accuracy": 0.125,
+      "top3_accuracy": 0.625,
+      "avg_rrf_score": 0.02982,
+      "avg_retrieval_score": 0.02982,
+      "hybrid_latency_ms": 29714.286887500064,
+      "n_retrieved": 5.0,
+      "collection_match_rate": 1.0
+    },
+    "rerank": {
+      "n": 8,
+      "mrr_before": 0.375,
+      "mrr_after": 0.5007440476190477,
+      "mrr_improvement": 0.12574404761904762,
+      "top1_before": 0.125,
+      "top1_after": 0.375,
+      "top3_before": 0.625,
+      "top3_after": 0.625,
+      "avg_rerank_score": 0.41083359126984126,
+      "after_recall@5": 0.25416666666666665,
+      "after_precision@5": 0.15000000000000002,
+      "hybrid_latency_ms": 29714.286887500064
+    },
+    "llm": {
+      "n": 8,
+      "expected_article_used_rate": 0.625,
+      "avg_context_coverage": 0.26875,
+      "avg_lexical_coverage": 0.3541666666666667,
+      "avg_answer_length": 0.0,
+      "hallucination_rate": 0.0,
+      "avg_citation_coverage": null,
+      "avg_llm_latency_ms": 0.0,
+      "answer_present_rate": 0.0
+    }
+  },
+  "soft_agg": {
+    "R@1": 0.041666666666666664,
+    "R@3": 0.2125,
+    "R@5": 0.2125,
+    "Hit@5": 0.625,
+    "HybMRR": 0.375,
+    "CE_MRR": 0.4947916666666667
+  },
+  "strict_agg": {
+    "R@1": 0.0,
+    "R@3": 0.041666666666666664,
+    "R@5": 0.041666666666666664,
+    "Hit@5": 0.125,
+    "HybMRR": 0.0625,
+    "CE_MRR": 0.25
+  },
+  "repro_cmp": {
+    "success_rate": [
+      0.5,
+      0.5
+    ],
+    "R@5": [
+      0.2125,
+      0.2125
+    ],
+    "CE_after": [
+      0.5007440476190477,
+      0.5007440476190477
+    ],
+    "cadre_match": [
+      0.875,
+      0.875
+    ],
+    "identical_success_flags": true
+  },
+  "attributions": [
+    {
+      "id": "pme_fiscal_advantages",
+      "attr": "F:B+C",
+      "causes": [
+        "C",
+        "B"
+      ],
+      "p18_ir_ok": true
+    },
+    {
+      "id": "tva_taux_reduit",
+      "attr": "F:C+E",
+      "causes": [
+        "C",
+        "E"
+      ],
+      "p18_ir_ok": true
+    },
+    {
+      "id": "zdr_regional_prime",
+      "attr": "F:C+E",
+      "causes": [
+        "C",
+        "E"
+      ],
+      "p18_ir_ok": true
+    },
+    {
+      "id": "is_corporate_tax",
+      "attr": "F:C+E",
+      "causes": [
+        "C",
+        "E"
+      ],
+      "p18_ir_ok": true
+    }
+  ],
+  "failures": [
+    {
+      "id": "pme_newly_created",
+      "category": "Hybrid retrieval miss",
+      "reason": "no expected article in hybrid/CE/LLM pools",
+      "cadre": "business_fiscal",
+      "expected_cadre": "business_fiscal",
+      "hit5_soft": 0.0,
+      "hit5_strict": 0.0,
+      "mrr_after_soft": 0.0,
+      "mrr_after_strict": 0.0,
+      "llm_n": 9
+    },
+    {
+      "id": "investor_foreign_fiscal",
+      "category": "Planner routing error",
+      "reason": "expected_cadre != plan.cadre_key",
+      "cadre": "investment",
+      "expected_cadre": "business_fiscal",
+      "hit5_soft": 0.0,
+      "hit5_strict": 0.0,
+      "mrr_after_soft": 0.125,
+      "mrr_after_strict": 0.0,
+      "llm_n": 7
+    },
+    {
+      "id": "export_incentives",
+      "category": "Hybrid retrieval miss",
+      "reason": "no expected article in hybrid/CE/LLM pools",
+      "cadre": "export",
+      "expected_cadre": null,
+      "hit5_soft": 0.0,
+      "hit5_strict": 0.0,
+      "mrr_after_soft": 0.0,
+      "mrr_after_strict": 0.0,
+      "llm_n": 1
+    },
+    {
+      "id": "exchange_compte_devises",
+      "category": "CrossEncoder ranking error",
+      "reason": "first-hit rank 2→3, mrr 0.500→0.333",
+      "cadre": "exchange",
+      "expected_cadre": "exchange",
+      "hit5_soft": 1.0,
+      "hit5_strict": 0.0,
+      "mrr_after_soft": 0.3333333333333333,
+      "mrr_after_strict": 0.0,
+      "llm_n": 3
+    }
+  ],
+  "dataset_issues": [
+    {
+      "id": "investor_foreign_fiscal",
+      "issue": "guidance_key_cadre_ignored_by_resolve_cadre_key"
+    },
+    {
+      "id": "export_incentives",
+      "issue": "missing_expected_cadre"
+    }
+  ],
+  "traces": [
+    {
+      "id": "pme_fiscal_advantages",
+      "V0": "Quels sont les avantages fiscaux pour les PME ?",
+      "speech": "advantages",
+      "speech_conf": 0.88,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "business_fiscal",
+      "conflict": "lexical_question",
+      "domains": [
+        "finance"
+      ],
+      "intentions": [
+        "avantages fiscaux PME",
+        "impôt sur les sociétés",
+        "régime fiscal entreprise",
+        "création d'entreprise avantages fiscaux",
+        "loi de finances sociétés"
+      ],
+      "V2": "Quels sont les avantages fiscaux pour les PME ? avantages fiscaux PME impôt sur les sociétés régime fiscal entreprise création d'entreprise avantages fiscaux loi de finances sociétés",
+      "force_exchange": false,
+      "force_investment": false,
+      "suppress_tre": true,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2020-44",
+        "2025-37",
+        "2026-22",
+        "2020-12",
+        "2000-372"
+      ],
+      "ce_after": [
+        "2025-37",
+        "2021-19",
+        "2022-52",
+        "2020-29",
+        "2026-22",
+        "2020-44",
+        "2024-31",
+        "2020-39",
+        "2020-26",
+        "2020-3"
+      ],
+      "llm": [
+        "2025-37",
+        "2021-19",
+        "2022-52",
+        "2020-29",
+        "2026-22",
+        "2020-44",
+        "2024-31",
+        "2020-39",
+        "2020-26"
+      ],
+      "success": true,
+      "fail": "",
+      "counterfactual": {
+        "ignore_cadre": true,
+        "strict_ids": true,
+        "ignore_cadre_and_strict": true,
+        "p18_ir_ok": true,
+        "same_hybrid": false,
+        "same_ce_top10": false
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.5,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.2,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.2,
+          "recall@10": 0.2
+        },
+        "c": {
+          "mrr": 1.0,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.2,
+          "hit_rate@1": 1.0,
+          "top1_accuracy": 1.0,
+          "recall@3": 0.2,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.2,
+          "recall@10": 0.2
+        },
+        "stored_R5": 0.2,
+        "stored_MRRa": 1.0
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333,
+          "hit_rate@5": 1.0,
+          "mrr": 0.5
+        },
+        "c": {
+          "recall@1": 0.3333333333333333,
+          "recall@3": 0.3333333333333333,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333,
+          "hit_rate@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    },
+    {
+      "id": "pme_newly_created",
+      "V0": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+      "speech": "advantages",
+      "speech_conf": 0.88,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "business_fiscal",
+      "conflict": "lexical_question",
+      "domains": [
+        "finance"
+      ],
+      "intentions": [
+        "avantages fiscaux PME",
+        "impôt sur les sociétés",
+        "régime fiscal entreprise",
+        "création d'entreprise avantages fiscaux",
+        "loi de finances sociétés"
+      ],
+      "V2": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? avantages fiscaux PME impôt sur les sociétés régime fiscal entreprise création d'entreprise avantages fiscaux loi de finances sociétés",
+      "force_exchange": false,
+      "force_investment": false,
+      "suppress_tre": true,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2020-44",
+        "2025-37",
+        "2026-22",
+        "2021-19",
+        "2024-29"
+      ],
+      "ce_after": [
+        "2025-37",
+        "2021-19",
+        "2020-29",
+        "2024-31",
+        "2020-37",
+        "2026-22",
+        "2023-37",
+        "2020-44",
+        "2022-52",
+        "2020-26"
+      ],
+      "llm": [
+        "2024-31",
+        "2025-37",
+        "2021-19",
+        "2020-29",
+        "2020-37",
+        "2026-22",
+        "2023-37",
+        "2020-44",
+        "2022-52"
+      ],
+      "success": false,
+      "fail": "Hybrid retrieval miss",
+      "counterfactual": {
+        "ignore_cadre": false,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": false,
+        "same_hybrid": false,
+        "same_ce_top10": false
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.0,
+          "hit_rate@5": 0.0,
+          "hit_rate@10": 0.0,
+          "precision@5": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "top3_accuracy": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0
+        },
+        "c": {
+          "mrr": 0.0,
+          "hit_rate@5": 0.0,
+          "hit_rate@10": 0.0,
+          "precision@5": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "top3_accuracy": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0
+        },
+        "stored_R5": 0.0,
+        "stored_MRRa": 0.047619047619047616
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "id": "tva_taux_reduit",
+      "V0": "Quel est le taux réduit de TVA applicable ?",
+      "speech": "factual",
+      "speech_conf": 0.6,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "vat",
+      "conflict": "lexical_question",
+      "domains": [
+        "finance"
+      ],
+      "intentions": [],
+      "V2": "Quel est le taux réduit de TVA applicable ?",
+      "force_exchange": false,
+      "force_investment": false,
+      "suppress_tre": false,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2022-63",
+        "2023-24",
+        "2026-46",
+        "2026-47"
+      ],
+      "ce_after": [
+        "2022-63",
+        "2026-46",
+        "2023-59",
+        "2023-34",
+        "2022-62",
+        "2023-24",
+        "2022-32",
+        "2026-47",
+        "2026-75",
+        "2021-25"
+      ],
+      "llm": [],
+      "success": true,
+      "fail": "",
+      "counterfactual": {
+        "ignore_cadre": true,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": true,
+        "same_hybrid": true,
+        "same_ce_top10": true
+      },
+      "soft": {
+        "h": {
+          "mrr": 1.0,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.25,
+          "recall@1": 0.3333333333333333,
+          "hit_rate@1": 1.0,
+          "top1_accuracy": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333
+        },
+        "c": {
+          "mrr": 1.0,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.3333333333333333,
+          "hit_rate@1": 1.0,
+          "top1_accuracy": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333
+        },
+        "stored_R5": 0.3333333333333333,
+        "stored_MRRa": 1.0
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "id": "investor_foreign_fiscal",
+      "V0": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+      "speech": "advantages",
+      "speech_conf": 0.88,
+      "guidance": {
+        "cadre": "fiscalité des entreprises"
+      },
+      "resolve_cadre_key": "unknown",
+      "cadre": "investment",
+      "conflict": "lexical_question",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "intentions": [
+        "loi de l'investissement",
+        "avantages investissement",
+        "primes d'investissement",
+        "incitations fiscales investissement",
+        "décret d'application investissement",
+        "Tunisien résidant à l'étranger"
+      ],
+      "V2": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? loi de l'investissement avantages investissement primes d'investissement incitations fiscales investissement décret d'application investissement Tunisien résidant à l'étranger",
+      "force_exchange": false,
+      "force_investment": true,
+      "suppress_tre": true,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2026-83",
+        "2020-57",
+        "2025-23",
+        "2026-104"
+      ],
+      "ce_after": [
+        "2026-83",
+        "2017-5",
+        "2023-33",
+        "2024-23",
+        "2017-8",
+        "2016-19",
+        "2023-48",
+        "2017-18",
+        "2022-22",
+        "2023-70"
+      ],
+      "llm": [
+        "2026-83",
+        "2017-5",
+        "2023-33",
+        "2017-8",
+        "2016-19",
+        "2023-48",
+        "2017-18"
+      ],
+      "success": false,
+      "fail": "Planner routing error",
+      "counterfactual": {
+        "ignore_cadre": false,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": false,
+        "same_hybrid": false,
+        "same_ce_top10": false
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.0,
+          "hit_rate@5": 0.0,
+          "hit_rate@10": 0.0,
+          "precision@5": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "top3_accuracy": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0
+        },
+        "c": {
+          "mrr": 0.125,
+          "hit_rate@5": 0.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "top3_accuracy": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.25
+        },
+        "stored_R5": 0.0,
+        "stored_MRRa": 0.125
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "id": "zdr_regional_prime",
+      "V0": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "speech": "factual",
+      "speech_conf": 0.6,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "investment",
+      "conflict": "lexical_question",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "intentions": [],
+      "V2": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "force_exchange": false,
+      "force_investment": true,
+      "suppress_tre": true,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2024-47",
+        "2017-3",
+        "2016-19",
+        "2017-5",
+        "2024-1"
+      ],
+      "ce_after": [
+        "2016-19",
+        "2017-3",
+        "2017-45",
+        "2024-1",
+        "2017-5",
+        "2017-21",
+        "2017-13",
+        "2017-8",
+        "2016-33",
+        "2017-17"
+      ],
+      "llm": [
+        "2016-19",
+        "2017-3",
+        "2017-45",
+        "2024-1",
+        "2017-5",
+        "2017-21",
+        "2017-13",
+        "2017-8",
+        "2016-33",
+        "2017-17"
+      ],
+      "success": true,
+      "fail": "",
+      "counterfactual": {
+        "ignore_cadre": true,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": true,
+        "same_hybrid": true,
+        "same_ce_top10": true
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.5,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.3333333333333333,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333
+        },
+        "c": {
+          "mrr": 0.5,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.3333333333333333,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333
+        },
+        "stored_R5": 0.3333333333333333,
+        "stored_MRRa": 0.5
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "id": "export_incentives",
+      "V0": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+      "speech": "advantages",
+      "speech_conf": 0.88,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "export",
+      "conflict": "lexical_question",
+      "domains": [
+        "investment",
+        "finance"
+      ],
+      "intentions": [
+        "entreprise exportatrice",
+        "avantages export",
+        "totalement exportatrice"
+      ],
+      "V2": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? entreprise exportatrice avantages export",
+      "force_exchange": false,
+      "force_investment": true,
+      "suppress_tre": false,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2023-37",
+        "2022-25",
+        "2023-35",
+        "2024-16"
+      ],
+      "ce_after": [
+        "2022-25",
+        "2023-37",
+        "2023-35",
+        "2023-49",
+        "2022-52",
+        "2025-37",
+        "2023-69",
+        "2026-74",
+        "2023-48",
+        "2023-33"
+      ],
+      "llm": [
+        "2024-16"
+      ],
+      "success": false,
+      "fail": "Hybrid retrieval miss",
+      "counterfactual": {
+        "ignore_cadre": false,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": false,
+        "same_hybrid": false,
+        "same_ce_top10": false
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.0,
+          "hit_rate@5": 0.0,
+          "hit_rate@10": 0.0,
+          "precision@5": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "top3_accuracy": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0
+        },
+        "c": {
+          "mrr": 0.0,
+          "hit_rate@5": 0.0,
+          "hit_rate@10": 0.0,
+          "precision@5": 0.0,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.0,
+          "hit_rate@3": 0.0,
+          "top3_accuracy": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0
+        },
+        "stored_R5": 0.0,
+        "stored_MRRa": 0.0
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "id": "exchange_compte_devises",
+      "V0": "Puis-je ouvrir un compte en devises en Tunisie ?",
+      "speech": "yes_no",
+      "speech_conf": 0.9,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "exchange",
+      "conflict": "lexical_question",
+      "domains": [
+        "exchange",
+        "finance"
+      ],
+      "intentions": [
+        "code des changes",
+        "transfert de devises",
+        "compte en devises",
+        "rapatriement de fonds",
+        "autorisation de change",
+        "Tunisien résidant à l'étranger opérations de change"
+      ],
+      "V2": "Puis-je ouvrir un compte en devises en Tunisie ? code des changes transfert de devises rapatriement de fonds autorisation de change Tunisien résidant à l'étranger opérations de change",
+      "force_exchange": true,
+      "force_investment": false,
+      "suppress_tre": true,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2019-4",
+        "2019-1",
+        "2019-2",
+        "2016-3",
+        "1977-25"
+      ],
+      "ce_after": [
+        "1977-25",
+        "2016-3",
+        "2019-1",
+        "2019-2",
+        "2019-4",
+        "1977-26",
+        "2016-5"
+      ],
+      "llm": [
+        "1977-25",
+        "2016-3",
+        "2019-1"
+      ],
+      "success": false,
+      "fail": "CrossEncoder ranking error",
+      "counterfactual": {
+        "ignore_cadre": false,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": false,
+        "same_hybrid": false,
+        "same_ce_top10": false
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.5,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.5,
+          "recall@10": 0.5
+        },
+        "c": {
+          "mrr": 0.3333333333333333,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.2,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.5,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.5,
+          "recall@10": 0.5
+        },
+        "stored_R5": 0.5,
+        "stored_MRRa": 0.3333333333333333
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        }
+      }
+    },
+    {
+      "id": "is_corporate_tax",
+      "V0": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "speech": "factual",
+      "speech_conf": 0.6,
+      "guidance": {},
+      "resolve_cadre_key": "unknown",
+      "cadre": "business_fiscal",
+      "conflict": "lexical_question",
+      "domains": [
+        "finance"
+      ],
+      "intentions": [],
+      "V2": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "force_exchange": false,
+      "force_investment": false,
+      "suppress_tre": true,
+      "strict_cadre_filter": true,
+      "hybrid_before": [
+        "2020-39",
+        "2020-37"
+      ],
+      "ce_after": [
+        "2025-37",
+        "2023-22",
+        "2020-39",
+        "2020-37",
+        "2025-38",
+        "2020-3",
+        "2024-45",
+        "2020-11",
+        "2026-22",
+        "2020-25"
+      ],
+      "llm": [
+        "2025-37",
+        "2023-22",
+        "2020-39",
+        "2020-37",
+        "2025-38"
+      ],
+      "success": true,
+      "fail": "",
+      "counterfactual": {
+        "ignore_cadre": true,
+        "strict_ids": false,
+        "ignore_cadre_and_strict": false,
+        "p18_ir_ok": true,
+        "same_hybrid": true,
+        "same_ce_top10": true
+      },
+      "soft": {
+        "h": {
+          "mrr": 0.5,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.5,
+          "recall@1": 0.0,
+          "hit_rate@1": 0.0,
+          "top1_accuracy": 0.0,
+          "recall@3": 0.3333333333333333,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.3333333333333333,
+          "recall@10": 0.3333333333333333
+        },
+        "c": {
+          "mrr": 1.0,
+          "hit_rate@5": 1.0,
+          "hit_rate@10": 1.0,
+          "precision@5": 0.4,
+          "recall@1": 0.3333333333333333,
+          "hit_rate@1": 1.0,
+          "top1_accuracy": 1.0,
+          "recall@3": 0.3333333333333333,
+          "hit_rate@3": 1.0,
+          "top3_accuracy": 1.0,
+          "recall@5": 0.6666666666666666,
+          "recall@10": 0.6666666666666666
+        },
+        "stored_R5": 0.3333333333333333,
+        "stored_MRRa": 1.0
+      },
+      "strict": {
+        "h": {
+          "recall@1": 0.0,
+          "recall@3": 0.0,
+          "recall@5": 0.0,
+          "recall@10": 0.0,
+          "hit_rate@5": 0.0,
+          "mrr": 0.0
+        },
+        "c": {
+          "recall@1": 0.5,
+          "recall@3": 0.5,
+          "recall@5": 0.5,
+          "recall@10": 0.5,
+          "hit_rate@5": 1.0,
+          "mrr": 1.0
+        }
+      }
+    }
+  ],
+  "mismatches_stored_vs_recompute": [
+    {
+      "id": "pme_newly_created",
+      "stored_MRRa": 0.047619047619047616,
+      "recompute_MRRa": 0.0
+    }
+  ]
+}

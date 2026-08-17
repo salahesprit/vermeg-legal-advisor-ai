@@ -1,0 +1,1 @@
+"""Raisonnement de cohérence géographique."""

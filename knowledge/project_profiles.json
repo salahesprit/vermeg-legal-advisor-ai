@@ -1,0 +1,241 @@
+{
+  "photovoltaic": {
+    "label": "Centrale photovoltaïque",
+    "sector": "energie",
+    "keywords": [
+      "photovoltaique",
+      "photovaltaique",
+      "photovotaique",
+      "photovotaïque",
+      "photovoltaïque",
+      "panneau photovoltaique",
+      "panneau photovotaique",
+      "panneaux photovoltaiques",
+      "panneaux photovotaiques",
+      "centrale solaire",
+      "ferme solaire",
+      "fermes solaires",
+      "panneau solaire",
+      "energie solaire",
+      "énergie solaire",
+      "solaire"
+    ],
+    "retrieval_keywords": [
+      "photovoltaïque",
+      "centrale solaire",
+      "énergie renouvelable",
+      "production électrique",
+      "investissement énergétique",
+      "panneau solaire",
+      "modules photovoltaïques"
+    ],
+    "retrieval_tags": [
+      "environnement_energie",
+      "loi_investissement",
+      "primes_aides",
+      "investissement",
+      "energie",
+      "renouvelable",
+      "solaire",
+      "photovoltaique",
+      "incitation",
+      "zone_developpement"
+    ],
+    "required_features": [
+      {"feature": "high_solar", "weight": 40, "label": "Fort ensoleillement"},
+      {"feature": "electric_grid", "weight": 30, "label": "Accès au réseau électrique"}
+    ],
+    "preferred_features": [
+      {"feature": "desert", "weight": 15, "label": "Zone désertique"},
+      {"feature": "dry_climate", "weight": 10, "label": "Climat sec"},
+      {"feature": "large_available_land", "weight": 10, "label": "Grands terrains disponibles"}
+    ],
+    "optional_features": [
+      {"feature": "industrial_zone", "weight": 5, "label": "Zone industrielle"}
+    ],
+    "excluded_features": [
+      {"feature": "forest", "weight": 20, "label": "Forêt"},
+      {"feature": "mountain", "weight": 15, "label": "Relief montagneux"},
+      {"feature": "snowfall", "weight": 25, "label": "Neige en hiver"}
+    ]
+  },
+  "desalination": {
+    "label": "Usine de dessalement",
+    "sector": "eau",
+    "keywords": [
+      "dessalement",
+      "dessalinisation",
+      "desalination",
+      "eau de mer",
+      "station de dessalement"
+    ],
+    "required_features": [
+      {"feature": "coastal", "weight": 45, "label": "Accès au littoral"}
+    ],
+    "preferred_features": [
+      {"feature": "dry_climate", "weight": 25, "label": "Climat sec / forte demande en eau"},
+      {"feature": "industrial_zone", "weight": 15, "label": "Zone industrielle"},
+      {"feature": "development_region", "weight": 10, "label": "Région de développement"}
+    ],
+    "optional_features": [
+      {"feature": "port_access", "weight": 5, "label": "Proximité portuaire"}
+    ],
+    "excluded_features": [
+      {"feature": "forest", "weight": 15, "label": "Milieu forestier"}
+    ]
+  },
+  "tourism": {
+    "label": "Hôtel / projet touristique",
+    "sector": "tourisme",
+    "keywords": [
+      "hotel",
+      "hôtel",
+      "hotellerie",
+      "hôtellerie",
+      "tourisme",
+      "touristique",
+      "resort",
+      "hebergement",
+      "hébergement",
+      "construire un hotel",
+      "construire un hôtel"
+    ],
+    "retrieval_keywords": [
+      "tourisme",
+      "hôtellerie",
+      "investissement touristique",
+      "hébergement touristique",
+      "projet hôtelier",
+      "loi sur l'investissement"
+    ],
+    "retrieval_tags": [
+      "investissement",
+      "loi_investissement",
+      "tourisme",
+      "hotellerie",
+      "zone_developpement",
+      "primes_aides"
+    ],
+    "required_features": [
+      {"feature": "transport_access", "weight": 20, "label": "Accessibilité (routes, rail ou aéroport)"}
+    ],
+    "preferred_features": [
+      {"feature": "major_tourism_hub", "weight": 25, "label": "Pôle touristique majeur (littoral + aéroport)"},
+      {"feature": "beach_resort", "weight": 20, "label": "Station balnéaire établie"},
+      {"feature": "coastal", "weight": 15, "label": "Littoral attractif"},
+      {"feature": "international_airport", "weight": 15, "label": "Aéroport international"},
+      {"feature": "sahara_tourism", "weight": 15, "label": "Tourisme saharien / oasis (niche)"}
+    ],
+    "optional_features": [
+      {"feature": "development_region", "weight": 10, "label": "Zone de développement régional (aides)"},
+      {"feature": "highway", "weight": 5, "label": "Accès autoroutier"},
+      {"feature": "railway", "weight": 5, "label": "Réseau ferroviaire"},
+      {"feature": "water_availability", "weight": 10, "label": "Ressources en eau favorables"}
+    ],
+    "excluded_features": [
+      {"feature": "low_water_availability", "weight": 10, "label": "Contrainte hydrique sévère"},
+      {"feature": "snowfall", "weight": 5, "label": "Neige en hiver"}
+    ]
+  },
+  "agriculture": {
+    "label": "Exploitation agricole",
+    "sector": "agriculture",
+    "keywords": [
+      "agriculture",
+      "agricole",
+      "ferme",
+      "exploitation agricole",
+      "culture",
+      "elevage",
+      "élevage"
+    ],
+    "required_features": [
+      {"feature": "water_availability", "weight": 40, "label": "Disponibilité en eau"},
+      {"feature": "agriculture", "weight": 30, "label": "Potentiel agricole"}
+    ],
+    "preferred_features": [
+      {"feature": "oasis", "weight": 15, "label": "Oasis / irrigation"},
+      {"feature": "development_region", "weight": 10, "label": "Région de développement"}
+    ],
+    "optional_features": [
+      {"feature": "transport_access", "weight": 5, "label": "Accès transport"}
+    ],
+    "excluded_features": [
+      {"feature": "desert", "weight": 20, "label": "Désert sans ressource hydrique"}
+    ]
+  },
+  "textile": {
+    "label": "Usine textile",
+    "sector": "industrie",
+    "keywords": [
+      "textile",
+      "usine textile",
+      "confection",
+      "filature",
+      "tissage"
+    ],
+    "required_features": [
+      {"feature": "industrial_zone", "weight": 35, "label": "Zone industrielle"},
+      {"feature": "water_availability", "weight": 25, "label": "Ressources en eau"}
+    ],
+    "preferred_features": [
+      {"feature": "transport_access", "weight": 20, "label": "Accès transport"},
+      {"feature": "coastal_proximity", "weight": 10, "label": "Proximité export (port)"},
+      {"feature": "development_region", "weight": 10, "label": "Région de développement"}
+    ],
+    "optional_features": [
+      {"feature": "electric_grid", "weight": 5, "label": "Réseau électrique"}
+    ],
+    "excluded_features": []
+  },
+  "industry": {
+    "label": "Projet industriel",
+    "sector": "industrie",
+    "keywords": [
+      "usine",
+      "industrie",
+      "industriel",
+      "parc industriel",
+      "site industriel"
+    ],
+    "required_features": [
+      {"feature": "industrial_zone", "weight": 40, "label": "Zone industrielle"},
+      {"feature": "electric_grid", "weight": 25, "label": "Réseau électrique"}
+    ],
+    "preferred_features": [
+      {"feature": "transport_access", "weight": 20, "label": "Accès transport"},
+      {"feature": "development_region", "weight": 10, "label": "Région de développement"}
+    ],
+    "optional_features": [
+      {"feature": "port_access", "weight": 5, "label": "Accès portuaire"}
+    ],
+    "excluded_features": [
+      {"feature": "forest", "weight": 15, "label": "Forêt protégée"}
+    ]
+  },
+  "wind": {
+    "label": "Parc éolien",
+    "sector": "energie",
+    "keywords": [
+      "eolien",
+      "éolien",
+      "parc eolien",
+      "parc éolien",
+      "energie eolienne",
+      "énergie éolienne"
+    ],
+    "required_features": [
+      {"feature": "renewable_energy_potential", "weight": 40, "label": "Potentiel ENR"},
+      {"feature": "electric_grid", "weight": 30, "label": "Réseau électrique"}
+    ],
+    "preferred_features": [
+      {"feature": "coastal", "weight": 15, "label": "Littoral (vent)"},
+      {"feature": "large_available_land", "weight": 10, "label": "Grands espaces"},
+      {"feature": "development_region", "weight": 5, "label": "Région de développement"}
+    ],
+    "optional_features": [],
+    "excluded_features": [
+      {"feature": "mountain", "weight": 10, "label": "Relief complexe"}
+    ]
+  }
+}

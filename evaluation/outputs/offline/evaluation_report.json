@@ -1,0 +1,1163 @@
+{
+  "meta": {
+    "generated_at": "2026-08-06T19:52:12.550420+00:00",
+    "mode": "offline",
+    "dataset": "C:\\Users\\Mega-PC\\Desktop\\ajout_de_la_loi de_finance\\evaluation\\datasets\\benchmark_questions.json",
+    "n_samples": 8,
+    "framework": "evaluation/P17"
+  },
+  "aggregates": {
+    "planner": {
+      "n": 8,
+      "domain_match_rate": 1.0,
+      "cadre_match_rate": 1.0,
+      "avg_tag_coverage": 1.0,
+      "avg_derived_len": 93.625,
+      "avg_planner_latency_ms": 1.0,
+      "primary_preserved_rate": 1.0
+    },
+    "hybrid": {
+      "n": 8,
+      "recall@1": 0.32708333333333334,
+      "recall@3": 0.6791666666666667,
+      "recall@5": 0.6791666666666667,
+      "recall@10": 0.6791666666666667,
+      "precision@5": 0.6770833333333333,
+      "mrr": 1.0,
+      "hit_rate@5": 1.0,
+      "hit_rate@10": 1.0,
+      "top1_accuracy": 1.0,
+      "top3_accuracy": 1.0,
+      "avg_rrf_score": 0.0446875,
+      "avg_retrieval_score": 0.0446875,
+      "hybrid_latency_ms": 2.0,
+      "n_retrieved": 3.125,
+      "collection_match_rate": 1.0
+    },
+    "rerank": {
+      "n": 8,
+      "mrr_before": 1.0,
+      "mrr_after": 1.0,
+      "mrr_improvement": 0.0,
+      "top1_before": 1.0,
+      "top1_after": 1.0,
+      "top3_before": 1.0,
+      "top3_after": 1.0,
+      "avg_rerank_score": 0.7937500000000001,
+      "after_recall@5": 0.6791666666666667,
+      "after_precision@5": 0.6770833333333333,
+      "hybrid_latency_ms": 2.0
+    },
+    "llm": {
+      "n": 8,
+      "expected_article_used_rate": 1.0,
+      "avg_context_coverage": 0.975,
+      "avg_lexical_coverage": 1.0,
+      "avg_answer_length": 0.0,
+      "hallucination_rate": 0.0,
+      "avg_citation_coverage": null,
+      "avg_llm_latency_ms": 0.5,
+      "answer_present_rate": 0.0
+    },
+    "latency": {
+      "avg_planner_ms": 1.0,
+      "avg_hybrid_ms": 2.0,
+      "avg_total_ms": 3.5,
+      "n": 8
+    }
+  },
+  "per_sample": [
+    {
+      "id": "pme_fiscal_advantages",
+      "question": "Quels sont les avantages fiscaux pour les PME ?",
+      "hybrid_recall@5": 0.6,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 0.8,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "pme_newly_created",
+      "question": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+      "hybrid_recall@5": 0.6666666666666666,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "tva_taux_reduit",
+      "question": "Quel est le taux réduit de TVA applicable ?",
+      "hybrid_recall@5": 0.6666666666666666,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "investor_foreign_fiscal",
+      "question": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+      "hybrid_recall@5": 0.5,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "zdr_regional_prime",
+      "question": "Quelles sont les primes de développement régional pour un projet industriel ?",
+      "hybrid_recall@5": 0.6666666666666666,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "export_incentives",
+      "question": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+      "hybrid_recall@5": 0.6666666666666666,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "exchange_compte_devises",
+      "question": "Puis-je ouvrir un compte en devises en Tunisie ?",
+      "hybrid_recall@5": 1.0,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    },
+    {
+      "id": "is_corporate_tax",
+      "question": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+      "hybrid_recall@5": 0.6666666666666666,
+      "hybrid_mrr": 1.0,
+      "rerank_mrr_after": 1.0,
+      "rerank_mrr_improvement": 0.0,
+      "llm_context_coverage": 1.0,
+      "expected_article_used": true,
+      "planner_latency_ms": 1.0,
+      "hybrid_latency_ms": 2.0,
+      "total_latency_ms": 3.5,
+      "error": ""
+    }
+  ],
+  "stages": {
+    "planner": [
+      {
+        "sample_id": "pme_fiscal_advantages",
+        "original_question": "Quels sont les avantages fiscaux pour les PME ?",
+        "primary_query": "Quels sont les avantages fiscaux pour les PME ?",
+        "derived_search_query": "Quels sont les avantages fiscaux pour les PME ? pme avantages fiscaux exonération",
+        "derived_len": 81,
+        "primary_preserved": true,
+        "cadre_key": "business_fiscal",
+        "domains": [
+          "finance"
+        ],
+        "primary_domain": "finance",
+        "intention_phrases": [
+          "pme",
+          "avantages fiscaux",
+          "exonération"
+        ],
+        "expected_domain": "finance",
+        "expected_cadre": "business_fiscal",
+        "expected_collection": "lois_finances_tn",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "lois_finances_tn"
+      },
+      {
+        "sample_id": "pme_newly_created",
+        "original_question": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+        "primary_query": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ?",
+        "derived_search_query": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? pme nouvellement créées exonération",
+        "derived_len": 107,
+        "primary_preserved": true,
+        "cadre_key": "business_fiscal",
+        "domains": [
+          "finance"
+        ],
+        "primary_domain": "finance",
+        "intention_phrases": [
+          "pme",
+          "nouvellement créées",
+          "exonération"
+        ],
+        "expected_domain": "finance",
+        "expected_cadre": "business_fiscal",
+        "expected_collection": "lois_finances_tn",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "lois_finances_tn"
+      },
+      {
+        "sample_id": "tva_taux_reduit",
+        "original_question": "Quel est le taux réduit de TVA applicable ?",
+        "primary_query": "Quel est le taux réduit de TVA applicable ?",
+        "derived_search_query": "Quel est le taux réduit de TVA applicable ? tva taux réduit",
+        "derived_len": 59,
+        "primary_preserved": true,
+        "cadre_key": "vat",
+        "domains": [
+          "finance"
+        ],
+        "primary_domain": "finance",
+        "intention_phrases": [
+          "tva",
+          "taux réduit"
+        ],
+        "expected_domain": "finance",
+        "expected_cadre": "vat",
+        "expected_collection": "lois_finances_tn",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "lois_finances_tn"
+      },
+      {
+        "sample_id": "investor_foreign_fiscal",
+        "original_question": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+        "primary_query": "Je suis un investisseur étranger, quels sont les avantages fiscaux ?",
+        "derived_search_query": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? investisseur avantages fiscaux",
+        "derived_len": 99,
+        "primary_preserved": true,
+        "cadre_key": "business_fiscal",
+        "domains": [
+          "finance"
+        ],
+        "primary_domain": "finance",
+        "intention_phrases": [
+          "investisseur",
+          "avantages fiscaux"
+        ],
+        "expected_domain": "finance",
+        "expected_cadre": "business_fiscal",
+        "expected_collection": "lois_finances_tn",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "lois_finances_tn"
+      },
+      {
+        "sample_id": "zdr_regional_prime",
+        "original_question": "Quelles sont les primes de développement régional pour un projet industriel ?",
+        "primary_query": "Quelles sont les primes de développement régional pour un projet industriel ?",
+        "derived_search_query": "Quelles sont les primes de développement régional pour un projet industriel ? développement régional prime ZDR",
+        "derived_len": 110,
+        "primary_preserved": true,
+        "cadre_key": "investment",
+        "domains": [
+          "investment"
+        ],
+        "primary_domain": "investment",
+        "intention_phrases": [
+          "développement régional",
+          "prime",
+          "ZDR"
+        ],
+        "expected_domain": "investment",
+        "expected_cadre": "investment",
+        "expected_collection": "investment",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "investment"
+      },
+      {
+        "sample_id": "export_incentives",
+        "original_question": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+        "primary_query": "Quels avantages fiscaux pour une entreprise totalement exportatrice ?",
+        "derived_search_query": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? export totally exportatrice avantages fiscaux",
+        "derived_len": 115,
+        "primary_preserved": true,
+        "cadre_key": "business_fiscal",
+        "domains": [
+          "finance"
+        ],
+        "primary_domain": "finance",
+        "intention_phrases": [
+          "export",
+          "totally exportatrice",
+          "avantages fiscaux"
+        ],
+        "expected_domain": "finance",
+        "expected_cadre": "",
+        "expected_collection": "lois_finances_tn",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "lois_finances_tn"
+      },
+      {
+        "sample_id": "exchange_compte_devises",
+        "original_question": "Puis-je ouvrir un compte en devises en Tunisie ?",
+        "primary_query": "Puis-je ouvrir un compte en devises en Tunisie ?",
+        "derived_search_query": "Puis-je ouvrir un compte en devises en Tunisie ? compte en devises code des changes",
+        "derived_len": 83,
+        "primary_preserved": true,
+        "cadre_key": "exchange",
+        "domains": [
+          "exchange"
+        ],
+        "primary_domain": "exchange",
+        "intention_phrases": [
+          "compte en devises",
+          "code des changes"
+        ],
+        "expected_domain": "exchange",
+        "expected_cadre": "exchange",
+        "expected_collection": "exchange",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "exchange"
+      },
+      {
+        "sample_id": "is_corporate_tax",
+        "original_question": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+        "primary_query": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ?",
+        "derived_search_query": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ? impôt sur les sociétés IS",
+        "derived_len": 95,
+        "primary_preserved": true,
+        "cadre_key": "business_fiscal",
+        "domains": [
+          "finance"
+        ],
+        "primary_domain": "finance",
+        "intention_phrases": [
+          "impôt sur les sociétés",
+          "IS"
+        ],
+        "expected_domain": "finance",
+        "expected_cadre": "business_fiscal",
+        "expected_collection": "lois_finances_tn",
+        "domain_match": true,
+        "cadre_match": true,
+        "tag_coverage": 1.0,
+        "planner_latency_ms": 1.0,
+        "error": "",
+        "collection_hint": "lois_finances_tn"
+      }
+    ],
+    "hybrid": [
+      {
+        "sample_id": "pme_fiscal_advantages",
+        "predicted_ids": [
+          "2025-37",
+          "2025-33",
+          "2024-33",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2024-33",
+          "2025-33",
+          "2025-37",
+          "art_33",
+          "art_37"
+        ],
+        "n_retrieved": 4,
+        "collections_top": [
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.0425,
+        "avg_retrieval_score": 0.0425,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.75,
+        "recall@1": 0.2,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.6,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.6,
+        "recall@10": 0.6
+      },
+      {
+        "sample_id": "pme_newly_created",
+        "predicted_ids": [
+          "2024-33",
+          "2025-33",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2024-33",
+          "2025-33",
+          "art_33"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.3333333333333333,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.6666666666666666,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.6666666666666666,
+        "recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "tva_taux_reduit",
+        "predicted_ids": [
+          "2025-63",
+          "2024-63",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2024-63",
+          "2025-63",
+          "art_63"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.3333333333333333,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.6666666666666666,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.6666666666666666,
+        "recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "investor_foreign_fiscal",
+        "predicted_ids": [
+          "2025-18",
+          "2025-17",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2025-17",
+          "2025-18",
+          "art_17",
+          "art_18"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.25,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.5,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.5,
+        "recall@10": 0.5
+      },
+      {
+        "sample_id": "zdr_regional_prime",
+        "predicted_ids": [
+          "2017-389",
+          "2025-3",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2017-389",
+          "art_3",
+          "art_389"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "investment",
+          "investment",
+          "investment"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.3333333333333333,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.6666666666666666,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.6666666666666666,
+        "recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "export_incentives",
+        "predicted_ids": [
+          "2024-20",
+          "2025-20",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2024-20",
+          "2025-20",
+          "art_20"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.3333333333333333,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.6666666666666666,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.6666666666666666,
+        "recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "exchange_compte_devises",
+        "predicted_ids": [
+          "2025-15",
+          "2025-1",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "art_1",
+          "art_15"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "exchange",
+          "exchange",
+          "exchange"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.5,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 1.0,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 1.0,
+        "recall@10": 1.0
+      },
+      {
+        "sample_id": "is_corporate_tax",
+        "predicted_ids": [
+          "2024-37",
+          "2025-37",
+          "2099-999"
+        ],
+        "gold_ids": [
+          "2024-37",
+          "2025-37",
+          "art_37"
+        ],
+        "n_retrieved": 3,
+        "collections_top": [
+          "lois_finances_tn",
+          "lois_finances_tn",
+          "lois_finances_tn"
+        ],
+        "collection_match": true,
+        "avg_rrf_score": 0.045,
+        "avg_retrieval_score": 0.045,
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "mrr": 1.0,
+        "hit_rate@5": 1.0,
+        "hit_rate@10": 1.0,
+        "precision@5": 0.6666666666666666,
+        "recall@1": 0.3333333333333333,
+        "hit_rate@1": 1.0,
+        "top1_accuracy": 1.0,
+        "recall@3": 0.6666666666666666,
+        "hit_rate@3": 1.0,
+        "top3_accuracy": 1.0,
+        "recall@5": 0.6666666666666666,
+        "recall@10": 0.6666666666666666
+      }
+    ],
+    "rerank": [
+      {
+        "sample_id": "pme_fiscal_advantages",
+        "before_ids": [
+          "2025-37",
+          "2025-33",
+          "2024-33",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-33",
+          "2025-37",
+          "2024-33",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.75,
+        "ce_query": "Quels sont les avantages fiscaux pour les PME ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.75,
+        "after_recall@1": 0.2,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.6,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.6,
+        "after_recall@10": 0.6
+      },
+      {
+        "sample_id": "pme_newly_created",
+        "before_ids": [
+          "2024-33",
+          "2025-33",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-33",
+          "2024-33",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Quels sont les avantages fiscaux accordés aux PME nouvellement créées ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.3333333333333333,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.6666666666666666,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.6666666666666666,
+        "after_recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "tva_taux_reduit",
+        "before_ids": [
+          "2025-63",
+          "2024-63",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2024-63",
+          "2025-63",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Quel est le taux réduit de TVA applicable ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.3333333333333333,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.6666666666666666,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.6666666666666666,
+        "after_recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "investor_foreign_fiscal",
+        "before_ids": [
+          "2025-18",
+          "2025-17",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-17",
+          "2025-18",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Je suis un investisseur étranger, quels sont les avantages fiscaux ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.25,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.5,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.5,
+        "after_recall@10": 0.5
+      },
+      {
+        "sample_id": "zdr_regional_prime",
+        "before_ids": [
+          "2017-389",
+          "2025-3",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-3",
+          "2017-389",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Quelles sont les primes de développement régional pour un projet industriel ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.3333333333333333,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.6666666666666666,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.6666666666666666,
+        "after_recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "export_incentives",
+        "before_ids": [
+          "2024-20",
+          "2025-20",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-20",
+          "2024-20",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Quels avantages fiscaux pour une entreprise totalement exportatrice ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.3333333333333333,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.6666666666666666,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.6666666666666666,
+        "after_recall@10": 0.6666666666666666
+      },
+      {
+        "sample_id": "exchange_compte_devises",
+        "before_ids": [
+          "2025-15",
+          "2025-1",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-1",
+          "2025-15",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Puis-je ouvrir un compte en devises en Tunisie ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.5,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 1.0,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 1.0,
+        "after_recall@10": 1.0
+      },
+      {
+        "sample_id": "is_corporate_tax",
+        "before_ids": [
+          "2024-37",
+          "2025-37",
+          "2099-999"
+        ],
+        "after_ids": [
+          "2025-37",
+          "2024-37",
+          "2099-999"
+        ],
+        "before_first_hit_rank": 1,
+        "after_first_hit_rank": 1,
+        "rank_delta": 0,
+        "mrr_before": 1.0,
+        "mrr_after": 1.0,
+        "mrr_improvement": 0.0,
+        "top1_before": 1.0,
+        "top1_after": 1.0,
+        "top3_before": 1.0,
+        "top3_after": 1.0,
+        "avg_rerank_score": 0.8,
+        "ce_query": "Quel est le régime de l'impôt sur les sociétés pour les entreprises ? petites moyennes entreprises PME",
+        "hybrid_latency_ms": 2.0,
+        "error": "",
+        "after_mrr": 1.0,
+        "after_hit_rate@5": 1.0,
+        "after_hit_rate@10": 1.0,
+        "after_precision@5": 0.6666666666666666,
+        "after_recall@1": 0.3333333333333333,
+        "after_hit_rate@1": 1.0,
+        "after_top1_accuracy": 1.0,
+        "after_recall@3": 0.6666666666666666,
+        "after_hit_rate@3": 1.0,
+        "after_top3_accuracy": 1.0,
+        "after_recall@5": 0.6666666666666666,
+        "after_recall@10": 0.6666666666666666
+      }
+    ],
+    "llm": [
+      {
+        "sample_id": "pme_fiscal_advantages",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-33",
+          "2025-37"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 0.8,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "pme_newly_created",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-33",
+          "2024-33"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "tva_taux_reduit",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2024-63",
+          "2025-63"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "investor_foreign_fiscal",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-17",
+          "2025-18"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "zdr_regional_prime",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-3",
+          "2017-389"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "export_incentives",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-20",
+          "2024-20"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "exchange_compte_devises",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-1",
+          "2025-15"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      },
+      {
+        "sample_id": "is_corporate_tax",
+        "n_llm_articles": 2,
+        "context_article_ids": [
+          "2025-37",
+          "2024-37"
+        ],
+        "expected_article_used": true,
+        "context_coverage": 1.0,
+        "lexical_coverage": 1.0,
+        "answer_length": 0,
+        "answer_present": false,
+        "citation_coverage": null,
+        "n_citations": 0,
+        "hallucinated_citations": [],
+        "hallucination_flag": false,
+        "llm_latency_ms": 0.5,
+        "error": ""
+      }
+    ]
+  }
+}

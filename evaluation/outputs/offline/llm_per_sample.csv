@@ -1,0 +1,9 @@
+sample_id,n_llm_articles,context_article_ids,expected_article_used,context_coverage,lexical_coverage,answer_length,answer_present,citation_coverage,n_citations,hallucinated_citations,hallucination_flag,llm_latency_ms,error
+pme_fiscal_advantages,2,"[""2025-33"", ""2025-37""]",True,0.8,1.0,0,False,,0,[],False,0.5,
+pme_newly_created,2,"[""2025-33"", ""2024-33""]",True,1.0,1.0,0,False,,0,[],False,0.5,
+tva_taux_reduit,2,"[""2024-63"", ""2025-63""]",True,1.0,1.0,0,False,,0,[],False,0.5,
+investor_foreign_fiscal,2,"[""2025-17"", ""2025-18""]",True,1.0,1.0,0,False,,0,[],False,0.5,
+zdr_regional_prime,2,"[""2025-3"", ""2017-389""]",True,1.0,1.0,0,False,,0,[],False,0.5,
+export_incentives,2,"[""2025-20"", ""2024-20""]",True,1.0,1.0,0,False,,0,[],False,0.5,
+exchange_compte_devises,2,"[""2025-1"", ""2025-15""]",True,1.0,1.0,0,False,,0,[],False,0.5,
+is_corporate_tax,2,"[""2025-37"", ""2024-37""]",True,1.0,1.0,0,False,,0,[],False,0.5,
